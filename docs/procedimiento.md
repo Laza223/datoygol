@@ -1,0 +1,59 @@
+# El procedimiento
+
+Es el método del video de Cimientos IA ("Cómo hago videos 3D como los de Ricks Clips con Claude"), adaptado a Dato y Gol y partido en pasos. Cada paso es un comando que escribís en Claude Code. Tu trabajo en todos es el mismo: **elegir y decir qué te gusta y qué no**.
+
+## Cómo se usa
+
+1. Abrí la carpeta `datoygol` en Claude Code.
+2. **Sesión nueva** para cada paso (así Claude arranca limpio y lee lo último).
+3. Elegí el modelo que dice la tabla.
+4. Escribí el comando. Claude te va frenando en cada punto donde tenés que elegir.
+
+## Qué modelo para qué
+
+| Modelo | Para qué | Por qué |
+|---|---|---|
+| **Sonnet** | Dirigir: investigar, proponer, mostrarte opciones, revisar. | Piensa con vos y gasta poco. |
+| **Opus** | Construir: armar el motor y animar el video. | Es el trabajo pesado. Gasta más de tu plan. |
+| **El mejor que tengas** | Escribir el guion y la pasada de ácido. | Es poco texto (gasta poco) y es donde más se nota la calidad. |
+
+## Se hace una sola vez
+
+| Paso | Comando | Modelo | Qué hace | Qué elegís vos | Estado |
+|---|---|---|---|---|---|
+| 1 | `/investigar` | Sonnet | Estudia videos que ya funcionan y escribe la hoja de reglas de una página. | Leés la hoja y decís si algo no te cierra. | Hecho el 18/12/2026. Repetir cada 1 o 2 semanas. |
+| 2 | `/personaje-y-motor` | Sonnet, y Opus cuando te avise | Te muestra personajes y lugares, arma el motor y hace una escena de prueba de 15 segundos, con pelota y sin avatar. | Personaje, lugar, y si va con pelota o sin avatar. | Pendiente. |
+| 3 | `/voz` | Sonnet | Arma una página para escuchar voces de ElevenLabs. | La voz. | Pendiente. Necesita tu clave de ElevenLabs. |
+
+## Se hace en cada video
+
+| Paso | Comando | Modelo | Qué hace | Qué elegís vos |
+|---|---|---|---|---|
+| 4 | `/historia` | Sonnet | Te propone historias del banco o busca y verifica nuevas. | Cuál se hace. |
+| 5 | `/guion` | El mejor que tengas | Escribe el guion derecho, después le pasa el ácido. | Aprobás el guion y elegís cada dardo. |
+| 6 | `/verificar` | Sonnet, **sesión nueva** | Con la cabeza limpia intenta refutar cada dato y marca los chistes que no dan gracia. | Qué se corrige. |
+| 7 | `/video` | Opus | Graba la voz, anima, pone letras y sonidos, te muestra un borrador y exporta. | Mirás el borrador dos veces (una mirando, otra solo escuchando) y decís qué cambiar. |
+| 8 | `/aprender` | Sonnet | Anota qué te gustó, qué no y por qué. Lo lee el próximo video. | Le contás qué te pareció. |
+
+## Dónde queda cada cosa
+
+| Carpeta | Qué guarda | Quién la escribe |
+|---|---|---|
+| `investigacion/` | Videos estudiados, mediciones y `hoja-de-reglas.md`. | `/investigar` |
+| `motor/` | Tu personaje, tus lugares, la cámara, la luz y las letras, en piezas. | `/personaje-y-motor` y `/video` |
+| `historias/banco.md` | Ideas verificadas con sus fuentes. | `/historia` |
+| `videos/NNN-nombre/` | Guion, fuentes, voz y video de cada uno. | `/guion`, `/verificar`, `/video` |
+| `aprendizaje/` | Lo que gustó y lo que no. Es la bola de nieve: cada video deja mejor al siguiente. | `/aprender` |
+| `manual/` | Foco, storytelling, humor y narrador. | Se tocan solo cuando vos decidís cambiar una regla. |
+
+## Consejos del video que conviene respetar
+
+- **Decile a Claude qué hizo mal.** Sabe trabajar pero no adivina. Si una escena no quedó, preguntale por qué no se parece a la referencia y qué puede mejorar.
+- **Mandá todos los cambios juntos en un solo mensaje.** Gasta menos.
+- **Anotá el segundo** donde pasa lo que no te gusta. Así corrige solo esa parte.
+- **Que el personaje y las historias sean tuyos.** Copiar el formato sirve; copiar la idea completa, no.
+- **La clave de ElevenLabs no se pega en el chat.** Va guardada en tu computadora (el paso `/voz` te dice cómo).
+
+## Lo que este procedimiento todavía no probó
+
+Los pasos 2, 3, 7 y 8 nunca se corrieron en este proyecto. La primera vez que los uses van a aparecer cosas para ajustar; cada comando termina anotando lo que falló para que la próxima salga mejor.

@@ -12,15 +12,25 @@ Lo que está acá manda sobre `docs/contexto-maestro.md` cuando se contradicen.
 | Humor | Ácido y picante, con nombre y apellido. Reglas en `manual/humor.md`. | "Cero tono de tráiler épico" sigue vigente; el humor es nuevo. |
 | Narrador | Sin decidir. Se prueba la misma escena con la pelota en pantalla y sin avatar. | — |
 | Voz | ElevenLabs texto a voz. | La recomendación del contexto (voz propia o Voice Changer). Riesgo asumido. |
-| Letras | De a una palabra, blancas con borde negro. Se ajusta al ver la escena. | Subtítulos de 2 o 3 palabras. |
+| Letras | De 1 a 3 palabras, blancas con borde negro, un poco debajo del centro (así lo hace la referencia, medido). Se ajusta al ver la escena. | Subtítulos de 2 o 3 palabras. |
 | Alcance de la primera tanda | Sistema completo + video #1. | Lote de 5 Reels. |
 | Paquetes | Solo pnpm. Nunca npm ni npx. | — |
+| Cómo se produce | Primero el sistema repetible: el procedimiento del video de Cimientos IA en pasos con comando propio (`docs/procedimiento.md`). Sonnet dirige, Opus construye. El modelo más caro no produce personajes, motor ni videos; a lo sumo escribe guiones, y siguiendo la estructura de los manuales. | El plan donde la sesión hacía todo de corrido. |
+
+## Primeras historias (elegidas por Lazar, 2026-12-18)
+
+1. **Barbados–Granada 1994** (n.º 1 del banco). Va primero y es la de la escena de prueba.
+2. La elección de la AFA 38 a 38 (n.º 10).
+3. El Cóndor Rojas y la navaja (n.º 4).
+4. 1988/89: penales en cada empate (n.º 11).
+
+Pendiente antes de escribir el guion de Barbados: el minuto del gol en contra (87) y la fecha exacta (27/1/1994) tienen una sola fuente.
 
 ## Lo que sigue vigente del contexto maestro
 
 - Rigor: nunca inventar datos, fechas, citas ni resultados. Lo no verificado se dice.
 - Las 3 puertas binarias (sección 4.1).
-- El arco de 7 etapas y el segundo gancho (sección 4.2), hasta que la investigación lo ajuste.
+- El arco de 7 etapas (sección 4.2) como chequeo. El molde principal y la duración (45 a 65 segundos) salen de `investigacion/hoja-de-reglas.md`.
 - Lenguaje concreto y lista negra (sección 4.3).
 - La numeración de la serie va solo en pantalla.
 - No copiar el melodrama de Elefutbol.
@@ -32,7 +42,7 @@ Lo que está acá manda sobre `docs/contexto-maestro.md` cuando se contradicen.
 - **ElevenLabs.** El plan Free no permite uso comercial y obliga a dar crédito. Starter: USD 6 por mes, 30.000 créditos, licencia comercial. Fuente: https://elevenlabs.io/pricing
 - **HyperFrames.** Es de HeyGen, de código abierto, pide Node 22.19+ y FFmpeg. Fuente: https://github.com/heygen-com/hyperframes
 - **yt-dlp.** El comando de la sección 6.3 del contexto tiene el link mal pegado (formato markdown dentro de las comillas). Además, el listado rápido (`--flat-playlist`) no trae las vistas en `/shorts`; en `/videos` sí.
-- **Ricks Clips.** Listado de sus últimos 60 videos: los viejos son chistes sueltos, los recientes son trampas, vacíos legales y mecanismos. Las vistas por video están en `investigacion/`.
+- **Ricks Clips.** Vistas y duración de sus últimos 45 videos en `investigacion/datos/ricksclips-shorts.tsv`. Chistes cortos (hasta julio): mediana 110.000 vistas. Historias de 40 a 68 segundos (desde octubre): mediana 8 millones.
 - **Zonas seguras de Instagram.** No hay cifra oficial para Reels orgánicos. Las cifras que circulan (14 % arriba, 35 % abajo, 6 % a los costados) vienen de la guía de anuncios de Meta.
 
 ## Sin verificar todavía

@@ -17,3 +17,7 @@ renders/
 
 .DS_Store
 Thumbs.db
+
+# audios del casting de voces
+voces/*.mp3
+motor/pruebas/tmp/

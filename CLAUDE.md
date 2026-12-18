@@ -38,18 +38,30 @@ aprendizaje/    qué gustó y qué no de cada video; se lee antes de hacer el si
 historias/      banco.md: ideas con sus puertas y fuentes
 motor/          personaje, lugares, cámara, luz y letras, en piezas separadas
 videos/NNN-slug/  guion, fuentes, voz, escenas y video final
+herramientas/   scripts del sistema (revisar-guion)
+.claude/skills/ los comandos de cada paso + las skills de HyperFrames
 ```
 
-## El ciclo de un video
+## El procedimiento (cómo se trabaja acá)
 
-1. Historia del banco que pase `manual/foco.md`.
-2. Guion derecho → pasada de ácido → verificación de datos → aprobación de Lazar.
-3. Voz con ElevenLabs, con el segundo de cada palabra.
-4. Animación: la cámara viaja al ritmo de la voz hacia lo que se nombra.
-5. Borrador en baja calidad, revisado cuadro por cuadro.
-6. Export 1080×1920.
-7. Anotar en `aprendizaje/` qué gustó, qué no y por qué.
+El contenido se hace **por pasos, con el comando de cada paso**, no a mano. El mapa completo, en criollo, está en `docs/procedimiento.md`.
+
+| Paso | Comando | Modelo |
+|---|---|---|
+| 1. Investigar (cada 1 o 2 semanas) | `/investigar` | Sonnet |
+| 2. Personaje y motor (una vez) | `/personaje-y-motor` | Sonnet; Opus para armar el motor |
+| 3. Voz (una vez) | `/voz` | Sonnet |
+| 4. Historia | `/historia` | Sonnet |
+| 5. Guion + pasada de ácido | `/guion NNN` | el mejor disponible |
+| 6. Verificar (sesión nueva) | `/verificar NNN` | Sonnet |
+| 7. Video | `/video NNN` | Opus |
+| 8. Aprender | `/aprender NNN` | Sonnet |
+
+- Si Lazar pide contenido sin nombrar un paso, decile qué comando corresponde y corré ese paso. **No produzcas personajes, escenas ni videos por fuera del procedimiento.**
+- Sonnet dirige y Opus construye. No uses un modelo más caro que el que marca la tabla, salvo en el guion.
+- Cada paso frena donde Lazar tiene que elegir. No elijas por él.
+- `pnpm run revisar-guion NNN` revisa un guion contra los manuales (lista negra, largo, dardos, fuentes).
 
 ## Estado
 
-Ver `docs/decisiones.md` para lo decidido y `.claude/ESTADO.md` para dónde quedó el trabajo.
+Ver `docs/procedimiento.md` (columna "Estado"), `docs/decisiones.md` para lo decidido y `.claude/ESTADO.md` para dónde quedó el trabajo.

@@ -1,0 +1,53 @@
+---
+name: aprender
+description: Paso 8 del procedimiento de Dato y Gol. Anota qué le gustó y qué no a Lazar de un video (y cómo rindió) para que el siguiente salga mejor.
+argument-hint: "[número de video, ej. 001]"
+disable-model-invocation: true
+model: sonnet
+---
+
+# Paso 8: aprender
+
+Video: $ARGUMENTS
+
+Esta carpeta es la bola de nieve del sistema: lo que se anota acá lo leen `/guion`, `/personaje-y-motor` y `/video` antes de trabajar. Anotá poco y concreto.
+
+## Pasos
+
+1. Leé `videos/NNN-*/guion.md`, `verificacion.md` si existe, y lo que ya haya en `aprendizaje/`.
+2. **Preguntale a Lazar** (todo junto, en un mensaje):
+   - ¿Qué te gustó del video?
+   - ¿Qué no, y en qué segundo?
+   - De los tres dardos, ¿cuál te hizo reír y cuál no?
+   - Si ya lo publicaste: retención a los 3 segundos, tiempo medio de reproducción, envíos y seguidores nuevos cada 1.000 cuentas alcanzadas, y los comentarios que más se repiten.
+3. Escribí `aprendizaje/NNN-nombre.md`:
+
+```markdown
+# Aprendizaje de NNN (fecha)
+
+## Le gustó
+- … (y por qué)
+
+## No le gustó
+- … (segundo, y por qué)
+
+## Humor
+| Dardo | Forma | Funcionó | Señal (se rió, lo citaron en comentarios, nada) |
+
+## Números (si hay)
+…
+
+## Para el próximo
+- Hacer: …
+- No hacer más: …
+```
+
+4. Actualizá `aprendizaje/_resumen.md`: las reglas que se repiten en dos o más videos, en una línea cada una. Es lo primero que se lee.
+5. **Si un aprendizaje contradice un manual** (`manual/`), no edites el manual: proponele el cambio a Lazar y esperá su sí.
+6. Commit.
+
+## Reglas
+
+- Anotá lo que dijo Lazar, no lo que te parece a vos. Si agregás una observación tuya, marcala como tuya.
+- Un solo video no prueba una regla. A `_resumen.md` va solo lo que se repite.
+- Las métricas de Instagram, YouTube y TikTok no se mezclan.
