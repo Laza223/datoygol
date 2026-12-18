@@ -1,12 +1,24 @@
 # Storytelling: la estructura del guion
 
-> **Versión 2 (2026-12-18).** El arco del contexto maestro, ajustado con lo medido en 9 guiones de Ricks Clips (`investigacion/hoja-de-reglas.md`). Cuando haya métricas propias, mandan las propias.
+> **Versión 3 (2026-12-18).** Tres capas: la fórmula de Franco Pisso (el porqué, en la skill `storytelling`), el molde medido en 9 guiones de Ricks Clips (`investigacion/hoja-de-reglas.md`) y el arco del contexto maestro como chequeo. Cuando haya métricas propias, mandan las propias.
 
-## El molde medido (usar este primero)
+## El esqueleto (Franco Pisso)
+
+Toda historia nuestra tiene que poder decirse así, una frase por parte:
+
+- **Normal:** cómo eran las cosas un segundo antes.
+- **Conflicto:** la trampa, el agujero o el absurdo, y qué le costaba a alguien.
+- **Nuevo normal:** qué cambió para siempre.
+
+Y lleva sí o sí: **una emoción** (una sola), **alguien con quien identificarse** (una persona, nunca "un equipo"), **simpleza** (una trampa, dos nombres, dos números dichos), **detalles específicos y verificados**, y **curiosidad** (se dice qué pasó; el porqué va al final).
+
+El esqueleto no es el orden en que se cuenta: el video arranca con una punta del conflicto (el gancho), después da el normal, y el nuevo normal cierra.
+
+## El molde medido (el orden en que se cuenta)
 
 | Tramo | Qué pasa | Molde |
 |---|---|---|
-| 0–5 % | **Una persona hace algo que parece una locura.** Una frase, 14 palabras o menos. | "Iban ganando y el defensor pateó contra su propio arco." |
+| 0–5 % | **Una persona hace algo que parece una locura.** Una frase, 14 palabras o menos. | "Iban ganando y patearon contra su propio arco." |
 | 5–20 % | **"Resulta que..."** El mundo en 2 o 3 frases: quiénes, qué está en juego. | "Resulta que necesitaban ganar por dos goles." |
 | 20–55 % | **Todos se le ríen, y la burla escala.** Alguien de la historia lo dice en voz alta. El protagonista no se defiende. | El hincha de atrás, el relator, el dirigente. |
 | 55–70 % | **El giro.** "Entonces..." | Pasa lo que nadie esperaba. |
@@ -22,12 +34,15 @@
 
 ## Antes de escribir una sola frase
 
-Contestar por escrito, arriba del guion:
-1. **La contradicción** en menos de 12 palabras.
-2. **La reacción que busco** (una): incredulidad, indignación, asombro, identificación, orgullo.
-3. **A quién se lo mandan** (un amigo concreto).
-4. **Las dos preguntas.** La primera la abre el arranque. La segunda aparece cuando la primera se empieza a contestar.
-5. **Qué va a entender al final que lo haga querer ver el principio de nuevo.** Si no hay respuesta, no hay guion.
+1. **El gancho se elige primero**, con `/gancho`: 12 opciones, 3 finalistas, decide Lazar.
+2. Contestar por escrito, arriba del guion:
+   - **La contradicción** en 12 palabras o menos.
+   - **Normal, conflicto y nuevo normal**, una frase cada uno.
+   - **La emoción** (una): incredulidad, bronca, asombro, risa amarga.
+   - **Con quién se identifica** el que mira.
+   - **A quién se lo mandan** (un amigo concreto).
+   - **Las dos preguntas.** La primera la abre el gancho. La segunda aparece cuando la primera se empieza a contestar.
+   - **Qué entiende al final que lo haga querer ver el principio de nuevo.** Si no hay respuesta, no hay guion.
 
 ## El arco del contexto maestro (sirve de chequeo)
 
@@ -67,7 +82,8 @@ Prohibido en cualquier guion:
 
 ## Orden de trabajo
 
-1. Guion derecho, sin un solo chiste. Tiene que funcionar así.
+0. Gancho elegido (`/gancho`).
+1. Guion derecho, sin un solo chiste. Tiene que funcionar así. Pasarle la prueba de Pisso (skill `storytelling`).
 2. Pasada de ácido (`manual/humor.md`).
 3. Verificación de datos: cada dato marcado con su fuente.
 4. Lectura en voz alta: lo que traba la lengua se reescribe.

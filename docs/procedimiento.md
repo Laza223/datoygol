@@ -30,10 +30,15 @@ Es el método del video de Cimientos IA ("Cómo hago videos 3D como los de Ricks
 | Paso | Comando | Modelo | Qué hace | Qué elegís vos |
 |---|---|---|---|---|
 | 4 | `/historia` | Sonnet | Te propone historias del banco o busca y verifica nuevas. | Cuál se hace. |
-| 5 | `/guion` | El mejor que tengas | Escribe el guion derecho, después le pasa el ácido. | Aprobás el guion y elegís cada dardo. |
+| 5 | `/guion` | El mejor que tengas | Primero te da 3 ganchos para elegir, después escribe el guion derecho con la fórmula de storytelling y por último le pasa el ácido. | El gancho, el guion y cada dardo. |
 | 6 | `/verificar` | Sonnet, **sesión nueva** | Con la cabeza limpia intenta refutar cada dato y marca los chistes que no dan gracia. | Qué se corrige. |
 | 7 | `/video` | Opus | Graba la voz, anima, pone letras y sonidos, te muestra un borrador y exporta. | Mirás el borrador dos veces (una mirando, otra solo escuchando) y decís qué cambiar. |
 | 8 | `/aprender` | Sonnet | Anota qué te gustó, qué no y por qué. Lo lee el próximo video. | Le contás qué te pareció. |
+
+## Dos comandos sueltos
+
+- `/gancho NNN` (o `/gancho "un hecho"`): solo los ganchos. 12 opciones con 6 palancas, filtro y 3 finalistas. `/guion` ya lo hace adentro; usalo aparte cuando un gancho no te convence o querés probar un hecho antes de decidir si se hace.
+- La skill `storytelling` no se llama: Claude la lee sola cada vez que escribe o revisa un guion. Tiene la fórmula de Franco Pisso adaptada a Dato y Gol.
 
 ## Dónde queda cada cosa
 
@@ -56,4 +61,4 @@ Es el método del video de Cimientos IA ("Cómo hago videos 3D como los de Ricks
 
 ## Lo que este procedimiento todavía no probó
 
-Los pasos 2, 3, 7 y 8 nunca se corrieron en este proyecto. La primera vez que los uses van a aparecer cosas para ajustar; cada comando termina anotando lo que falló para que la próxima salga mejor.
+Ningún paso se corrió todavía tal como está escrito (la primera investigación y el banco se hicieron antes de armar los comandos). La primera vez que los uses van a aparecer cosas para ajustar; cada comando termina anotando lo que falló para que la próxima salga mejor.

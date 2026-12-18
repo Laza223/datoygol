@@ -158,6 +158,7 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 - **Sin verificar / dudas:**
   - Pena de Tapie: **contradicción**. Wikipedia: más de dos años de prisión; thenewworld: penas "entre suspendidas y seis meses, la que cumplió Tapie". Una condena de dos años es compatible con haber cumplido pocos meses, pero las fuentes no explican el vínculo. Para el guion: "fue condenado y estuvo preso unos meses (cifra a confirmar)".
   - Resultado 1-0 del partido: 1 fuente (Wikipedia).
+  - **"El mismo año" no está verificado:** ninguna de las dos fuentes da la fecha del descenso. Confirmarla antes de usar esa frase; mientras tanto, "campeón de Europa y descendido", sin "el mismo año".
   - "Seis días antes de la final": surge de una búsqueda no abierta; las dos fuentes abiertas dicen "días antes".
   - Glassmann abucheado y premio Fair Play 1995: 1 fuente (thenewworld).
   - Quién dio la orden: thenewworld dice que Eydelie estaba "alentado" por Tapie y Bernès; Wikipedia los condena. La Justicia francesa los condenó (a Bernès con pena en suspenso según Wikipedia), pero la responsabilidad de cada uno la dice el fallo, no yo.

@@ -75,7 +75,12 @@ const campo = (nombre) => {
 for (const c of [
   "Historia del banco",
   "Contradicción",
-  "Reacción buscada",
+  "Palanca del gancho",
+  "Normal",
+  "Conflicto",
+  "Nuevo normal",
+  "Emoción",
+  "Se identifica con",
   "A quién se lo mandan",
   "Las dos preguntas",
   "Por qué volvería a ver el principio",

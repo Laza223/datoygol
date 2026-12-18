@@ -28,6 +28,8 @@ Corré `pnpm run revisar-guion NNN --limpio`. Te muestra el guion sin las marcas
 ### 2. Recién ahora, leé
 
 - `videos/NNN-*/guion.md` (con marcas) y `videos/NNN-*/fuentes.md`
+- `videos/NNN-*/ganchos.md` si existe
+- La skill `storytelling` y la skill `gancho` (leé `.claude/skills/gancho/SKILL.md`)
 - `manual/humor.md`, `manual/storytelling.md`, `manual/foco.md`
 
 ### 3. Los datos
@@ -54,7 +56,15 @@ Compará tus notas del punto 1 con las marcas `[[dardo]]`:
 - Frase que te sonó a insulto y es un dardo → decí qué prueba del manual no pasa.
 - Pasale a cada dardo las cuatro pruebas.
 
-### 6. La estructura
+### 6. El gancho
+
+- Pasale los 8 filtros del paso 3 de la skill `gancho` a la primera frase.
+- ¿Qué pregunta te dejó picando? Si no podés escribirla, el gancho no funciona.
+- ¿El título de trabajo o el texto en pantalla adelantan el porqué?
+
+### 7. La estructura
+
+- Pasale la prueba de Pisso (las 8 preguntas de la skill `storytelling`).
 
 - ¿La primera frase es una persona haciendo algo que parece una locura, en 14 palabras o menos?
 - ¿Hay burlón con línea de diálogo?
@@ -78,6 +88,9 @@ Escribí `videos/NNN-*/verificacion.md`:
 
 ## Humor
 | Frase | Me dio gracia | Problema |
+
+## Gancho
+…
 
 ## Estructura
 …

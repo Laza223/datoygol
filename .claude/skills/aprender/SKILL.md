@@ -18,6 +18,7 @@ Esta carpeta es la bola de nieve del sistema: lo que se anota acá lo leen `/gui
 2. **Preguntale a Lazar** (todo junto, en un mensaje):
    - ¿Qué te gustó del video?
    - ¿Qué no, y en qué segundo?
+   - ¿El arranque te frenó el dedo?
    - De los tres dardos, ¿cuál te hizo reír y cuál no?
    - Si ya lo publicaste: retención a los 3 segundos, tiempo medio de reproducción, envíos y seguidores nuevos cada 1.000 cuentas alcanzadas, y los comentarios que más se repiten.
 3. Escribí `aprendizaje/NNN-nombre.md`:
@@ -31,6 +32,11 @@ Esta carpeta es la bola de nieve del sistema: lo que se anota acá lo leen `/gui
 ## No le gustó
 - … (segundo, y por qué)
 
+## Gancho
+- Frase: …
+- Palanca: …
+- Retención a los 3 segundos (si hay): …
+
 ## Humor
 | Dardo | Forma | Funcionó | Señal (se rió, lo citaron en comentarios, nada) |
 
@@ -42,7 +48,7 @@ Esta carpeta es la bola de nieve del sistema: lo que se anota acá lo leen `/gui
 - No hacer más: …
 ```
 
-4. Actualizá `aprendizaje/_resumen.md`: las reglas que se repiten en dos o más videos, en una línea cada una. Es lo primero que se lee.
+4. Actualizá `aprendizaje/_resumen.md`: las reglas que se repiten en dos o más videos, en una línea cada una, y una tabla con cada gancho publicado, su palanca y su retención a los 3 segundos. Es lo primero que se lee.
 5. **Si un aprendizaje contradice un manual** (`manual/`), no edites el manual: proponele el cambio a Lazar y esperá su sí.
 6. Commit.
 

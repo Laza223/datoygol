@@ -17,6 +17,13 @@ Lo que está acá manda sobre `docs/contexto-maestro.md` cuando se contradicen.
 | Paquetes | Solo pnpm. Nunca npm ni npx. | — |
 | Cómo se produce | Primero el sistema repetible: el procedimiento del video de Cimientos IA en pasos con comando propio (`docs/procedimiento.md`). Sonnet dirige, Opus construye. El modelo más caro no produce personajes, motor ni videos; a lo sumo escribe guiones, y siguiendo la estructura de los manuales. | El plan donde la sesión hacía todo de corrido. |
 
+## Storytelling y ganchos (2026-12-18)
+
+- La fórmula base es la de Franco Pisso: normal → conflicto → nuevo normal; emoción, identificación y simpleza; específico y curiosidad. Adaptada en la skill `storytelling`.
+- El gancho se escribe antes que el guion y se elige entre 12 opciones armadas con 6 palancas (skill `gancho`). Respaldo y límites de cada palanca en `.claude/skills/gancho/sesgos.md`.
+- Ninguna palanca está probada en video corto: la prueba es nuestra retención a los 3 segundos, que se anota en `aprendizaje/`.
+- Las cifras "70 % de atención y 47 % de retención, según Harvard" del video de Pisso no se usan: no encontramos la fuente.
+
 ## Primeras historias (elegidas por Lazar, 2026-12-18)
 
 1. **Barbados–Granada 1994** (n.º 1 del banco). Va primero y es la de la escena de prueba.

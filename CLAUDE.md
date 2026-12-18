@@ -9,7 +9,8 @@ Lazar no es perfil técnico: su trabajo es elegir y decir qué le gusta. Todo se
 | Para | Leer |
 |---|---|
 | Elegir o descartar una historia | `manual/foco.md` |
-| Escribir un guion | `manual/storytelling.md`, `manual/narrador.md` |
+| Escribir un guion | la skill `storytelling`, `manual/storytelling.md`, `manual/narrador.md` |
+| Escribir un gancho | la skill `gancho` y su `sesgos.md` |
 | Meter humor | `manual/humor.md` |
 | Animar | `investigacion/hoja-de-reglas.md` y todo `aprendizaje/` |
 | Saber qué se decidió y por qué | `docs/decisiones.md` |
@@ -52,7 +53,7 @@ El contenido se hace **por pasos, con el comando de cada paso**, no a mano. El m
 | 2. Personaje y motor (una vez) | `/personaje-y-motor` | Sonnet; Opus para armar el motor |
 | 3. Voz (una vez) | `/voz` | Sonnet |
 | 4. Historia | `/historia` | Sonnet |
-| 5. Guion + pasada de ácido | `/guion NNN` | el mejor disponible |
+| 5. Gancho + guion + pasada de ácido | `/guion NNN` (solo ganchos: `/gancho NNN`) | el mejor disponible |
 | 6. Verificar (sesión nueva) | `/verificar NNN` | Sonnet |
 | 7. Video | `/video NNN` | Opus |
 | 8. Aprender | `/aprender NNN` | Sonnet |
