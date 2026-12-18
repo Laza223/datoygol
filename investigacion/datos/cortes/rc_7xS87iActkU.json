@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "video": "investigacion/descargas/rc_7xS87iActkU.mp4",
+ "start": 0,
+ "end": 65.174,
+ "fps": 30,
+ "cuts": [
+  { "t": 3.733, "frame": 112, "change": 42.9 },
+  { "t": 9.167, "frame": 275, "frames": 2, "change": 18.8 },
+  { "t": 44.033, "frame": 1321, "change": 39.7 },
+  { "t": 47.967, "frame": 1439, "change": 14.8 }
+ ],
+ "not_cuts": [],
+ "shots": [
+  { "start": 0, "end": 3.733, "seconds": 3.73 },
+  { "start": 3.733, "end": 9.167, "seconds": 5.43 },
+  { "start": 9.167, "end": 44.033, "seconds": 34.87 },
+  { "start": 44.033, "end": 47.967, "seconds": 3.93 },
+  { "start": 47.967, "end": 65.174, "seconds": 17.21 }
+ ],
+ "_meta": { "version": "0.10.46", "latestVersion": "0.10.46", "updateAvailable": false, "checkedAt": "2026-12-18T17:50:23.159Z" }
+}

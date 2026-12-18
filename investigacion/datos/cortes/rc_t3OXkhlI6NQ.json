@@ -1,0 +1,16 @@
+{
+ "ok": true,
+ "video": "investigacion/descargas/rc_t3OXkhlI6NQ.mp4",
+ "start": 0,
+ "end": 77.814,
+ "fps": 30,
+ "cuts": [
+  { "t": 64.033, "frame": 1921, "frames": 2, "change": 29.6 }
+ ],
+ "not_cuts": [],
+ "shots": [
+  { "start": 0, "end": 64.033, "seconds": 64.03 },
+  { "start": 64.033, "end": 77.814, "seconds": 13.78 }
+ ],
+ "_meta": { "version": "0.10.46", "latestVersion": "0.10.46", "updateAvailable": false, "checkedAt": "2026-12-18T17:50:23.159Z" }
+}

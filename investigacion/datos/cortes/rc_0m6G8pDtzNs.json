@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "video": "investigacion/descargas/rc_0m6G8pDtzNs.mp4",
+ "start": 0,
+ "end": 60.514,
+ "fps": 30,
+ "cuts": [
+  { "t": 2.133, "frame": 64, "change": 27.9 },
+  { "t": 2.2, "frame": 66, "frames": 4, "change": 38.5 },
+  { "t": 19.233, "frame": 577, "change": 18.4 },
+  { "t": 54.067, "frame": 1622, "change": 16.5 }
+ ],
+ "not_cuts": [],
+ "shots": [
+  { "start": 0, "end": 2.133, "seconds": 2.13 },
+  { "start": 2.133, "end": 2.2, "seconds": 0.07 },
+  { "start": 2.2, "end": 19.233, "seconds": 17.03 },
+  { "start": 19.233, "end": 54.067, "seconds": 34.83 },
+  { "start": 54.067, "end": 60.514, "seconds": 6.45 }
+ ],
+ "_meta": { "version": "0.10.46", "latestVersion": "0.10.46", "updateAvailable": false, "checkedAt": "2026-12-18T17:50:23.159Z" }
+}

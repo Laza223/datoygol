@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "video": "investigacion/descargas/rc_jpFJ8Z_F-qU.mp4",
+ "start": 0,
+ "end": 40.654,
+ "fps": 30,
+ "cuts": [
+  { "t": 3.733, "frame": 112, "frames": 3, "change": 41.1 },
+  { "t": 7.567, "frame": 227, "frames": 2, "change": 13.4 },
+  { "t": 26.8, "frame": 804, "frames": 3, "change": 36.6 },
+  { "t": 29.7, "frame": 891, "frames": 2, "change": 19.1 },
+  { "t": 31.333, "frame": 940, "frames": 2, "change": 30.1 },
+  { "t": 33.233, "frame": 997, "change": 12.6 }
+ ],
+ "not_cuts": [
+  { "t": 3.267, "kind": "fast" }
+ ],
+ "shots": [
+  { "start": 0, "end": 3.733, "seconds": 3.73 },
+  { "start": 3.733, "end": 7.567, "seconds": 3.83 },
+  { "start": 7.567, "end": 26.8, "seconds": 19.23 },
+  { "start": 26.8, "end": 29.7, "seconds": 2.9 },
+  { "start": 29.7, "end": 31.333, "seconds": 1.63 },
+  { "start": 31.333, "end": 33.233, "seconds": 1.9 },
+  { "start": 33.233, "end": 40.654, "seconds": 7.42 }
+ ],
+ "_meta": { "version": "0.10.46", "latestVersion": "0.10.46", "updateAvailable": false, "checkedAt": "2026-12-18T17:50:23.159Z" }
+}

@@ -1,0 +1,18 @@
+# rc__sUAXTvJquk
+# palabras: 137 · de 0.0s a 34.0s · 4.03 palabras/seg
+
+[000.0] How do painkillers know where the pain is?
+[002.2] You swallow one for a headache, and then what?
+[004.5] Does it pull out a little map?
+[006.0] All you know is it melts in your stomach, slips into your blood, and
+[009.1] 20 minutes later, your headache's gone.
+[011.0] So, how does a pill with no brain find the one spot that hurts?
+[014.7] Well, picture your body as a house with thousands of rooms and a smoke
+[018.2] alarm in every single one.
+[019.8] When you get hurt, the alarm in that room starts screaming, and that's the
+[023.2] pain you feel.
+[024.0] Now, here comes the painkiller.
+[025.5] It kicks the front door in and rips the batteries out of every single
+[028.6] alarm in the house.
+[029.6] Every other alarm was already silent, so the only one you notice go quiet
+[033.3] is the one in your head.

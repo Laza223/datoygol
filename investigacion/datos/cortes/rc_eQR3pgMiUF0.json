@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "video": "investigacion/descargas/rc_eQR3pgMiUF0.mp4",
+ "start": 0,
+ "end": 45.054,
+ "fps": 30,
+ "cuts": [
+  { "t": 10.467, "frame": 314, "change": 13.7 },
+  { "t": 40.8, "frame": 1224, "change": 13.1 }
+ ],
+ "not_cuts": [],
+ "shots": [
+  { "start": 0, "end": 10.467, "seconds": 10.47 },
+  { "start": 10.467, "end": 40.8, "seconds": 30.33 },
+  { "start": 40.8, "end": 45.054, "seconds": 4.25 }
+ ],
+ "_meta": { "version": "0.10.46", "latestVersion": "0.10.46", "updateAvailable": false, "checkedAt": "2026-12-18T17:50:23.159Z" }
+}

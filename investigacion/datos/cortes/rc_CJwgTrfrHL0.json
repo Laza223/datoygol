@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "video": "investigacion/descargas/rc_CJwgTrfrHL0.mp4",
+ "start": 0,
+ "end": 30.934,
+ "fps": 30,
+ "cuts": [
+  { "t": 4.433, "frame": 133, "change": 18.8 },
+  { "t": 25.633, "frame": 769, "change": 29.8 }
+ ],
+ "not_cuts": [],
+ "shots": [
+  { "start": 0, "end": 4.433, "seconds": 4.43 },
+  { "start": 4.433, "end": 25.633, "seconds": 21.2 },
+  { "start": 25.633, "end": 30.934, "seconds": 5.3 }
+ ],
+ "_meta": { "version": "0.10.46", "latestVersion": "0.10.46", "updateAvailable": false, "checkedAt": "2026-12-18T17:50:23.159Z" }
+}

@@ -1,0 +1,28 @@
+{
+ "ok": true,
+ "video": "investigacion/descargas/rc_5WMQhPObNqQ.mp4",
+ "start": 0,
+ "end": 64.094,
+ "fps": 30,
+ "cuts": [
+  { "t": 3.367, "frame": 101, "change": 13.1 },
+  { "t": 18.233, "frame": 547, "frames": 3, "change": 65.3 },
+  { "t": 19.033, "frame": 571, "change": 82.2 },
+  { "t": 19.733, "frame": 592, "frames": 2, "change": 63.8 },
+  { "t": 20.3, "frame": 609, "change": 77.4 },
+  { "t": 47.367, "frame": 1421, "frames": 4, "change": 59.5 },
+  { "t": 48.067, "frame": 1442, "change": 33.5 }
+ ],
+ "not_cuts": [],
+ "shots": [
+  { "start": 0, "end": 3.367, "seconds": 3.37 },
+  { "start": 3.367, "end": 18.233, "seconds": 14.87 },
+  { "start": 18.233, "end": 19.033, "seconds": 0.8 },
+  { "start": 19.033, "end": 19.733, "seconds": 0.7, "continues": 1 },
+  { "start": 19.733, "end": 20.3, "seconds": 0.57, "continues": 2 },
+  { "start": 20.3, "end": 47.367, "seconds": 27.07, "continues": 3 },
+  { "start": 47.367, "end": 48.067, "seconds": 0.7 },
+  { "start": 48.067, "end": 64.094, "seconds": 16.03 }
+ ],
+ "_meta": { "version": "0.10.46", "latestVersion": "0.10.46", "updateAvailable": false, "checkedAt": "2026-12-18T17:50:23.159Z" }
+}

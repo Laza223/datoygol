@@ -1,0 +1,21 @@
+# rc_eQR3pgMiUF0
+# palabras: 161 · de 0.0s a 44.6s · 3.61 palabras/seg
+
+[000.0] Gambling is illegal in Japan.
+[001.8] Yet, there's a gambling hall on almost every street.
+[004.4] Inside, thousands of machines are flashing and screaming while people carry out buckets full
+[009.3] of steel balls.
+[010.3] Police stroll right past the door, but nobody ever gets arrested.
+[013.6] So, you win a bucket yourself and try to cash it in.
+[016.3] But, the counter won't give you a single yen.
+[018.6] Instead, you can pick cookies, chocolate, a bottle of shampoo, or a few tiny
+[022.8] plastic tokens.
+[023.9] The guy in front of you takes the tokens and heads straight outside.
+[026.8] You follow him around the corner to a little window in a wall with
+[029.5] no sign.
+[030.3] You see, that isn't part of the gambling hall.
+[032.9] It's technically a separate shop that just [music] happens to buy those exact tokens.
+[036.9] So, the hall only ever gives out prizes and the shop is just buying
+[040.3] one.
+[040.6] He slides the tokens through, a hand slides over cash, and on paper, nobody
+[044.6] gambled.

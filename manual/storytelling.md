@@ -1,6 +1,24 @@
 # Storytelling: la estructura del guion
 
-> **Versión 1.** Sale del contexto maestro. La fase de investigación la ajusta con lo medido en los videos de referencia (palabras, duración, cómo abren, dónde va el giro, cómo cierran). Lo medido manda sobre lo que dice acá.
+> **Versión 2 (2026-12-18).** El arco del contexto maestro, ajustado con lo medido en 9 guiones de Ricks Clips (`investigacion/hoja-de-reglas.md`). Cuando haya métricas propias, mandan las propias.
+
+## El molde medido (usar este primero)
+
+| Tramo | Qué pasa | Molde |
+|---|---|---|
+| 0–5 % | **Una persona hace algo que parece una locura.** Una frase, 14 palabras o menos. | "Iban ganando y el defensor pateó contra su propio arco." |
+| 5–20 % | **"Resulta que..."** El mundo en 2 o 3 frases: quiénes, qué está en juego. | "Resulta que necesitaban ganar por dos goles." |
+| 20–55 % | **Todos se le ríen, y la burla escala.** Alguien de la historia lo dice en voz alta. El protagonista no se defiende. | El hincha de atrás, el relator, el dirigente. |
+| 55–70 % | **El giro.** "Entonces..." | Pasa lo que nadie esperaba. |
+| 75–95 % | **"Resulta que..." El mecanismo,** en 2 o 3 frases concretas. | La regla, la cuenta, lo que veía el árbitro. |
+| Última frase | **La consecuencia, y corta en seco.** Sin moraleja ni despedida. | "...y ya nadie se reía." |
+
+- **Largo:** 45 a 65 segundos. La cantidad de palabras se fija cuando esté la voz elegida (se mide cuántas dice por segundo).
+- **El protagonista es una persona con nombre o con rol** ("el arquero", "el presidente de la AFA"), nunca "un equipo" o "el fútbol".
+- **Hay un burlón** con al menos una línea de diálogo. Es el mejor lugar para un dardo.
+- **El mecanismo no se explica antes del final.** Si se explica antes, no queda motivo para seguir mirando.
+- Lo que rindió poco en la referencia: explicar algo sin protagonista ni burla.
+
 
 ## Antes de escribir una sola frase
 
@@ -11,7 +29,7 @@ Contestar por escrito, arriba del guion:
 4. **Las dos preguntas.** La primera la abre el arranque. La segunda aparece cuando la primera se empieza a contestar.
 5. **Qué va a entender al final que lo haga querer ver el principio de nuevo.** Si no hay respuesta, no hay guion.
 
-## El arco
+## El arco del contexto maestro (sirve de chequeo)
 
 | Etapa | Qué hace | Ejemplo (Barbados 1994, sin verificar todavía) |
 |---|---|---|
@@ -25,7 +43,7 @@ Contestar por escrito, arriba del guion:
 
 ## Reglas de escritura
 
-- **La primera frase es la anomalía.** Nada de saludo, presentación ni "hoy te cuento".
+- **La primera frase es la persona haciendo la locura.** Nada de saludo, presentación ni "hoy te cuento".
 - **Frases cortas.** Una idea por frase. La voz va un poco más rápida de lo normal y sin pausas largas.
 - **Escenas, no adjetivos.**
   - No: "una decisión insólita". Sí: "le pidió al defensor que la metiera en contra".

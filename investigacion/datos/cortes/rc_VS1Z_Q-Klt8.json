@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "video": "investigacion/descargas/rc_VS1Z_Q-Klt8.mp4",
+ "start": 0,
+ "end": 64.854,
+ "fps": 30,
+ "cuts": [
+  { "t": 0.733, "frame": 22, "frames": 7, "change": 29.4 },
+  { "t": 3.067, "frame": 92, "change": 40.3 },
+  { "t": 4.8, "frame": 144, "frames": 2, "change": 23.5 },
+  { "t": 29.7, "frame": 891, "frames": 2, "change": 13.1 },
+  { "t": 47.333, "frame": 1420, "frames": 5, "change": 23.9 },
+  { "t": 58.367, "frame": 1751, "change": 12.4 }
+ ],
+ "not_cuts": [],
+ "shots": [
+  { "start": 0, "end": 0.733, "seconds": 0.73 },
+  { "start": 0.733, "end": 3.067, "seconds": 2.33 },
+  { "start": 3.067, "end": 4.8, "seconds": 1.73 },
+  { "start": 4.8, "end": 29.7, "seconds": 24.9 },
+  { "start": 29.7, "end": 47.333, "seconds": 17.63 },
+  { "start": 47.333, "end": 58.367, "seconds": 11.03 },
+  { "start": 58.367, "end": 64.854, "seconds": 6.49 }
+ ],
+ "_meta": { "version": "0.10.46", "latestVersion": "0.10.46", "updateAvailable": false, "checkedAt": "2026-12-18T17:50:23.159Z" }
+}
