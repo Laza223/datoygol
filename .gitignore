@@ -1,0 +1,19 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+# videos de referencia bajados para estudio: no se versionan
+investigacion/descargas/
+investigacion/cuadros/
+
+# renders y audio generado
+out/
+renders/
+*.mp4
+*.webm
+*.wav
+!motor/**/*.mp4
+
+.DS_Store
+Thumbs.db

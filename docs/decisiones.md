@@ -1,0 +1,41 @@
+# Decisiones y verificaciones
+
+Lo que está acá manda sobre `docs/contexto-maestro.md` cuando se contradicen.
+
+## Decisiones de Lazar (2026-12-18)
+
+| Tema | Decisión | Reemplaza a |
+|---|---|---|
+| Foco | Las trampas del fútbol (vacíos legales, mecanismos, cómo alguien burló el reglamento) + fútbol argentino absurdo (AFA, promedios, torneos raros, dirigentes). | "Curiosidades, reglas raras, táctica, física" del contexto maestro. |
+| Formato visual | Personajes 2D simples con contorno negro dentro de un mundo 3D, estilo Ricks Clips, siguiendo el video de Cimientos IA. | Cancha esquemática O/X, vista cenital, Voronoi (sección 5 del contexto). |
+| Motor | HyperFrames + Three.js. | Remotion (plan anterior, rechazado). |
+| Humor | Ácido y picante, con nombre y apellido. Reglas en `manual/humor.md`. | "Cero tono de tráiler épico" sigue vigente; el humor es nuevo. |
+| Narrador | Sin decidir. Se prueba la misma escena con la pelota en pantalla y sin avatar. | — |
+| Voz | ElevenLabs texto a voz. | La recomendación del contexto (voz propia o Voice Changer). Riesgo asumido. |
+| Letras | De a una palabra, blancas con borde negro. Se ajusta al ver la escena. | Subtítulos de 2 o 3 palabras. |
+| Alcance de la primera tanda | Sistema completo + video #1. | Lote de 5 Reels. |
+| Paquetes | Solo pnpm. Nunca npm ni npx. | — |
+
+## Lo que sigue vigente del contexto maestro
+
+- Rigor: nunca inventar datos, fechas, citas ni resultados. Lo no verificado se dice.
+- Las 3 puertas binarias (sección 4.1).
+- El arco de 7 etapas y el segundo gancho (sección 4.2), hasta que la investigación lo ajuste.
+- Lenguaje concreto y lista negra (sección 4.3).
+- La numeración de la serie va solo en pantalla.
+- No copiar el melodrama de Elefutbol.
+
+## Verificaciones (2026-12-18)
+
+- **Meta y la etiqueta de IA.** El artículo de Meta de abril de 2024 tiene una actualización fechada el 2 de diciembre de 2026: desde ese día el contenido realista de IA sin etiqueta, y en algunos casos el perfil que lo sube, deja de aparecer en recomendaciones de Instagram y Facebook. Nombra el audio que suena real. No dice que el contenido etiquetado pierda alcance, ni que no lo pierda. Fuente: https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/
+  → Regla: todo video con voz de ElevenLabs se publica con la etiqueta de IA activada.
+- **ElevenLabs.** El plan Free no permite uso comercial y obliga a dar crédito. Starter: USD 6 por mes, 30.000 créditos, licencia comercial. Fuente: https://elevenlabs.io/pricing
+- **HyperFrames.** Es de HeyGen, de código abierto, pide Node 22.19+ y FFmpeg. Fuente: https://github.com/heygen-com/hyperframes
+- **yt-dlp.** El comando de la sección 6.3 del contexto tiene el link mal pegado (formato markdown dentro de las comillas). Además, el listado rápido (`--flat-playlist`) no trae las vistas en `/shorts`; en `/videos` sí.
+- **Ricks Clips.** Listado de sus últimos 60 videos: los viejos son chistes sueltos, los recientes son trampas, vacíos legales y mecanismos. Las vistas por video están en `investigacion/`.
+- **Zonas seguras de Instagram.** No hay cifra oficial para Reels orgánicos. Las cifras que circulan (14 % arriba, 35 % abajo, 6 % a los costados) vienen de la guía de anuncios de Meta.
+
+## Sin verificar todavía
+
+- Las cifras del informe original (sección 2 del contexto maestro) no las revisé.
+- La cifra de 300 millones de vistas de Ricks Clips sale del video de Cimientos IA.
