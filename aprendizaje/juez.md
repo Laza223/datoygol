@@ -7,9 +7,9 @@ Cada vez que hay opciones (ganchos, dardos, versiones), el juez dice antes cuál
 | Fecha | Reel | Qué se elegía | El juez predijo | Lazar eligió | ¿Acertó? | Qué aprende el juez |
 |---|---|---|---|---|---|---|
 | 2026-12-19 | 001 Barbados | Gancho entre 3 (6 "Minuto 87…", 7 "Granada quedó eliminada…", 9 corregido) | 7 ("Granada quedó eliminada…": la paradoja que no se ve venir) | El 6, reescrito por él en tono de relato | No | Lazar no eligió por la paradoja sino por el contenido más simple (el momento del gol en contra). Lo que más pesa es el **tono**: relato fluido y coloquial, no frases telegráficas. Puntuar también cómo suena dicho en voz alta por un rioplatense. |
-| 2026-12-19 | 001 Barbados | Dardo de arranque (hincha "¿para qué lado patea?" / "había colaborado" / "Una definición excelente…") | "había colaborado", movida después del toque con el arquero | (pendiente) | | |
-| 2026-12-19 | 001 Barbados | Dardo de giro ("Pagué la entrada…" / "marcando al rival para que no perdiera") | "Pagué la entrada…" | (pendiente) | | |
-| 2026-12-19 | 001 Barbados | Dardo de remate ("Sí, gol en contra. El más útil del partido." / "La regla pedía que todo partido tuviera ganador…") | "Sí, gol en contra. El más útil del partido." | (pendiente) | | |
+| 2026-12-19 | 001 Barbados | Dardo de arranque (hincha "¿para qué lado patea?" / "había colaborado" / "Una definición excelente…") | "había colaborado", movida después del toque con el arquero | Ninguno: "malísimos y sin gracia" | No | Fui blando: puse 8 a chistes educados. Lazar quiere humor fuerte, casi negro. Un chiste que solo da una sonrisa no pasa de 6, aunque cumpla las 4 pruebas del manual. |
+| 2026-12-19 | 001 Barbados | Dardo de giro ("Pagué la entrada…" / "marcando al rival para que no perdiera") | "Pagué la entrada…" | Ninguno | No | Igual que arriba. |
+| 2026-12-19 | 001 Barbados | Dardo de remate ("Sí, gol en contra. El más útil del partido." / "La regla pedía que todo partido tuviera ganador…") | "Sí, gol en contra. El más útil del partido." | Ninguno | No | Igual que arriba. |
 
 ## Racha
 
