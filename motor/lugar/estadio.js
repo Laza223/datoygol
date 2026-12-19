@@ -17,10 +17,45 @@ import * as T from "./texturas.js";
 import { atlasHinchada } from "../personaje.js";
 
 export const CANCHA = { largo: 100, ancho: 64 };
+let _halo = null;
+const _cb = new THREE.Color();
+const HALO = () => _halo || (_halo = T.halo());
 const LX = 50, LZ = 32;
 
+// Borde iluminado (como el rebote del cielo o de los focos en los contornos): lo regula la luz.
+// `noche` (0 a 1) apaga lo que queda lejos de la cancha: de noche solo brilla el estadio.
+export const BORDE = { color: { value: new THREE.Color("#ffd2b0") }, fuerza: { value: 0.25 }, noche: { value: 0 } };
+
+// Agrega el borde iluminado a un material estándar (y un pedazo de shader extra opcional).
+function conBorde(mat, extra = null) {
+  mat.onBeforeCompile = (sh) => {
+    sh.uniforms.uBordeColor = BORDE.color;
+    sh.uniforms.uBordeFuerza = BORDE.fuerza;
+    sh.uniforms.uNoche = BORDE.noche;
+    sh.vertexShader = sh.vertexShader
+      .replace("#include <common>", "#include <common>\nvarying vec3 vMundoB;")
+      .replace("#include <project_vertex>", `#include <project_vertex>
+        {
+          vec4 mw = vec4(transformed, 1.0);
+          #ifdef USE_INSTANCING
+          mw = instanceMatrix * mw;
+          #endif
+          vMundoB = (modelMatrix * mw).xyz;
+        }`);
+    sh.fragmentShader = sh.fragmentShader
+      .replace("#include <common>", "#include <common>\nuniform vec3 uBordeColor; uniform float uBordeFuerza; uniform float uNoche; varying vec3 vMundoB;")
+      .replace("#include <opaque_fragment>", `float fres = pow(1.0 - clamp(dot(normalize(normal), normalize(vViewPosition)), 0.0, 1.0), 3.0);
+        outgoingLight += uBordeColor * fres * uBordeFuerza * diffuseColor.rgb;
+        float pileta = mix(0.18, 1.0, 1.0 - smoothstep(92.0, 200.0, length(vMundoB.xz * vec2(0.85, 1.0))));
+        outgoingLight *= mix(1.0, pileta, uNoche);
+        #include <opaque_fragment>`);
+    if (extra) extra(sh);
+  };
+  return mat;
+}
+
 function std(opc) {
-  return new THREE.MeshStandardMaterial({ roughness: 0.88, metalness: 0, ...opc });
+  return conBorde(new THREE.MeshStandardMaterial({ roughness: 0.88, metalness: 0, ...opc }));
 }
 
 function caja(nombre, x0, y0, z0, x1, y1, z1) {
@@ -36,7 +71,8 @@ function crearCesped(grupo) {
   const desg = T.desgaste(largo, ancho);
   desg.wrapS = desg.wrapT = THREE.ClampToEdgeWrapping;
   const mat = std({ map: T.cesped(), color: "#ffffff", roughness: 0.95 });
-  mat.onBeforeCompile = (sh) => {
+  mat.onBeforeCompile = ((prev) => (sh) => {
+    prev(sh);
     sh.uniforms.tDesgaste = { value: desg };
     sh.vertexShader = sh.vertexShader
       .replace("#include <common>", "#include <common>\nvarying vec3 vMundo;")
@@ -56,7 +92,7 @@ function crearCesped(grupo) {
         diffuseColor.rgb = mix(diffuseColor.rgb, tierra, dm);
         `,
       );
-  };
+  })(mat.onBeforeCompile);
   const m = new THREE.Mesh(geo, mat);
   m.receiveShadow = true;
   grupo.add(m);
@@ -288,10 +324,31 @@ function crearTribuna({ largo, filas, prof = 0.85, alzada = 0.5, base = 1.4, col
     const ax = Math.abs(n.getX(i)), ay = Math.abs(n.getY(i));
     if (ay > 0.5) uv.setXY(i, p.getX(i) / 6, p.getZ(i) / 6);
     else if (ax > 0.5) uv.setXY(i, p.getZ(i) / 6, p.getY(i) / 6);
-    else uv.setXY(i, p.getX(i) / 6, p.getY(i) / 6);
+    else uv.setXY(i, p.getX(i) / 6, p.getY(i) / 6 + 0.37);
   }
-  const tex = T.hormigon("#bdb3a4", sal);
-  const m = new THREE.Mesh(geo, std({ map: tex }));
+  // cemento gastado (1 textura cada 4 m) con rincones oscuros donde el escalón toca la contrahuella
+  const tex = T.cementoGastado(sal);
+  tex.repeat.set(1.5, 1.5);
+  const matT = conBorde(new THREE.MeshStandardMaterial({ map: tex, roughness: 0.95 }), (sh) => {
+    sh.vertexShader = sh.vertexShader
+      .replace("#include <common>", "#include <common>\nvarying vec3 vLocal; varying vec3 vNorLocal;")
+      .replace("#include <begin_vertex>", "#include <begin_vertex>\nvLocal = position; vNorLocal = normal;");
+    sh.fragmentShader = sh.fragmentShader
+      .replace("#include <common>", "#include <common>\nvarying vec3 vLocal; varying vec3 vNorLocal;")
+      .replace("#include <map_fragment>", `#include <map_fragment>
+        float ao = 1.0;
+        if (vNorLocal.y > 0.5) {
+          float d = fract(-vLocal.z / ${prof.toFixed(3)});
+          ao = mix(1.0, 0.42, smoothstep(0.55, 1.0, d));
+        } else if (vNorLocal.z > 0.5) {
+          float hr = fract((vLocal.y - ${base.toFixed(3)}) / ${alzada.toFixed(3)});
+          ao = mix(0.5, 1.0, smoothstep(0.0, 0.5, hr));
+        }
+        // contra el piso de la explanada, el muro de adelante también se oscurece
+        ao *= mix(0.6, 1.0, smoothstep(0.0, 0.6, vLocal.y));
+        diffuseColor.rgb *= ao;`);
+  });
+  const m = new THREE.Mesh(geo, matT);
   m.castShadow = true;
   m.receiveShadow = true;
   g.add(m);
@@ -307,15 +364,17 @@ function crearTribuna({ largo, filas, prof = 0.85, alzada = 0.5, base = 1.4, col
   // butacas
   const porFila = Math.floor(largo / 0.56);
   const nB = filas * porFila;
-  const butaca = new THREE.BoxGeometry(0.42, 0.12, 0.38);
-  butaca.translate(0, 0.32, 0);
-  const respaldo = new THREE.CylinderGeometry(0.21, 0.21, 0.06, 12, 1, false, 0, Math.PI);
-  respaldo.rotateX(Math.PI / 2);
-  respaldo.translate(0, 0.38, -0.18);
-  const pata = new THREE.BoxGeometry(0.06, 0.3, 0.06);
-  pata.translate(0, 0.15, 0);
-  const geoB = mergeSimple([butaca, respaldo, pata]);
-  const mb = new THREE.InstancedMesh(geoB, std({ roughness: 0.6 }), nB);
+  // butaca de plástico tipo "balde": asiento curvo y respaldo curvo (cáscaras), sobre una pata
+  const asiento = new THREE.CylinderGeometry(0.22, 0.2, 0.36, 12, 1, true, Math.PI * 0.62, Math.PI * 0.76);
+  asiento.rotateX(Math.PI / 2);
+  asiento.scale(1, 0.35, 1);
+  asiento.translate(0, 0.36, 0.02);
+  const respaldo = new THREE.CylinderGeometry(0.23, 0.21, 0.4, 12, 1, true, Math.PI * 0.7, Math.PI * 0.6);
+  respaldo.translate(0, 0.58, 0.05);
+  const pata = new THREE.CylinderGeometry(0.03, 0.04, 0.32, 6);
+  pata.translate(0, 0.16, 0);
+  const geoB = mergeSimple([asiento, respaldo, pata]);
+  const mb = new THREE.InstancedMesh(geoB, std({ roughness: 0.55, side: THREE.DoubleSide }), nB);
   const r = semilla(100 + sal);
   const mat4 = new THREE.Matrix4();
   const col = new THREE.Color();
@@ -325,10 +384,13 @@ function crearTribuna({ largo, filas, prof = 0.85, alzada = 0.5, base = 1.4, col
     const x = -largo / 2 + 0.28 + j * 0.56;
     const y = base + i * alzada;
     const z = -(i * prof + prof * 0.55);
+    // algunas rotas o faltantes, otras descoloridas por el sol
+    const falta = r() < 0.05;
     mat4.makeTranslation(x, y, z);
+    if (falta) mat4.scale(new THREE.Vector3(0.001, 0.001, 0.001));
     mb.setMatrixAt(k, mat4);
     const bloque = Math.floor(j / 14 + i / 5) % colores.length;
-    col.set(colores[bloque]).multiplyScalar(0.5 + r() * 0.15);
+    col.set(colores[bloque]).lerp(new THREE.Color("#e8e2d4"), r() < 0.2 ? 0.35 + r() * 0.3 : r() * 0.12).multiplyScalar(0.55 + r() * 0.15);
     mb.setColorAt(k, col);
     const ocupa = r() < ocupacion;
     if (ocupa) {
@@ -512,10 +574,9 @@ function crearMarcador(local, visita) {
 
 // ---------- torres de luz ----------
 
-function crearTorre(grupo, pos, matLamp, conos) {
+function crearTorre(grupo, pos, matLamp, conos, { alto = 34, mira = null } = {}) {
   const g = new THREE.Group();
   g.position.copy(pos);
-  const alto = 34;
   const matF = std({ color: "#8e939b", roughness: 0.5, metalness: 0.5 });
   const base = 1.6, arriba = 0.7;
   const pata = (sx, sz) => {
@@ -548,8 +609,8 @@ function crearTorre(grupo, pos, matLamp, conos) {
   const panel = new THREE.Mesh(new THREE.BoxGeometry(7, 5, 0.5), [matF, matF, matF, matF, matLamp, matF]);
   cab.add(panel);
   g.add(cab);
-  const mira = new THREE.Vector3(-pos.x * 0.62, -alto - 2, -pos.z * 0.62);
-  cab.lookAt(mira.clone().add(g.position).add(cab.position));
+  const dir = mira ? mira.clone().sub(pos).setY(-alto - 2) : new THREE.Vector3(-pos.x * 0.62, -alto - 2, -pos.z * 0.62);
+  cab.lookAt(dir.clone().add(g.position).add(cab.position));
   // cono de luz (aditivo, se ve con la niebla de noche)
   const cono = new THREE.Mesh(new THREE.CylinderGeometry(3, 26, 70, 24, 1, true), conos);
   cono.geometry.translate(0, -35, 0);
@@ -558,8 +619,13 @@ function crearTorre(grupo, pos, matLamp, conos) {
   cono.lookAt(new THREE.Vector3(0, 0, 0).sub(g.position).add(cab.position).multiplyScalar(1).add(g.position));
   cono.quaternion.copy(cab.quaternion);
   g.add(cono);
+  // halo: el brillo de los focos visto desde lejos (se agranda con el brillo)
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: HALO(), color: "#ffe2b0", transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, fog: false, opacity: 0 }));
+  halo.scale.set(13, 13, 1);
+  halo.position.copy(cab.position).add(new THREE.Vector3(0, 0, 0.8).applyQuaternion(cab.quaternion));
+  g.add(halo);
   grupo.add(g);
-  return { grupo: g, cabeza: new THREE.Vector3().copy(pos).add(cab.position) };
+  return { grupo: g, cabeza: new THREE.Vector3().copy(pos).add(cab.position), halo, cono };
 }
 
 // ---------- vegetación y alrededores ----------
@@ -780,11 +846,31 @@ export function crearEstadio({ local = "BARBADOS", visita = "GRANADA", huecos = 
     return T.textura(c.c, { srgb: false, mip: false });
   })();
   const matCono = new THREE.MeshBasicMaterial({
-    color: "#fff2d0", map: conoTex, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false,
+    color: "#ffe2b0", map: conoTex, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false,
   });
+  // el cono se desvanece en los bordes (se ve como un haz de luz, no como un plástico)
+  matCono.onBeforeCompile = (sh) => {
+    sh.vertexShader = sh.vertexShader
+      .replace("#include <common>", "#include <common>\nvarying vec3 vNorV; varying vec3 vPosV;")
+      .replace("#include <project_vertex>", "#include <project_vertex>\nvNorV = normalize(normalMatrix * normal); vPosV = -mvPosition.xyz;");
+    sh.fragmentShader = sh.fragmentShader
+      .replace("#include <common>", "#include <common>\nvarying vec3 vNorV; varying vec3 vPosV;")
+      .replace("#include <opaque_fragment>", "diffuseColor.a *= pow(abs(dot(normalize(vNorV), normalize(vPosV))), 2.5);\n#include <opaque_fragment>");
+  };
+  // clone() no copia los parches de shader: se los vuelve a poner
+  const clonar = (mt) => { const c = mt.clone(); c.onBeforeCompile = mt.onBeforeCompile; return c; };
   const posTorres = [[-70, -56], [70, -56], [-70, 56], [70, 56]].map(([x, z]) => new THREE.Vector3(x, 0, z));
-  const torres = posTorres.map((p) => crearTorre(grupo, p, matLamp, matCono));
+  // cada torre tiene su propio material para prenderse a su tiempo
+  const torres = posTorres.map((p) => crearTorre(grupo, p, clonar(matLamp), clonar(matCono)));
   for (const p of posTorres) obstaculos.push(caja("torre", p.x - 2.5, 0, p.z - 2.5, p.x + 2.5, 40, p.z + 2.5));
+  // dos torres más bajas a los lados del marcador (se ven prenderse desde la cancha)
+  for (const z of [-13, 13]) {
+    const p = new THREE.Vector3(-86, 0, z);
+    torres.unshift(crearTorre(grupo, p, clonar(matLamp), clonar(matCono), { alto: 24, mira: new THREE.Vector3(-30, 0, z * 0.3) }));
+    obstaculos.push(caja("torre chica", p.x - 2.5, 0, p.z - 2.5, p.x + 2.5, 30, p.z + 2.5));
+  }
+  // orden de encendido (en fracción de la perilla `focos`): primero las del marcador
+  const demora = [0, 0.12, 0.3, 0.42, 0.5, 0.6];
 
   // palmeras: atrás del marcador, en las esquinas y en el extremo abierto del este
   const listaP = [];
@@ -798,7 +884,10 @@ export function crearEstadio({ local = "BARBADOS", visita = "GRANADA", huecos = 
 
   crearAlrededores(grupo);
 
-  function actualizar(t, { focos = 0, tinteHinchada = null, agite = 0.3 } = {}) {
+  function actualizar(t, { focos = 0, tinteHinchada = null, agite = 0.3, noche = 0 } = {}) {
+    BORDE.noche.value = noche;
+    BORDE.fuerza.value = 0.25 + noche * 0.2 + focos * 0.15;
+    BORDE.color.value.set("#ffd2b0").lerp(_cb.set("#ffe6c4"), focos);
     for (const tb of tribunas) {
       tb.hinchada.uniformes.uTiempo.value = t;
       tb.hinchada.uniformes.uAgite.value = agite;
@@ -806,14 +895,21 @@ export function crearEstadio({ local = "BARBADOS", visita = "GRANADA", huecos = 
     }
     // la principal está bajo el techo: un poco más oscura
     if (tinteHinchada) principal.hinchada.material.color.multiplyScalar(0.78);
-    matLamp.emissiveIntensity = focos * 7;
-    matCono.opacity = focos * 0.07;
+    torres.forEach((tr, i) => {
+      const k = Math.min(1, Math.max(0, (focos - demora[i]) / 0.3));
+      const lamp = tr.grupo.children.find((c) => c.isGroup).children[0].material[4];
+      lamp.emissiveIntensity = k * 9;
+      tr.cono.material.opacity = k * 0.05;
+      tr.halo.material.opacity = k;
+      tr.halo.material.color.setRGB(1.6, 1.3, 0.85).multiplyScalar(0.6 + k * 0.4);
+    });
     palmeras.mover(t);
     tickBanderines(t);
   }
 
   return {
     grupo, obstaculos, marcador, arcos: { oeste: arcoOeste, este: arcoEste }, actualizar,
-    torres: torres.map((tr) => tr.cabeza), tribunas: { principal, sur, oeste },
+    // para la luz, las cuatro torres de las esquinas (las dos chicas van primero en la lista interna)
+    torres: torres.slice(2).map((tr) => tr.cabeza), tribunas: { principal, sur, oeste }, BORDE,
   };
 }

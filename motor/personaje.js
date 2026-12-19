@@ -790,16 +790,18 @@ export function crearPersonaje(opciones = {}) {
 
 // ---------- hinchada: atlas de muchos hinchas chiquitos ----------
 
-export function atlasHinchada({ columnas = 16, filas = 4, celda = 128, paleta } = {}) {
+export function atlasHinchada({ columnas = 16, filas = 6, celda = 160, paleta } = {}) {
   const c = document.createElement("canvas");
   c.width = columnas * celda;
   c.height = filas * celda * 1.5;
   const x = c.getContext("2d");
   const ch = celda * 1.5;
-  const pieles = ["#f1c9a0", "#d9a074", "#b98258", "#8a5a3c", "#5e3a26", "#3f2618"];
+  const pieles = ["#f1c9a0", "#e2b48a", "#d9a074", "#b98258", "#8a5a3c", "#5e3a26", "#3f2618"];
+  const pelos = ["#1f150f", "#1f150f", "#3a2416", "#6a4a2a", "#a8732f", "#d8c9a8", "#8a8a8a"];
   const cols = paleta || [
     ["#1b4fd8", "#ffd21a"], ["#ffd21a", "#1b4fd8"], ["#1b4fd8", "#ffffff"], ["#ffffff", "#1b4fd8"],
     ["#e8262b", "#ffd21a"], ["#0b8a6a", "#ffd21a"], ["#f4f0e6", "#9a9a9a"], ["#ff7a1a", "#ffffff"],
+    ["#2a2a2a", "#ffd21a"], ["#e85a9a", "#ffffff"],
   ];
   let n = 0;
   for (let j = 0; j < filas; j++) for (let i = 0; i < columnas; i++, n++) {
@@ -808,51 +810,137 @@ export function atlasHinchada({ columnas = 16, filas = 4, celda = 128, paleta } 
     x.save();
     x.translate(ox + celda / 2, oy + ch);
     const s = celda / 128;
-    x.scale(s, s);
+    // un poco de variación de tamaño (flacos, gordos, chicos)
+    const gordo = 0.88 + r(20) * 0.3, alto = 0.9 + r(21) * 0.14;
+    x.scale(s * 0.92, s * 0.92 * alto);
     const piel = pieles[Math.floor(r(1) * pieles.length)];
     const [cb, cd] = cols[Math.floor(r(2) * cols.length)];
-    const brazosArriba = r(3) < 0.3;
+    const gesto = Math.floor(r(11) * 6); // 0 sonrisa, 1 grito, 2 "o", 3 bronca, 4 dientes, 5 cara de nada
+    const brazosArriba = r(3) < 0.28 || (gesto === 1 && r(3) < 0.6);
+    const manosCabeza = !brazosArriba && r(12) < 0.14;
     x.lineJoin = "round"; x.lineCap = "round";
-    // brazos
+    const brazo = (x0, y0, x1, y1, x2, y2) => {
+      x.strokeStyle = LINEA; x.lineWidth = 21;
+      x.beginPath(); x.moveTo(x0, y0); x.quadraticCurveTo(x1, y1, x2, y2); x.stroke();
+      x.strokeStyle = cb; x.lineWidth = 12; x.stroke();
+      x.fillStyle = piel; x.beginPath(); x.arc(x2, y2, 8, 0, 7); x.fill(); x.lineWidth = 4; x.strokeStyle = LINEA; x.stroke();
+    };
     if (brazosArriba) {
-      for (const lado of [-1, 1]) {
-        x.strokeStyle = LINEA; x.lineWidth = 20;
-        x.beginPath(); x.moveTo(lado * 30, -95); x.lineTo(lado * 46, -170); x.stroke();
-        x.strokeStyle = piel; x.lineWidth = 11; x.stroke();
-      }
+      const ab = r(13) * 14;
+      for (const lado of [-1, 1]) brazo(lado * 32 * gordo, -90, lado * (52 + ab), -130, lado * (40 + ab), -182);
     }
     // torso
     x.beginPath();
-    x.moveTo(-46, 0); x.lineTo(-44, -88); x.quadraticCurveTo(0, -110, 44, -88); x.lineTo(46, 0);
+    x.moveTo(-46 * gordo, 0); x.lineTo(-44 * gordo, -88); x.quadraticCurveTo(0, -112, 44 * gordo, -88); x.lineTo(46 * gordo, 0);
     x.closePath();
     x.fillStyle = cb; x.fill();
-    if (r(4) < 0.5) { x.save(); x.clip(); x.fillStyle = cd; x.fillRect(-50, -70, 100, 16); x.restore(); }
+    x.save(); x.clip();
+    const dib = r(4);
+    x.fillStyle = cd;
+    if (dib < 0.3) x.fillRect(-60, -70, 120, 16);
+    else if (dib < 0.5) for (let k = -3; k <= 3; k++) x.fillRect(k * 18 - 5, -110, 10, 120);
+    else if (dib < 0.62) { x.beginPath(); x.moveTo(-60, -100); x.lineTo(60, 0); x.lineTo(60, -24); x.lineTo(-40, -110); x.fill(); }
+    x.restore();
     x.lineWidth = 6; x.strokeStyle = LINEA; x.stroke();
+    // bufanda
+    if (r(14) < 0.22) {
+      x.fillStyle = cd; x.beginPath(); x.roundRect(-34, -104, 68, 18, 8); x.fill(); x.lineWidth = 5; x.stroke();
+      x.fillRect(14, -92, 14, 40); x.strokeRect(14, -92, 14, 40);
+    }
     // cabeza
-    const hy = -140;
+    const hy = -142;
+    const ca = 37 + r(15) * 5, cl = 39 + r(16) * 4;
+    const largo = r(5) < 0.16;
+    const colPelo = pelos[Math.floor(r(6) * pelos.length)];
+    if (largo) { // pelo largo: atrás de la cabeza
+      x.fillStyle = colPelo; x.beginPath(); x.roundRect(-ca - 6, hy - 30, (ca + 6) * 2, 78, 22); x.fill(); x.lineWidth = 6; x.stroke();
+    }
     x.beginPath();
-    x.ellipse(0, hy, 38, 40, 0, 0, Math.PI * 2);
-    x.fillStyle = piel; x.fill(); x.lineWidth = 6; x.stroke();
-    const pelo = r(5);
-    x.fillStyle = r(6) < 0.8 ? "#1f150f" : "#6a4a2a";
-    if (pelo < 0.35) { x.beginPath(); x.ellipse(0, hy - 22, 36, 20, 0, Math.PI, 0); x.fill(); x.stroke(); }
-    else if (pelo < 0.55) { x.beginPath(); x.arc(0, hy - 12, 44, Math.PI * 1.02, Math.PI * 1.98); x.fill(); x.stroke(); }
-    else if (pelo < 0.75) {
+    x.ellipse(0, hy, ca, cl, 0, 0, Math.PI * 2);
+    x.fillStyle = piel; x.fill(); x.lineWidth = 6; x.strokeStyle = LINEA; x.stroke();
+    // cachetes con color en los que gritan
+    if (gesto === 1 || gesto === 3) { x.fillStyle = "rgba(220,70,60,0.35)"; x.beginPath(); x.arc(-22, hy + 12, 9, 0, 7); x.arc(22, hy + 12, 9, 0, 7); x.fill(); }
+    // pintura de cara
+    if (r(17) < 0.12) { x.fillStyle = cb; x.fillRect(-30, hy + 4, 14, 6); x.fillStyle = cd; x.fillRect(16, hy + 4, 14, 6); }
+    const pelo = r(18);
+    x.fillStyle = colPelo; x.strokeStyle = LINEA; x.lineWidth = 6;
+    if (largo || pelo < 0.3) { x.beginPath(); x.ellipse(0, hy - 22, ca, 21, 0, Math.PI, 0); x.fill(); x.stroke(); }
+    else if (pelo < 0.45) { // rulos
+      for (let k = -2; k <= 2; k++) { x.beginPath(); x.arc(k * 14, hy - 32 + Math.abs(k) * 4, 13, 0, 7); x.fill(); x.stroke(); }
+    } else if (pelo < 0.62) {
       // gorrita
       x.fillStyle = r(7) < 0.5 ? cb : cd;
-      x.beginPath(); x.ellipse(0, hy - 20, 38, 24, 0, Math.PI, 0); x.fill(); x.stroke();
-      x.beginPath(); x.ellipse(18, hy - 20, 30, 8, 0, 0, Math.PI * 2); x.fill(); x.stroke();
+      x.beginPath(); x.ellipse(0, hy - 20, ca + 1, 25, 0, Math.PI, 0); x.fill(); x.stroke();
+      const v = r(19) < 0.5 ? 1 : -1;
+      x.beginPath(); x.ellipse(v * 20, hy - 20, 30, 8, 0, 0, Math.PI * 2); x.fill(); x.stroke();
+    } else if (pelo < 0.72) { // pelado
+      x.strokeStyle = "rgba(255,255,255,0.45)"; x.lineWidth = 4; x.beginPath(); x.arc(-8, hy - 22, 12, Math.PI * 1.1, Math.PI * 1.5); x.stroke();
+    } else if (pelo < 0.8) { // vincha
+      x.beginPath(); x.ellipse(0, hy - 22, ca, 20, 0, Math.PI, 0); x.fill(); x.stroke();
+      x.fillStyle = cd; x.fillRect(-ca, hy - 22, ca * 2, 9); x.strokeRect(-ca, hy - 22, ca * 2, 9);
+    } else { // rapado
+      x.fillStyle = colPelo; x.globalAlpha = 0.55; x.beginPath(); x.ellipse(0, hy - 18, ca - 2, 22, 0, Math.PI, 0); x.fill(); x.globalAlpha = 1;
     }
     // cara
-    x.fillStyle = LINEA;
     const mira = (r(8) - 0.5) * 8;
-    x.beginPath(); x.arc(-13 + mira, hy + 2, 5, 0, 7); x.arc(13 + mira, hy + 2, 5, 0, 7); x.fill();
+    const ojoY = hy + 2;
+    const grande = gesto === 2 || gesto === 1;
+    x.strokeStyle = LINEA;
+    for (const lado of [-1, 1]) {
+      const ex = lado * 13 + mira;
+      if (gesto === 0 && r(22) < 0.5) { // ojos cerrados de risa
+        x.lineWidth = 5; x.beginPath(); x.arc(ex, ojoY + 3, 6, Math.PI * 1.1, Math.PI * 1.9); x.stroke();
+      } else {
+        x.fillStyle = "#ffffff"; x.beginPath(); x.ellipse(ex, ojoY, grande ? 9 : 7, grande ? 10 : 8, 0, 0, 7); x.fill();
+        x.lineWidth = 3.5; x.stroke();
+        x.fillStyle = LINEA; x.beginPath(); x.arc(ex + mira * 0.3, ojoY + 1, grande ? 3.5 : 4, 0, 7); x.fill();
+      }
+      // cejas: el gesto está acá
+      x.lineWidth = 6;
+      x.beginPath();
+      const cy = ojoY - (grande ? 17 : 14);
+      if (gesto === 3) { x.moveTo(ex - lado * 10, cy - 3); x.lineTo(ex + lado * 9, cy + 6); }
+      else if (gesto === 2 || gesto === 1) { x.moveTo(ex - 9, cy + 1); x.quadraticCurveTo(ex, cy - 8, ex + 9, cy + 1); }
+      else if (gesto === 5) { x.moveTo(ex - 9, cy + 2); x.lineTo(ex + 9, cy + (lado > 0 ? -3 : 2)); }
+      else { x.moveTo(ex - 8, cy); x.quadraticCurveTo(ex, cy - 4, ex + 8, cy); }
+      x.stroke();
+    }
+    // bigote / barba
+    const barba = r(23);
+    if (barba < 0.14) { x.fillStyle = colPelo; x.beginPath(); x.ellipse(mira, hy + 30, 26, 14, 0, 0, Math.PI); x.fill(); }
+    // boca
+    const by = hy + 20;
     x.lineWidth = 5;
-    x.beginPath();
-    if (r(9) < 0.5) { x.arc(mira, hy + 16, 10, 0.2, Math.PI - 0.2); } else { x.moveTo(-8 + mira, hy + 20); x.lineTo(8 + mira, hy + 20); }
-    x.stroke();
+    if (gesto === 0) { x.beginPath(); x.arc(mira, by - 4, 12, 0.25, Math.PI - 0.25); x.stroke(); }
+    else if (gesto === 1) { // grito: boca grande abierta con lengua
+      x.fillStyle = "#4a1414"; x.beginPath(); x.ellipse(mira, by + 4, 13, 15, 0, 0, 7); x.fill(); x.stroke();
+      x.fillStyle = "#e0606a"; x.beginPath(); x.ellipse(mira, by + 13, 8, 4, 0, 0, 7); x.fill();
+      x.fillStyle = "#ffffff"; x.fillRect(mira - 9, by - 10, 18, 4);
+    } else if (gesto === 2) { x.fillStyle = "#4a1414"; x.beginPath(); x.ellipse(mira, by + 3, 6, 8, 0, 0, 7); x.fill(); x.stroke(); }
+    else if (gesto === 3) { x.beginPath(); x.moveTo(mira - 12, by + 8); x.quadraticCurveTo(mira, by - 2, mira + 12, by + 8); x.stroke(); }
+    else if (gesto === 4) {
+      x.fillStyle = "#ffffff"; x.beginPath(); x.moveTo(mira - 15, by - 2); x.quadraticCurveTo(mira, by + 18, mira + 15, by - 2); x.closePath(); x.fill(); x.stroke();
+      x.lineWidth = 2.5; x.beginPath(); x.moveTo(mira - 14, by + 2); x.lineTo(mira + 14, by + 2); x.stroke();
+    } else { x.beginPath(); x.moveTo(mira - 9, by + 2); x.lineTo(mira + 8, by); x.stroke(); }
+    if (barba >= 0.14 && barba < 0.34) { // bigote
+      x.fillStyle = colPelo === "#d8c9a8" ? "#8a7a5a" : colPelo;
+      x.beginPath(); x.ellipse(mira - 8, by - 7, 10, 5, -0.2, 0, 7); x.ellipse(mira + 8, by - 7, 10, 5, 0.2, 0, 7); x.fill();
+    }
+    // anteojos
+    if (r(24) < 0.13) {
+      x.lineWidth = 4; x.strokeStyle = LINEA;
+      const negros = r(25) < 0.5;
+      for (const lado of [-1, 1]) {
+        x.beginPath(); x.roundRect(lado * 13 + mira - 11, ojoY - 9, 22, 17, 5);
+        if (negros) { x.fillStyle = "#1a1a24"; x.fill(); }
+        x.stroke();
+      }
+      x.beginPath(); x.moveTo(mira - 2, ojoY - 2); x.lineTo(mira + 2, ojoY - 2); x.stroke();
+    }
+    // manos a la cabeza (el "nooo")
+    if (manosCabeza) for (const lado of [-1, 1]) brazo(lado * 34 * gordo, -88, lado * 64, -120, lado * 36, hy - 18);
     // banderita
-    if (r(10) < 0.12 && !brazosArriba) {
+    if (r(10) < 0.12 && !brazosArriba && !manosCabeza) {
       x.strokeStyle = LINEA; x.lineWidth = 5;
       x.beginPath(); x.moveTo(40, -20); x.lineTo(40, -190); x.stroke();
       x.fillStyle = cb; x.fillRect(40, -190, 50, 34); x.strokeRect(40, -190, 50, 34);

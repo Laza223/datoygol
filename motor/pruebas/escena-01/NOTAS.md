@@ -53,3 +53,24 @@ Qué todavía no llega (honesto):
 - **La noche** nuestra es azul parejo; la de ellos tiene luna, faroles cálidos y contraste fuerte entre luz y sombra.
 - **El faro (Cimientos)** está más cerca de nuestro nivel que Ricks Clips: modelos simples con textura y mucho color. En eso estamos parejos o arriba en cantidad de elementos; ellos ganan en la gradación de color (todo tirado a rosa) y en el desenfoque de movimiento más fuerte.
 - La hinchada de lejos funciona; de cerca son caritas simples. Está bien para el fondo, no para un primer plano.
+
+### Ronda 3 (`comparacion-3.png`, solo la B)
+Lazar eligió la B (sin avatar, voz en off). La A quedó como está, sin tocar.
+Render: `renders/b-sin-avatar-r3.mp4`, 30 fps, 1080x1920, 15 s, **14 min 30 s**.
+
+Qué se hizo, en el orden pedido:
+1. **Tribunas**: cemento gastado pintado por código (manchas de humedad, chorreaduras de óxido, pintura azul y amarilla saltada, grietas) y rincones oscuros donde el escalón toca la contrahuella y donde el muro toca el piso. Butacas nuevas tipo "balde" (asiento y respaldo curvos sobre una pata), 5 % faltantes y 20 % descoloridas por el sol.
+2. **Luz**: borde iluminado en todos los materiales del estadio (más fuerte de noche y con los focos). El rebote quedó falso (oclusión pintada en el shader de la tribuna), no calculado.
+3. **Noche**: cielo más oscuro, menos luz ambiente, luz de torres cálida. Dos torres nuevas a los costados del marcador que se ven prender en el contrapicado; las seis se prenden de a una, con halo en el foco y haz que se desvanece en los bordes. Lo que queda lejos de la cancha se oscurece de noche (el estadio es la única isla de luz).
+4. **Hinchada**: 96 hinchas distintos (antes 64) con ojos con blanco, cejas que marcan el gesto (risa, grito con lengua, "o", bronca, dientes, cara de nada), anteojos, bigote, barba, bufanda, pelo largo, rulos, pelados, vinchas, pintura de cara, manos a la cabeza, cuerpos más gordos o flacos.
+5. **Final**: grúa que sale del hincha y sube hasta ver el estadio entero de noche, con el mar y los cerros oscuros atrás.
+6. **Nubes**: fuera las manchas del cielo; ahora son nubes de dibujo (bolas con base plana, claras arriba y violetas abajo) como cartones lejanos que toman el color de la hora.
+
+Qué mejoró (se ve en la hoja): la hinchada de cerca dejó de ser caritas iguales, cada uno reacciona distinto; el contrapicado tiene torres que se prenden con halo; el final muestra el estadio entero; las nubes se leen como nubes.
+
+Qué todavía no llega (honesto):
+- **Ricks Clips sigue arriba en material y luz.** Lo nuestro mejoró en los primeros planos de tribuna, pero el cemento casi no se ve porque la gente lo tapa, y las butacas vacías en primer plano (toma del hincha) se ven como formas amarillas dobladas, no como plástico. Ellos tienen piedra, tela y oro con textura pintada a mano; nosotros, cemento y plástico procedurales.
+- **El rebote de luz es falso.** Rincones oscuros pintados en las tribunas y borde iluminado; no hay luz que rebote de verdad. Los personajes son cartones planos: no reciben el borde iluminado.
+- **La noche del final**: el pasto iluminado sigue muy verde y parejo; se lee "estadio de noche" por el cielo, el fondo oscuro y las torres, pero el contraste dentro de la cancha es bajo. En el último cuadro el marcador 2-2 queda fuera de cuadro (antes dominaba; ahora no aparece).
+- En la subida de la grúa (13 a 14 s) el desenfoque de movimiento es fuerte: queda cinematográfico, pero un cuadro suelto se ve borroso.
+- `check`: 0 errores. Aviso: `canvas_content_at_edge` (el 3D va a sangre, es a propósito).

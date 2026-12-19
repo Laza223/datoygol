@@ -96,7 +96,13 @@ if (contradiccion && palabras(contradiccion) > 12)
 // Primera frase
 if (lineas[0]) {
   const n = palabras(lineas[0]);
-  if (n > 14) errores.push(`La primera frase tiene ${n} palabras (máximo 14).`);
+  // Si la primera frase es el gancho que eligió o escribió Lazar (ganchos.md), su gusto manda sobre el tope de 14.
+  const rutaGanchos = join(dir, "ganchos.md");
+  const ganchos = existsSync(rutaGanchos) ? readFileSync(rutaGanchos, "utf8").replace(/\r/g, "") : "";
+  const esDeLazar =
+    /Elegido \(Lazar/.test(ganchos) && ganchos.includes(sinMarcas(lineas[0]).trim());
+  if (n > 14 && esDeLazar) ok.push(`Primera frase: ${n} palabras (gancho elegido por Lazar; su gusto manda sobre el tope de 14).`);
+  else if (n > 14) errores.push(`La primera frase tiene ${n} palabras (máximo 14).`);
   else ok.push(`Primera frase: ${n} palabras.`);
   if (/^[¿¡]?\s*sab[ií]as que/i.test(sinMarcas(lineas[0])))
     errores.push('La primera frase arranca con "¿Sabías que...?".');

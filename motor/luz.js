@@ -3,7 +3,8 @@
 // 1 = noche) y `focos` (0 = torres apagadas, 1 = prendidas). La escena las mueve con el tiempo.
 
 import * as THREE from "three";
-import { clamp, mezcla } from "./azar.js";
+import { clamp, mezcla, semilla } from "./azar.js";
+import { nube } from "./lugar/texturas.js";
 
 const PALETAS = [
   {
@@ -18,16 +19,16 @@ const PALETAS = [
     h: 0.5,
     zen: "#1d1a72", mid: "#6e2f94", hor: "#ff7d6c", sol: "#ff9466",
     solI: 1.6, elev: 4, glow: 0.9,
-    hemiCielo: "#b8a8f0", hemiSuelo: "#4a4448", hemiI: 1.7,
+    hemiCielo: "#b8a8f0", hemiSuelo: "#4a4448", hemiI: 1.45,
     niebla: "#b86a8e", nieblaDens: 0.0048,
     nube: "#ff9c8a", nubeSombra: "#4b2a78", estrellas: 0.0,
   },
   {
     h: 1.0,
-    zen: "#0c0752", mid: "#22168e", hor: "#4a3cb0", sol: "#9fb4ff",
+    zen: "#05062e", mid: "#14116a", hor: "#352c8e", sol: "#9fb4ff",
     solI: 0.45, elev: 38, glow: 0.15,
-    hemiCielo: "#7080c8", hemiSuelo: "#252a40", hemiI: 1.1,
-    niebla: "#2a2470", nieblaDens: 0.0055,
+    hemiCielo: "#4a58b0", hemiSuelo: "#1c1a2c", hemiI: 0.5,
+    niebla: "#1a1652", nieblaDens: 0.005,
     nube: "#4a3a9a", nubeSombra: "#160f4a", estrellas: 1,
   },
 ];
@@ -98,17 +99,7 @@ void main() {
   float cercaSol = pow(max(dot(d, sdn), 0.0), 5.0);
   col += cSol * rayos * cercaSol * 0.32 * solVis * glow;
 
-  // nubes de dibujo: manchas con borde definido, claras del lado del sol y violetas abajo
-  vec2 uv = d.xz / (max(h, 0.0) + 0.16);
-  vec2 corr = vec2(tiempo * 0.012, 0.0);
-  float n = fbm(uv * 0.5 + corr);
-  float nAb = fbm(uv * 0.5 + corr + vec2(0.0, 0.06));
-  float cob = smoothstep(0.585, 0.63, n) * smoothstep(0.015, 0.12, h) * (1.0 - smoothstep(0.5, 0.85, h));
-  float lado = clamp(0.35 + (n - nAb) * 9.0 + pow(az, 2.0) * 0.45 + smoothstep(0.6, 0.75, n) * 0.3, 0.0, 1.0);
-  vec3 cn = mix(cNubeSombra, cNube, lado);
-  // borde brillante de la nube del lado del sol
-  cn += cSol * 0.35 * smoothstep(0.56, 0.585, n) * (1.0 - smoothstep(0.585, 0.62, n)) * pow(az, 2.0) * solVis;
-  col = mix(col, cn, cob * 0.95);
+  float cob = 0.0; // las nubes ahora son dibujos aparte (sprites), no manchas del shader
 
   // sol: disco y halo
   float s = max(dot(d, sd), 0.0);
@@ -156,6 +147,24 @@ export function crearLuz(escena, { torres = [] } = {}) {
   cielo.frustumCulled = false;
   cielo.renderOrder = -10;
   escena.add(cielo);
+
+  // nubes de dibujo: cartones lejanos alrededor del estadio, más en el oeste (donde se pone el sol)
+  const nubes = [];
+  const rn = semilla(310);
+  for (let i = 0; i < 16; i++) {
+    const ang = Math.PI + (rn() - 0.5) * Math.PI * (i < 9 ? 0.9 : 2.0);
+    const dist = 520 + rn() * 220;
+    const elev = THREE.MathUtils.degToRad(5 + rn() * 14);
+    const tex = nube(i % 6);
+    tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping;
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthWrite: false, fog: false }));
+    const ancho = 120 + rn() * 170;
+    sp.scale.set(ancho, ancho / 2, 1);
+    sp.position.set(Math.cos(ang) * dist, Math.tan(elev) * dist, Math.sin(ang) * dist);
+    sp.renderOrder = -9;
+    escena.add(sp);
+    nubes.push(sp);
+  }
 
   const hemi = new THREE.HemisphereLight("#ffffff", "#444444", 1);
   escena.add(hemi);
@@ -216,14 +225,14 @@ export function crearLuz(escena, { torres = [] } = {}) {
 
     hemi.color.copy(colorEn("hemiCielo", hora, tmp));
     hemi.groundColor.copy(colorEn("hemiSuelo", hora, tmp));
-    hemi.intensity = colorEn("hemiI", hora) + focos * 0.6;
+    hemi.intensity = colorEn("hemiI", hora) + focos * 0.25;
 
     // luz clave: sol -> torre según los focos
     const solI = colorEn("solI", hora);
-    const torreI = 3.2 * focos;
+    const torreI = 3.6 * focos;
     dirKey.copy(dirSol).multiplyScalar(solI).addScaledVector(dirTorre, torreI).normalize();
     sol.intensity = Math.max(solI, 0) * (1 - focos * 0.85) + torreI;
-    sol.color.copy(colorEn("sol", hora, tmp)).lerp(_c1.set("#fff0d8"), clamp(focos * 1.2));
+    sol.color.copy(colorEn("sol", hora, tmp)).lerp(_c1.set("#ffd6a0"), clamp(focos * 1.2));
     sol.position.copy(foco).addScaledVector(dirKey, 160);
     sol.target.position.copy(foco);
     const cam = sol.shadow.camera;
@@ -231,7 +240,9 @@ export function crearLuz(escena, { torres = [] } = {}) {
     cam.top = radioSombra; cam.bottom = -radioSombra;
     cam.updateProjectionMatrix();
 
-    rellenos.forEach((l, i) => { l.intensity = focos * (i === 0 ? 1.1 : 0.8); });
+    rellenos.forEach((l, i) => { l.intensity = focos * (i === 0 ? 1.0 : 0.7); l.color.set(i === 1 ? "#ffe6c0" : "#ffcf94"); });
+    // nubes: color según la hora (de día claras, de noche casi siluetas)
+    nubes.forEach((n) => n.material.color.copy(colorEn("nube", hora, tmp)).multiplyScalar(1.15));
 
     escena.fog.color.copy(colorEn("niebla", hora, tmp));
     escena.fog.density = colorEn("nieblaDens", hora);

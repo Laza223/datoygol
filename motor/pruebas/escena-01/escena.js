@@ -66,7 +66,10 @@ const tomas = [
       { t: CORTE_HINCHA, pos: [-62.6, 3.9, 0.4], mira: [-68.6, 4.1, 2.6], fov: 40 },
       { t: 11.0, pos: [-65.0, 4.55, 2.1], mira: [-68.6, 4.25, 3.0], fov: 38 },
       { t: 12.1, pos: [-65.15, 4.6, 2.2], mira: [-68.6, 4.3, 3.0], fov: 38 },
-      { t: 15.0, pos: [-45.5, 3.4, 11.5], mira: [-72, 7.2, 0.5], fov: 52 },
+      // grúa: se aleja hasta ver el estadio entero de noche, con las torres prendidas
+      { t: 13.0, pos: [-60.5, 7.5, 6.5], mira: [-66.5, 4.6, 2.6], fov: 42 },
+      { t: 14.0, pos: [-25, 32, 40], mira: [-52, 2, 0], fov: 48 },
+      { t: 15.0, pos: [55, 46, 125], mira: [-22, 2, -8], fov: 50 },
     ],
   },
 ];
@@ -82,7 +85,7 @@ function luzEn(t) {
   if (t > LUCES) {
     const d = t - LUCES;
     const parpadeo = d < 0.5 ? (Math.floor(d * 20) % 3 === 0 ? 0.25 : 1) : 1;
-    focos = clamp(d / 0.7) * parpadeo;
+    focos = clamp(d / 1.5) * parpadeo;
   }
   return { hora, focos };
 }
@@ -259,7 +262,7 @@ export function iniciar({ narrador = false } = {}) {
       // color de la luz sobre los cartones (personajes y gente)
       tinte.copy(tSol).lerp(tCrep, clamp(hora / 0.5)).lerp(tNoche, clamp((hora - 0.5) / 0.5)).lerp(tFocos, focos * 0.75);
       tinteH.copy(tinte).multiplyScalar(0.9);
-      estadio.actualizar(t, { focos, tinteHinchada: tinteH, agite: t > CORTE_HINCHA ? 0.08 : 0.35 });
+      estadio.actualizar(t, { focos, tinteHinchada: tinteH, agite: t > CORTE_HINCHA ? 0.08 : 0.35, noche: clamp((hora - 0.55) / 0.4) });
       estadio.marcador.poner(2, t < CAMBIO_MARCADOR ? 1 : 2, t > CAMBIO_MARCADOR - 0.5 && t < CAMBIO_MARCADOR + 0.6 ? Math.floor(t * 14) % 2 : 1);
 
       // red del arco
