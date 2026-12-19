@@ -35,6 +35,13 @@ No editás nada. Devolvés un veredicto.
 - tramos quietos de más de 4 segundos;
 - cualquier cosa que "parezca hecha con Paint".
 
+## Polémicas
+
+Si la pieza es una Polémica (`manual/formatos.md`), la vara principal es: **¿hace que alguien escriba un comentario enojado o se lo mande a un hincha rival en los primeros 3 segundos?**
+- Si es tibia o equilibrada, cae.
+- Si el veneno está en un dato y no en la opinión, cae.
+- Si insinúa un delito no probado, no va.
+
 ## Puntaje
 
 Del 1 al 10, donde 7 significa "a Lazar le frenaría el dedo". **Pasa con 8 o más** y ninguna regla de "Lo descarto si…" rota. Una sola regla rota = no pasa, aunque el resto sea excelente.

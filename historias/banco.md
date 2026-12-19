@@ -423,3 +423,14 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 | Argentina–Perú 1978 | No investigada. Nunca probado: si se abre, entra solo si el guion deja clarísimo qué es hecho y qué es versión. |
 | Descensos suspendidos / reglas cambiadas con el torneo empezado | No investigadas. Hay material posible en 2014 (La Gaceta cita el cambio de formato con el torneo ya en marcha) pero no alcanzó a verificar 2 fuentes por caso. |
 | Datos de "récord" (tanda más larga, récord Guinness de Argentinos–Racing) | Una búsqueda sugirió que fue "la tanda más larga del fútbol argentino" pero ninguna fuente abierta lo confirma. |
+
+## Polémicas
+
+Formato en `manual/formatos.md`. Cada polémica lleva datos firmes de los dos lados (2 fuentes cada uno), la pregunta picante y hasta cuándo sirve.
+
+### Ideas de Lazar (2026-12-19). SIN VERIFICAR: ninguna tiene fuentes todavía
+- **¿Qué pesa más?** Que te ganen casi todos los equipos de tu liga en un año y descender, o perder una final delante del mundo contra tu rival de toda la vida (River/Boca).
+- **Arsenal:** de ganar la Sudamericana con el presidente de la AFA de hincha a descender a la C. El dato va firme; lo de la AFA, solo como ironía ("casualidad, seguro"), sin afirmar ayuda.
+- **¿Quién es más grande?** Racing o Estudiantes, Racing o San Lorenzo, Vélez…
+- **¿Los Galácticos que le ganó Boca eran tan buenos como dicen los bosteros?**
+- **Boca y los títulos en un año** (Lazar recuerda "9 o algo así" antes de perder la final con River; hay que verificarlo todo).

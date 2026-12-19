@@ -25,7 +25,7 @@ Si para que el chiste funcione hay que exagerar, cambiar o inventar un dato, el 
 **Nunca:**
 - Víctimas reales y concretas: una persona que murió o se lesionó gravemente, o una tragedia puntual con nombre (un estadio, una fecha, una persona). La violencia del fútbol como exageración hipotética ("vos terminás en el baúl de un Duna") **sí se puede**: Lazar lo decidió el 2026-12-19, porque el humor casi negro es parte del tono del canal.
 - El físico, el origen, la familia, la plata que no tiene o la vida privada de nadie.
-- Hinchadas enteras como grupo ("los de tal son todos...").
+- Hinchadas enteras como grupo, **solo en el formato Dato**. En las **Polémicas** cargar a una hinchada (bosteros, gallinas, los de Racing) es el punto: decisión de Lazar, 2026-12-19. Ver `manual/formatos.md`.
 - Chicos, juveniles, jugadores amateurs.
 
 ## La línea legal
@@ -56,7 +56,7 @@ Si para que el chiste funcione hay que exagerar, cambiar o inventar un dato, el 
 ## La prueba de cada dardo
 
 Un dardo queda solo si pasa las cuatro:
-1. **¿Se ríe también el hincha del equipo aludido?** Si solo se ríe el rival, es cargada, no humor.
+1. **¿Se ríe también el hincha del equipo aludido?** Si solo se ríe el rival, es cargada, no humor. *(En las Polémicas esta prueba no va: la cargada es el objetivo.)*
 2. **Si lo saco, ¿la historia sigue en pie?** Tiene que seguir.
 3. **¿El blanco eligió estar ahí?** (cargo público, profesional, institución). Si no eligió, no.
 4. **¿Hay una versión más seca?** Si la hay, va la más seca.

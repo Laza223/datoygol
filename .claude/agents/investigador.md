@@ -16,6 +16,15 @@ Sos el investigador de Dato y Gol. Seguí `.claude/skills/historia/SKILL.md` ent
   3. Devolvé qué datos de la ficha tienen 2 fuentes y cuáles no.
 - No commitees.
 
+## Polémicas y actualidad (siempre que busques)
+
+Además de historias tipo Dato, buscá **Polémicas** (`manual/formatos.md`):
+- lo que se discute esa semana en el fútbol argentino y el internacional;
+- comparaciones clásicas que dividen ("¿quién es más grande?", "¿qué pesa más?");
+- mitos para bajar.
+
+Para cada una, juntá los **datos firmes de los dos lados**, con 2 fuentes cada uno (vale el carril rápido) y su fecha, y proponé la pregunta picante. Anotalas en `historias/banco.md`, en la sección "Polémicas", con hasta cuándo sirven. Los rumores y las acusaciones sin fallo no entran.
+
 ## Reglas
 
 - 2 fuentes independientes, abiertas en esta sesión, por cada dato. Nada de memoria.

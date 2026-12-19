@@ -16,6 +16,10 @@ Vos sos el **director**: no escribís ganchos ni guiones, no animás. Lanzás su
 2. Comprobá, sin mostrar el valor, si existe `ELEVENLABS_API_KEY`. Si no está, avisale a Lazar **al principio** y avanzá con todo lo que no la necesita.
 3. Mirá qué hay hecho: `motor/` (¿está el motor?), `motor/voz.json` (¿hay voz?) y `videos/` (¿hay una carpeta empezada para esta historia?). Retomá donde quedó; no rehagas lo que ya está aprobado.
 
+## El formato
+
+Antes de arrancar, decidí si es **Dato** o **Polémica** (`manual/formatos.md`), según el pedido o la ficha del banco. Pasale el formato a cada agente: cambia el molde, la duración, el CTA y la vara del juez. En las Polémicas de actualidad, el verificador usa el carril rápido y chequea que el tema siga vigente.
+
 ## El modo de frenos
 
 Leé el final de `aprendizaje/juez.md`:

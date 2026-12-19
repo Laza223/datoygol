@@ -28,6 +28,11 @@ Todo video lleva CTA. Lo pidió Lazar el 2026-12-19: la interacción que más le
 - El CTA es parte del video, no un anuncio: con el mismo tono y, si sale, con chiste.
 - El CTA dicho cuenta en el largo (45 a 65 s, con hasta 3 s de tolerancia por el CTA).
 
+## Por formato (`manual/formatos.md`)
+
+- **Dato:** en voz, que lo manden; en pantalla, que nos sigan; en el comentario fijado, una pregunta.
+- **Polémica:** en voz, que **comenten** ("¿Quién pesa más? Te leo") o que se lo manden al hincha del otro equipo; en pantalla, que nos sigan; en el comentario fijado, que el narrador tome partido para que le contesten.
+
 ## Dónde se hace
 
 - `/guion` (etapa 3): el guionista escribe la línea de CTA en voz y la marca con `[[cta]]`. También deja `publicacion.md` en la carpeta del video, con el texto del post, el comentario fijado y el texto de pantalla.

@@ -14,6 +14,7 @@ Lazar no es perfil técnico: su trabajo es elegir y decir qué le gusta. Todo se
 | Meter humor | `manual/humor.md` |
 | El gusto de Lazar (manda sobre todo) | `manual/gusto.md` |
 | El CTA de cada video | `manual/cta.md` |
+| Los dos formatos (Dato y Polémica) y la actualidad | `manual/formatos.md` |
 | Animar | `investigacion/hoja-de-reglas.md` y todo `aprendizaje/` |
 | Saber qué se decidió y por qué | `docs/decisiones.md` |
 

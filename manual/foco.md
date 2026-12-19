@@ -29,8 +29,9 @@ Cada dato de la historia necesita 2 fuentes independientes. Sin eso no entra al 
 
 - Homenajes, nostalgia pura, "qué grande fue tal".
 - Estadísticas sin historia ("el jugador con más goles en...").
-- Actualidad y polémicas de la semana: vencen rápido y no hay tiempo de verificar.
-- Historias de tragedias o muertes reales, y chistes sobre víctimas reales y concretas. La violencia del fútbol como exageración hipotética dentro de un chiste sí entra (decisión de Lazar, 2026-12-19; ver `manual/humor.md`).
+- Rumores y acusaciones de la semana. La actualidad con datos firmes **sí entra**, por el carril rápido de `manual/formatos.md`.
+
+
 - Rumores. Si "se dice que" es lo único que hay, no hay historia.
 - Táctica o física sin trampa ni absurdo. Pueden servir como mecanismo dentro de una historia, no solas.
 

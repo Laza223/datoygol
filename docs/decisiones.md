@@ -39,6 +39,20 @@ Pendiente antes de escribir el guion de Barbados: el minuto del gol en contra (8
 - La vara visual es el faro de Cimientos IA y, por encima, Ricks Clips. Nunca se le muestra a Lazar una imagen que no salga del motor.
 - Motor: `motor/` (HyperFrames + Three.js). Prueba de referencia: `motor/pruebas/escena-01/`.
 
+## Formatos y actualidad (Lazar, 2026-12-19)
+
+- Dos formatos: **Dato** (historias como Barbados) y **Polémica** (comparaciones, "quién es más grande", mitos para bajar, con opinión venenosa). Detalle en `manual/formatos.md`.
+- La actualidad entra por un carril rápido: solo datos firmes, 2 fuentes del día y sin rumores.
+- El veneno va en la opinión, nunca en el dato. Sigue sin afirmarse ningún delito no probado.
+- En las Polémicas se puede cargar a hinchadas enteras.
+- Meta: 2 videos por día (un Dato y una Polémica). Se arranca con uno de cada uno cada dos días.
+
+## Sonido y voz (Lazar, 2026-12-19)
+
+- **Sonidos: Earshot y Openverse, solo CC0.** Earshot fabrica los efectos sin grabaciones ajenas (licencia MIT). Openverse se usa para lo que Earshot no logra, y solo con archivos CC0. Cada sonido se anota en `videos/NNN-*/creditos.md`. **Epidemic no** (la biblioteca de real-sfx de la fábrica de contenido no se usa acá).
+- **Voz del reel #1:** la genera Lazar a mano en la web de ElevenLabs, plan Free. Ojo: el plan Free no permite uso comercial y pide dar crédito; para monetizar hace falta Starter. Igual va la etiqueta de IA al publicar.
+- **CTA en todos los videos:** ver `manual/cta.md`.
+
 ## Lo que sigue vigente del contexto maestro
 
 - Rigor: nunca inventar datos, fechas, citas ni resultados. Lo no verificado se dice.
