@@ -1,6 +1,12 @@
 # Ganchos: 001 Barbados–Granada 1994
 
-**Elegido: (pendiente)**
+**Elegido (Lazar, 2026-12-19), escrito por él sobre la base del finalista A (el 6):**
+
+> "Minuto 87 y el equipo de Barbados estaba ganando 2 a 1, hasta que su defensor le rompe el arco a su propio arquero. Sí, gol en contra. Y el partido se va 2 a 2."
+
+- Texto en pantalla: 87' (del finalista A).
+- Qué dijo: "Este me gusta más, o al menos el tono y la comunicación que uso."
+- Datos: minuto 87, 2-1 y gol en contra para el 2-2, los tres con 2 fuentes o más en la ficha. "Le rompe el arco" es una figura, no un dato.
 
 Historia n.º 1 de `historias/banco.md`. Look: sin avatar, voz en off. Todos los primeros cuadros usan piezas que ya existen en `motor/` (estadio, cabezones, marcador de lamparitas, pelota 3D, hinchada).
 

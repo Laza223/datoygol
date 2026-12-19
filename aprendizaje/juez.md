@@ -6,7 +6,7 @@ Cada vez que hay opciones (ganchos, dardos, versiones), el juez dice antes cuál
 
 | Fecha | Reel | Qué se elegía | El juez predijo | Lazar eligió | ¿Acertó? | Qué aprende el juez |
 |---|---|---|---|---|---|---|
-| 2026-12-19 | 001 Barbados | Gancho entre 3 (6 "Minuto 87…", 7 "Granada quedó eliminada…", 9 corregido) | 7 ("Granada quedó eliminada…": la paradoja que no se ve venir) | (pendiente) | | |
+| 2026-12-19 | 001 Barbados | Gancho entre 3 (6 "Minuto 87…", 7 "Granada quedó eliminada…", 9 corregido) | 7 ("Granada quedó eliminada…": la paradoja que no se ve venir) | El 6, reescrito por él en tono de relato | No | Lazar no eligió por la paradoja sino por el contenido más simple (el momento del gol en contra). Lo que más pesa es el **tono**: relato fluido y coloquial, no frases telegráficas. Puntuar también cómo suena dicho en voz alta por un rioplatense. |
 
 ## Racha
 
