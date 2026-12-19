@@ -13,7 +13,7 @@ Cada vez que hay opciones (ganchos, dardos, versiones), el juez dice antes cuál
 | 2026-12-19 | 001 Barbados | Ácido 2.ª tanda: arranque (soga y verdugo / baúl del Duna, frenado por "Nunca") | soga y verdugo | El baúl del Duna (el que yo había frenado) | No | Frené por la lista "Nunca" algo que para Lazar era lo mejor. Ya se cambió la regla: la violencia hipotética se puede. Si hay una opción más negra y es buena, va primero. |
 | 2026-12-19 | 001 Barbados | Ácido 2.ª tanda: giro (verdugo que te cura la gripe) | verdugo que te cura la gripe | El verdugo con gripe | Sí | La comparación negra con vuelta funciona. |
 | 2026-12-19 | 001 Barbados | Ácido 2.ª tanda: remate ("el que la caga con una lapicera, zafa" / manicomio ofendido) | "la caga con una lapicera" | El manicomio ofendido | No | Entre dos que pasan, eligió la más negra (salud mental) y la que usa una cita real. |
-| 2026-12-19 | 001 Barbados | CTA en voz ("Y tiene un Duna" / "Capaz era el plan" / "nunca perdonó") | "Mandáselo al que putea al defensor. Y tiene un Duna." | (pendiente) | | |
+| 2026-12-19 | 001 Barbados | CTA en voz ("Y tiene un Duna" / "Capaz era el plan" / "nunca perdonó") | "Mandáselo al que putea al defensor. Y tiene un Duna." | Lo aprobó con el guion (no lo cambió) | Sí | El CTA con vuelta a su chiste favorito funcionó. |
 
 ## Racha
 

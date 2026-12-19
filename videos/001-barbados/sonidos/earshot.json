@@ -1,0 +1,29 @@
+{
+  "set": "film",
+  "format": "wav",
+  "sounds": [
+    { "name": "patada", "sound": "ball/kick", "seed": 1 },
+    { "name": "patada-2", "sound": "ball/kick", "seed": 2 },
+    { "name": "red", "sound": "hurt/thud", "seed": 1 },
+    { "name": "red-2", "sound": "hurt/thud", "seed": 2 },
+    { "name": "obturador", "sound": "camera/shutter", "seed": 1 },
+    { "name": "obturador-2", "sound": "camera/shutter", "seed": 2 },
+    { "name": "obturador-3", "sound": "camera/shutter", "seed": 3 },
+    { "name": "tablero", "sound": "switch/panel", "seed": 1 },
+    { "name": "torres", "sound": "switch/industrial", "seed": 1 },
+    { "name": "baul", "sound": "car_trunk/slam", "seed": 1 },
+    { "name": "golpe-baul", "sound": "knock/hollow", "seed": 1 },
+    { "name": "golpe-baul-2", "sound": "knock/hollow", "seed": 2 },
+    { "name": "estornudo", "sound": "sneeze/person", "seed": 1 },
+    { "name": "cuchara", "sound": "spoon/stir", "seed": 1 },
+    { "name": "golpe-grave", "sound": "boom/heavy", "seed": 1 },
+    { "name": "sello", "sound": "hit/wood", "seed": 1 },
+    { "name": "lapiz", "sound": "pencil/write", "seed": 1 },
+    { "name": "silla", "sound": "office_chair/roll", "seed": 1 },
+    { "name": "silbato", "sound": "whistle/referee", "seed": 1 },
+    { "name": "corte", "sound": "whoosh/airy", "seed": 1 },
+    { "name": "corte-2", "sound": "whoosh/airy", "seed": 2 },
+    { "name": "corte-fantasia", "sound": "whoosh/low", "seed": 1 },
+    { "name": "grito-sorpresa", "sound": "gasp/breath", "seed": 1 }
+  ]
+}

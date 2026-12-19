@@ -1,0 +1,1109 @@
+{
+ "video": "001",
+ "fuente": "voz",
+ "audio": "video/assets/voz.mp3",
+ "audioOriginal": "voz-1.04.mp3",
+ "duracion": 67.035,
+ "parametros": {
+  "ruidoDb": -35,
+  "pausaMinima": 0.1,
+  "tramosDeHabla": 28,
+  "total": 27,
+  "cortes": 13,
+  "adentro": 14,
+  "sinPausa": 0
+ },
+ "frases": [
+  {
+   "n": 1,
+   "texto": "Minuto 87 y el equipo de Barbados estaba ganando 2 a 1, hasta que su defensor le rompe el arco a su propio arquero.",
+   "cta": false,
+   "desde": 0,
+   "hasta": 8.275,
+   "palabras": [
+    {
+     "texto": "Minuto",
+     "desde": 0,
+     "hasta": 0.482
+    },
+    {
+     "texto": "87",
+     "desde": 0.482,
+     "hasta": 1.447
+    },
+    {
+     "texto": "y",
+     "desde": 1.447,
+     "hasta": 1.608
+    },
+    {
+     "texto": "el",
+     "desde": 1.608,
+     "hasta": 1.769
+    },
+    {
+     "texto": "equipo",
+     "desde": 1.769,
+     "hasta": 2.252
+    },
+    {
+     "texto": "de",
+     "desde": 2.252,
+     "hasta": 2.412
+    },
+    {
+     "texto": "Barbados",
+     "desde": 2.412,
+     "hasta": 2.895
+    },
+    {
+     "texto": "estaba",
+     "desde": 2.895,
+     "hasta": 3.377
+    },
+    {
+     "texto": "ganando",
+     "desde": 3.377,
+     "hasta": 3.86
+    },
+    {
+     "texto": "2",
+     "desde": 3.86,
+     "hasta": 4.021
+    },
+    {
+     "texto": "a",
+     "desde": 4.021,
+     "hasta": 4.182
+    },
+    {
+     "texto": "1,",
+     "desde": 4.182,
+     "hasta": 4.503
+    },
+    {
+     "texto": "hasta",
+     "desde": 4.619,
+     "hasta": 4.985
+    },
+    {
+     "texto": "que",
+     "desde": 4.985,
+     "hasta": 5.167
+    },
+    {
+     "texto": "su",
+     "desde": 5.167,
+     "hasta": 5.35
+    },
+    {
+     "texto": "defensor",
+     "desde": 5.35,
+     "hasta": 5.898
+    },
+    {
+     "texto": "le",
+     "desde": 5.898,
+     "hasta": 6.081
+    },
+    {
+     "texto": "rompe",
+     "desde": 6.081,
+     "hasta": 6.447
+    },
+    {
+     "texto": "el",
+     "desde": 6.447,
+     "hasta": 6.63
+    },
+    {
+     "texto": "arco",
+     "desde": 6.63,
+     "hasta": 6.995
+    },
+    {
+     "texto": "a",
+     "desde": 6.995,
+     "hasta": 7.178
+    },
+    {
+     "texto": "su",
+     "desde": 7.178,
+     "hasta": 7.361
+    },
+    {
+     "texto": "propio",
+     "desde": 7.361,
+     "hasta": 7.726
+    },
+    {
+     "texto": "arquero.",
+     "desde": 7.726,
+     "hasta": 8.275
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "texto": "Sí, gol en contra.",
+   "cta": false,
+   "desde": 8.667,
+   "hasta": 10.333,
+   "palabras": [
+    {
+     "texto": "Sí,",
+     "desde": 8.667,
+     "hasta": 9.124
+    },
+    {
+     "texto": "gol",
+     "desde": 9.293,
+     "hasta": 9.553
+    },
+    {
+     "texto": "en",
+     "desde": 9.553,
+     "hasta": 9.813
+    },
+    {
+     "texto": "contra.",
+     "desde": 9.813,
+     "hasta": 10.333
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "texto": "Y el partido se va 2 a 2.",
+   "cta": false,
+   "desde": 10.443,
+   "hasta": 12.736,
+   "palabras": [
+    {
+     "texto": "Y",
+     "desde": 10.443,
+     "hasta": 10.672
+    },
+    {
+     "texto": "el",
+     "desde": 10.672,
+     "hasta": 10.901
+    },
+    {
+     "texto": "partido",
+     "desde": 10.901,
+     "hasta": 11.589
+    },
+    {
+     "texto": "se",
+     "desde": 11.589,
+     "hasta": 11.819
+    },
+    {
+     "texto": "va",
+     "desde": 11.819,
+     "hasta": 12.048
+    },
+    {
+     "texto": "2",
+     "desde": 12.048,
+     "hasta": 12.277
+    },
+    {
+     "texto": "a",
+     "desde": 12.277,
+     "hasta": 12.506
+    },
+    {
+     "texto": "2.",
+     "desde": 12.506,
+     "hasta": 12.736
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "texto": "Hacés eso en una cancha argentina y el partido termina 2 a 2, pero vos terminás en el baúl de un Duna.",
+   "cta": false,
+   "desde": 13.173,
+   "hasta": 19.21,
+   "palabras": [
+    {
+     "texto": "Hacés",
+     "desde": 13.173,
+     "hasta": 13.483
+    },
+    {
+     "texto": "eso",
+     "desde": 13.483,
+     "hasta": 13.793
+    },
+    {
+     "texto": "en",
+     "desde": 13.793,
+     "hasta": 13.948
+    },
+    {
+     "texto": "una",
+     "desde": 13.948,
+     "hasta": 14.258
+    },
+    {
+     "texto": "cancha",
+     "desde": 14.258,
+     "hasta": 14.568
+    },
+    {
+     "texto": "argentina",
+     "desde": 14.568,
+     "hasta": 15.189
+    },
+    {
+     "texto": "y",
+     "desde": 15.189,
+     "hasta": 15.344
+    },
+    {
+     "texto": "el",
+     "desde": 15.344,
+     "hasta": 15.499
+    },
+    {
+     "texto": "partido",
+     "desde": 15.499,
+     "hasta": 15.964
+    },
+    {
+     "texto": "termina",
+     "desde": 15.964,
+     "hasta": 16.429
+    },
+    {
+     "texto": "2",
+     "desde": 16.429,
+     "hasta": 16.584
+    },
+    {
+     "texto": "a",
+     "desde": 16.584,
+     "hasta": 16.739
+    },
+    {
+     "texto": "2,",
+     "desde": 16.739,
+     "hasta": 16.894
+    },
+    {
+     "texto": "pero",
+     "desde": 17.062,
+     "hasta": 17.369
+    },
+    {
+     "texto": "vos",
+     "desde": 17.369,
+     "hasta": 17.522
+    },
+    {
+     "texto": "terminás",
+     "desde": 17.522,
+     "hasta": 17.983
+    },
+    {
+     "texto": "en",
+     "desde": 17.983,
+     "hasta": 18.136
+    },
+    {
+     "texto": "el",
+     "desde": 18.136,
+     "hasta": 18.29
+    },
+    {
+     "texto": "baúl",
+     "desde": 18.29,
+     "hasta": 18.597
+    },
+    {
+     "texto": "de",
+     "desde": 18.597,
+     "hasta": 18.75
+    },
+    {
+     "texto": "un",
+     "desde": 18.75,
+     "hasta": 18.903
+    },
+    {
+     "texto": "Duna.",
+     "desde": 18.903,
+     "hasta": 19.21
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "texto": "Y fue a propósito: en esa Copa del Caribe, Barbados tenía que ganar por dos.",
+   "cta": false,
+   "desde": 19.708,
+   "hasta": 24.661,
+   "palabras": [
+    {
+     "texto": "Y",
+     "desde": 19.708,
+     "hasta": 19.87
+    },
+    {
+     "texto": "fue",
+     "desde": 19.87,
+     "hasta": 20.032
+    },
+    {
+     "texto": "a",
+     "desde": 20.032,
+     "hasta": 20.194
+    },
+    {
+     "texto": "propósito:",
+     "desde": 20.194,
+     "hasta": 20.842
+    },
+    {
+     "texto": "en",
+     "desde": 21.167,
+     "hasta": 21.342
+    },
+    {
+     "texto": "esa",
+     "desde": 21.342,
+     "hasta": 21.691
+    },
+    {
+     "texto": "Copa",
+     "desde": 21.691,
+     "hasta": 22.04
+    },
+    {
+     "texto": "del",
+     "desde": 22.04,
+     "hasta": 22.215
+    },
+    {
+     "texto": "Caribe,",
+     "desde": 22.215,
+     "hasta": 22.739
+    },
+    {
+     "texto": "Barbados",
+     "desde": 22.739,
+     "hasta": 23.263
+    },
+    {
+     "texto": "tenía",
+     "desde": 23.263,
+     "hasta": 23.787
+    },
+    {
+     "texto": "que",
+     "desde": 23.787,
+     "hasta": 23.962
+    },
+    {
+     "texto": "ganar",
+     "desde": 23.962,
+     "hasta": 24.311
+    },
+    {
+     "texto": "por",
+     "desde": 24.311,
+     "hasta": 24.486
+    },
+    {
+     "texto": "dos.",
+     "desde": 24.486,
+     "hasta": 24.661
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "texto": "Iba dos arriba hasta que Granada descontó, y pasaba ella.",
+   "cta": false,
+   "desde": 25.025,
+   "hasta": 28.599,
+   "palabras": [
+    {
+     "texto": "Iba",
+     "desde": 25.025,
+     "hasta": 25.345
+    },
+    {
+     "texto": "dos",
+     "desde": 25.345,
+     "hasta": 25.506
+    },
+    {
+     "texto": "arriba",
+     "desde": 25.506,
+     "hasta": 25.986
+    },
+    {
+     "texto": "hasta",
+     "desde": 25.986,
+     "hasta": 26.307
+    },
+    {
+     "texto": "que",
+     "desde": 26.307,
+     "hasta": 26.467
+    },
+    {
+     "texto": "Granada",
+     "desde": 26.467,
+     "hasta": 26.948
+    },
+    {
+     "texto": "descontó,",
+     "desde": 26.948,
+     "hasta": 27.429
+    },
+    {
+     "texto": "y",
+     "desde": 27.642,
+     "hasta": 27.801
+    },
+    {
+     "texto": "pasaba",
+     "desde": 27.801,
+     "hasta": 28.28
+    },
+    {
+     "texto": "ella.",
+     "desde": 28.28,
+     "hasta": 28.599
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "texto": "Granada hizo la cuenta: perdiendo por uno pasaba, y fue por su gol en contra.",
+   "cta": false,
+   "desde": 28.994,
+   "hasta": 33.976,
+   "palabras": [
+    {
+     "texto": "Granada",
+     "desde": 28.994,
+     "hasta": 29.489
+    },
+    {
+     "texto": "hizo",
+     "desde": 29.489,
+     "hasta": 29.819
+    },
+    {
+     "texto": "la",
+     "desde": 29.819,
+     "hasta": 29.983
+    },
+    {
+     "texto": "cuenta:",
+     "desde": 29.983,
+     "hasta": 30.313
+    },
+    {
+     "texto": "perdiendo",
+     "desde": 30.687,
+     "hasta": 31.196
+    },
+    {
+     "texto": "por",
+     "desde": 31.196,
+     "hasta": 31.366
+    },
+    {
+     "texto": "uno",
+     "desde": 31.366,
+     "hasta": 31.705
+    },
+    {
+     "texto": "pasaba,",
+     "desde": 31.705,
+     "hasta": 32.214
+    },
+    {
+     "texto": "y",
+     "desde": 32.467,
+     "hasta": 32.656
+    },
+    {
+     "texto": "fue",
+     "desde": 32.656,
+     "hasta": 32.844
+    },
+    {
+     "texto": "por",
+     "desde": 32.844,
+     "hasta": 33.033
+    },
+    {
+     "texto": "su",
+     "desde": 33.033,
+     "hasta": 33.221
+    },
+    {
+     "texto": "gol",
+     "desde": 33.221,
+     "hasta": 33.41
+    },
+    {
+     "texto": "en",
+     "desde": 33.41,
+     "hasta": 33.599
+    },
+    {
+     "texto": "contra.",
+     "desde": 33.599,
+     "hasta": 33.976
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "texto": "Barbados le cuidó el arco a Granada como el verdugo que te cura la gripe: te necesita sano para el viernes.",
+   "cta": false,
+   "desde": 34.381,
+   "hasta": 40.522,
+   "palabras": [
+    {
+     "texto": "Barbados",
+     "desde": 34.381,
+     "hasta": 34.828
+    },
+    {
+     "texto": "le",
+     "desde": 34.828,
+     "hasta": 34.977
+    },
+    {
+     "texto": "cuidó",
+     "desde": 34.977,
+     "hasta": 35.275
+    },
+    {
+     "texto": "el",
+     "desde": 35.275,
+     "hasta": 35.424
+    },
+    {
+     "texto": "arco",
+     "desde": 35.424,
+     "hasta": 35.721
+    },
+    {
+     "texto": "a",
+     "desde": 35.721,
+     "hasta": 35.87
+    },
+    {
+     "texto": "Granada",
+     "desde": 35.87,
+     "hasta": 36.317
+    },
+    {
+     "texto": "como",
+     "desde": 36.317,
+     "hasta": 36.614
+    },
+    {
+     "texto": "el",
+     "desde": 36.614,
+     "hasta": 36.763
+    },
+    {
+     "texto": "verdugo",
+     "desde": 36.763,
+     "hasta": 37.21
+    },
+    {
+     "texto": "que",
+     "desde": 37.21,
+     "hasta": 37.359
+    },
+    {
+     "texto": "te",
+     "desde": 37.359,
+     "hasta": 37.508
+    },
+    {
+     "texto": "cura",
+     "desde": 37.508,
+     "hasta": 37.805
+    },
+    {
+     "texto": "la",
+     "desde": 37.805,
+     "hasta": 37.954
+    },
+    {
+     "texto": "gripe:",
+     "desde": 37.954,
+     "hasta": 38.252
+    },
+    {
+     "texto": "te",
+     "desde": 38.599,
+     "hasta": 38.759
+    },
+    {
+     "texto": "necesita",
+     "desde": 38.759,
+     "hasta": 39.4
+    },
+    {
+     "texto": "sano",
+     "desde": 39.4,
+     "hasta": 39.721
+    },
+    {
+     "texto": "para",
+     "desde": 39.721,
+     "hasta": 40.041
+    },
+    {
+     "texto": "el",
+     "desde": 40.041,
+     "hasta": 40.202
+    },
+    {
+     "texto": "viernes.",
+     "desde": 40.202,
+     "hasta": 40.522
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "texto": "En el alargue, con un solo gol la dejó afuera.",
+   "cta": false,
+   "desde": 40.873,
+   "hasta": 43.751,
+   "palabras": [
+    {
+     "texto": "En",
+     "desde": 40.873,
+     "hasta": 41.035
+    },
+    {
+     "texto": "el",
+     "desde": 41.035,
+     "hasta": 41.197
+    },
+    {
+     "texto": "alargue,",
+     "desde": 41.197,
+     "hasta": 41.682
+    },
+    {
+     "texto": "con",
+     "desde": 41.816,
+     "hasta": 41.992
+    },
+    {
+     "texto": "un",
+     "desde": 41.992,
+     "hasta": 42.168
+    },
+    {
+     "texto": "solo",
+     "desde": 42.168,
+     "hasta": 42.52
+    },
+    {
+     "texto": "gol",
+     "desde": 42.52,
+     "hasta": 42.695
+    },
+    {
+     "texto": "la",
+     "desde": 42.695,
+     "hasta": 42.871
+    },
+    {
+     "texto": "dejó",
+     "desde": 42.871,
+     "hasta": 43.223
+    },
+    {
+     "texto": "afuera.",
+     "desde": 43.223,
+     "hasta": 43.751
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "texto": "Los organizadores tenían una regla: el gol del alargue valía doble.",
+   "cta": false,
+   "desde": 44.071,
+   "hasta": 48.388,
+   "palabras": [
+    {
+     "texto": "Los",
+     "desde": 44.071,
+     "hasta": 44.213
+    },
+    {
+     "texto": "organizadores",
+     "desde": 44.213,
+     "hasta": 45.062
+    },
+    {
+     "texto": "tenían",
+     "desde": 45.062,
+     "hasta": 45.487
+    },
+    {
+     "texto": "una",
+     "desde": 45.487,
+     "hasta": 45.77
+    },
+    {
+     "texto": "regla:",
+     "desde": 45.77,
+     "hasta": 46.054
+    },
+    {
+     "texto": "el",
+     "desde": 46.408,
+     "hasta": 46.588
+    },
+    {
+     "texto": "gol",
+     "desde": 46.588,
+     "hasta": 46.768
+    },
+    {
+     "texto": "del",
+     "desde": 46.768,
+     "hasta": 46.948
+    },
+    {
+     "texto": "alargue",
+     "desde": 46.948,
+     "hasta": 47.488
+    },
+    {
+     "texto": "valía",
+     "desde": 47.488,
+     "hasta": 48.028
+    },
+    {
+     "texto": "doble.",
+     "desde": 48.028,
+     "hasta": 48.388
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "texto": "Por eso el gol en contra: empatando había alargue, y alcanzaba con uno.",
+   "cta": false,
+   "desde": 48.743,
+   "hasta": 53.211,
+   "palabras": [
+    {
+     "texto": "Por",
+     "desde": 48.743,
+     "hasta": 48.888
+    },
+    {
+     "texto": "eso",
+     "desde": 48.888,
+     "hasta": 49.178
+    },
+    {
+     "texto": "el",
+     "desde": 49.178,
+     "hasta": 49.323
+    },
+    {
+     "texto": "gol",
+     "desde": 49.323,
+     "hasta": 49.468
+    },
+    {
+     "texto": "en",
+     "desde": 49.468,
+     "hasta": 49.613
+    },
+    {
+     "texto": "contra:",
+     "desde": 49.613,
+     "hasta": 49.903
+    },
+    {
+     "texto": "empatando",
+     "desde": 50.264,
+     "hasta": 50.914
+    },
+    {
+     "texto": "había",
+     "desde": 50.914,
+     "hasta": 51.401
+    },
+    {
+     "texto": "alargue,",
+     "desde": 51.401,
+     "hasta": 51.887
+    },
+    {
+     "texto": "y",
+     "desde": 52.126,
+     "hasta": 52.261
+    },
+    {
+     "texto": "alcanzaba",
+     "desde": 52.261,
+     "hasta": 52.804
+    },
+    {
+     "texto": "con",
+     "desde": 52.804,
+     "hasta": 52.94
+    },
+    {
+     "texto": "uno.",
+     "desde": 52.94,
+     "hasta": 53.211
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "texto": "El técnico de Granada dijo que el que inventó esas reglas era candidato al manicomio.",
+   "cta": false,
+   "desde": 53.557,
+   "hasta": 58.358,
+   "palabras": [
+    {
+     "texto": "El",
+     "desde": 53.557,
+     "hasta": 53.711
+    },
+    {
+     "texto": "técnico",
+     "desde": 53.711,
+     "hasta": 54.176
+    },
+    {
+     "texto": "de",
+     "desde": 54.176,
+     "hasta": 54.331
+    },
+    {
+     "texto": "Granada",
+     "desde": 54.331,
+     "hasta": 54.796
+    },
+    {
+     "texto": "dijo",
+     "desde": 54.796,
+     "hasta": 55.105
+    },
+    {
+     "texto": "que",
+     "desde": 55.105,
+     "hasta": 55.26
+    },
+    {
+     "texto": "el",
+     "desde": 55.26,
+     "hasta": 55.415
+    },
+    {
+     "texto": "que",
+     "desde": 55.415,
+     "hasta": 55.57
+    },
+    {
+     "texto": "inventó",
+     "desde": 55.57,
+     "hasta": 56.035
+    },
+    {
+     "texto": "esas",
+     "desde": 56.035,
+     "hasta": 56.344
+    },
+    {
+     "texto": "reglas",
+     "desde": 56.344,
+     "hasta": 56.654
+    },
+    {
+     "texto": "era",
+     "desde": 56.654,
+     "hasta": 56.964
+    },
+    {
+     "texto": "candidato",
+     "desde": 56.964,
+     "hasta": 57.583
+    },
+    {
+     "texto": "al",
+     "desde": 57.583,
+     "hasta": 57.738
+    },
+    {
+     "texto": "manicomio.",
+     "desde": 57.738,
+     "hasta": 58.358
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "texto": "Una falta de respeto para el manicomio: ahí adentro a nadie se le ocurrió.",
+   "cta": false,
+   "desde": 58.69,
+   "hasta": 63.293,
+   "palabras": [
+    {
+     "texto": "Una",
+     "desde": 58.69,
+     "hasta": 58.993
+    },
+    {
+     "texto": "falta",
+     "desde": 58.993,
+     "hasta": 59.296
+    },
+    {
+     "texto": "de",
+     "desde": 59.296,
+     "hasta": 59.448
+    },
+    {
+     "texto": "respeto",
+     "desde": 59.448,
+     "hasta": 59.902
+    },
+    {
+     "texto": "para",
+     "desde": 59.902,
+     "hasta": 60.206
+    },
+    {
+     "texto": "el",
+     "desde": 60.206,
+     "hasta": 60.357
+    },
+    {
+     "texto": "manicomio:",
+     "desde": 60.357,
+     "hasta": 60.963
+    },
+    {
+     "texto": "ahí",
+     "desde": 61.291,
+     "hasta": 61.599
+    },
+    {
+     "texto": "adentro",
+     "desde": 61.599,
+     "hasta": 62.061
+    },
+    {
+     "texto": "a",
+     "desde": 62.061,
+     "hasta": 62.215
+    },
+    {
+     "texto": "nadie",
+     "desde": 62.215,
+     "hasta": 62.523
+    },
+    {
+     "texto": "se",
+     "desde": 62.523,
+     "hasta": 62.677
+    },
+    {
+     "texto": "le",
+     "desde": 62.677,
+     "hasta": 62.831
+    },
+    {
+     "texto": "ocurrió.",
+     "desde": 62.831,
+     "hasta": 63.293
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "texto": "Mandáselo al que putea al defensor. Y tiene un Duna.",
+   "cta": true,
+   "desde": 63.529,
+   "hasta": 66.846,
+   "palabras": [
+    {
+     "texto": "Mandáselo",
+     "desde": 63.529,
+     "hasta": 64.092
+    },
+    {
+     "texto": "al",
+     "desde": 64.092,
+     "hasta": 64.232
+    },
+    {
+     "texto": "que",
+     "desde": 64.232,
+     "hasta": 64.373
+    },
+    {
+     "texto": "putea",
+     "desde": 64.373,
+     "hasta": 64.794
+    },
+    {
+     "texto": "al",
+     "desde": 64.794,
+     "hasta": 64.935
+    },
+    {
+     "texto": "defensor.",
+     "desde": 64.935,
+     "hasta": 65.356
+    },
+    {
+     "texto": "Y",
+     "desde": 65.752,
+     "hasta": 65.934
+    },
+    {
+     "texto": "tiene",
+     "desde": 65.934,
+     "hasta": 66.299
+    },
+    {
+     "texto": "un",
+     "desde": 66.299,
+     "hasta": 66.481
+    },
+    {
+     "texto": "Duna.",
+     "desde": 66.481,
+     "hasta": 66.846
+    }
+   ]
+  }
+ ],
+ "avisos": [
+  "El audio tiene 27 pausas y el guion 14 frases (esperaba 13 pausas entre frases).",
+  "14 pausa(s) quedaron DENTRO de una frase (comas), no como corte: 4.5 s (0.12 s, frase 1); 9.1 s (0.17 s, frase 2); 16.9 s (0.17 s, frase 4); 20.8 s (0.32 s, frase 5); 27.4 s (0.21 s, frase 6); 30.3 s (0.37 s, frase 7); 32.2 s (0.25 s, frase 7); 38.3 s (0.35 s, frase 8); 41.7 s (0.13 s, frase 9); 46.1 s (0.35 s, frase 10); 49.9 s (0.36 s, frase 11); 51.9 s (0.24 s, frase 11); 61.0 s (0.33 s, frase 13); 65.4 s (0.40 s, frase 14).",
+  "La frase 2 dura 1.7 s, mucho más de lo que piden sus sílabas. ¿La voz leyó otro texto ahí, o se cortó mal? Revisalo a oído."
+ ]
+}

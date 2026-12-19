@@ -8,7 +8,9 @@
 //   p.actualizar(t, { vista: "perfil", cara: "sorpresa", ... }, camara);  // en cada cuadro
 //
 // Vistas: "frente", "perfil" (mira a la izquierda; `espejo: true` lo da vuelta) y "espalda".
-// Caras: "normal", "sorpresa", "sudor", "furia", "duda".
+// Caras: "normal", "sorpresa", "sudor", "furia", "duda", "risa".
+// Extras (opciones): capucha (verdugo), camiseta.diseno "traje" (saco, camisa y corbata) con mangaLarga,
+// bufanda, termometro (en la boca) y taza (en la mano derecha, de frente).
 
 import * as THREE from "three";
 import { hash, ruido1, clamp } from "./azar.js";
@@ -114,6 +116,17 @@ function puntosCabeza(cx, cy, rx, ry, temblor) {
 
 function ojos(x, cx, cy, cara, mirar, sep, temblor, perfil) {
   const lista = perfil ? [[cx - 70, 0]] : [[cx - sep, -1], [cx + sep, 1]];
+  if (cara === "risa") {
+    // ojos cerrados de la risa: dos arcos hacia arriba
+    for (const [ox, lado] of lista) {
+      x.lineCap = "round"; x.strokeStyle = LINEA; x.lineWidth = 14;
+      x.beginPath();
+      x.moveTo(ox - 32, cy + 10 + temblor(1, 40 + lado));
+      x.quadraticCurveTo(ox, cy - 34, ox + 32, cy + 10 + temblor(2, 40 + lado));
+      x.stroke();
+    }
+    return;
+  }
   for (const [ox, lado] of lista) {
     let rx = 33, ry = 42, pr = 15;
     if (cara === "sorpresa") { rx = 40; ry = 52; pr = 9; }
@@ -158,6 +171,7 @@ function cejas(x, cx, cy, cara, sep, perfil, temblor) {
     if (cara === "furia") { y0 = cy - 44; inc = 24; arco = 2; }
     if (cara === "sudor") { y0 = cy - 66; inc = -18; }
     if (cara === "duda") { if (lado === -1) { y0 = cy - 48; inc = 8; } else { y0 = cy - 92; arco = -12; } }
+    if (cara === "risa") { y0 = cy - 80; arco = -12; }
     const l = perfil ? -1 : lado;
     const a = [ox - 34, y0 + inc * (l === -1 ? -1 : 1) * -1 + temblor(1, 50 + lado)];
     const b = [ox + 34, y0 + inc * (l === -1 ? 1 : -1) * -1 + temblor(2, 50 + lado)];
@@ -207,6 +221,19 @@ function boca(x, cx, cy, cara, temblor, perfil) {
     for (const dx of [-23, 0, 23]) { x.moveTo(bx + dx, by - 6); x.lineTo(bx + dx, by + 32); }
     x.moveTo(bx - 46, by + 13); x.lineTo(bx + 46, by + 13);
     x.stroke();
+  } else if (cara === "risa") {
+    // boca abierta en "D", con dientes arriba y lengua
+    x.beginPath();
+    x.moveTo(bx - 52, by - 8);
+    x.quadraticCurveTo(bx, by - 2, bx + 52, by - 8);
+    x.quadraticCurveTo(bx + 46, by + 62, bx, by + 66);
+    x.quadraticCurveTo(bx - 46, by + 62, bx - 52, by - 8);
+    x.closePath();
+    rellenarYContornear(x, "#5a1a22", 9);
+    x.save(); x.clip();
+    x.fillStyle = "#ffffff"; x.fillRect(bx - 60, by - 12, 120, 20);
+    x.fillStyle = "#e8606a"; x.beginPath(); x.ellipse(bx, by + 58, 30, 18, 0, 0, Math.PI * 2); x.fill();
+    x.restore();
   } else if (cara === "duda") {
     x.lineWidth = 10;
     x.beginPath();
@@ -465,9 +492,10 @@ function dibujar(x, o, e, t, temblor) {
     const mano = [codo[0] + Math.sin(ang2) * l * 0.5, codo[1] + Math.cos(ang2) * l * 0.5];
     const tono = lejos ? 0.82 : 1;
     miembro(x, [[sx, sy], codo, mano], 50, oscurecer(piel, tono));
-    const mangaFin = o.arquero ? 0.92 : largoManga;
+    const mangaFin = o.arquero || o.mangaLarga ? 0.92 : largoManga;
     const mf = [sx + (mano[0] - sx) * mangaFin, sy + (mano[1] - sy) * mangaFin];
-    miembro(x, [[sx, sy], o.arquero ? codo : mf, ...(o.arquero ? [mf] : [])], 64, oscurecer(cam.mangas || cam.base, tono));
+    const codoManga = o.arquero || o.mangaLarga;
+    miembro(x, [[sx, sy], codoManga ? codo : mf, ...(codoManga ? [mf] : [])], 64, oscurecer(cam.mangas || cam.base, tono));
     if (!o.arquero && cam.detalle) {
       const d0 = [sx + (mf[0] - sx) * 0.82, sy + (mf[1] - sy) * 0.82];
       tramo(x, [d0, mf], 64, oscurecer(cam.detalle, tono));
@@ -485,13 +513,15 @@ function dibujar(x, o, e, t, temblor) {
   else {
     // frente/espalda: dos brazos detrás del torso
     manoBandera = brazo(CX - 112, hombroY, -brazos[0], false, 0.38);
-    brazo(CX + 112, hombroY, brazos[1], false, 0.38);
+    x.__manoDer = brazo(CX + 112, hombroY, brazos[1], false, 0.38);
   }
 
   if (!perfil) {
+    // de frente o de espaldas; con e.piernas se puede doblar una (ej.: de espaldas con la pierna atrás para patear)
     const ab = e.abrir || 0;
-    pies.push(dibujaPierna(CX - 50, cadera[1], -0.05 - ab, 0, false));
-    pies.push(dibujaPierna(CX + 50, cadera[1], 0.05 + ab, 0, false));
+    const pl = e.piernas || {};
+    pies.push(dibujaPierna(CX - 50, cadera[1], pl.cadera1 ?? -0.05 - ab, pl.rodilla1 ?? 0, false));
+    pies.push(dibujaPierna(CX + 50, cadera[1], pl.cadera2 ?? 0.05 + ab, pl.rodilla2 ?? 0, false));
   }
 
   // --- short ---
@@ -519,10 +549,13 @@ function dibujar(x, o, e, t, temblor) {
   const tPts = perfil
     ? [[CX - 70, 455], [CX + 80, 455], [CX + 105, 520], [CX + 100, 720], [CX - 96, 724], [CX - 105, 520]]
     : [[CX - 62, 450], [CX + 62, 450], [CX + 150, 488], [CX + 138, 560], [CX + 132, 724], [CX - 132, 724], [CX - 138, 560], [CX - 150, 488]];
-  x.beginPath();
-  x.moveTo(tPts[0][0], tPts[0][1]);
-  for (const p of tPts.slice(1)) x.lineTo(p[0] + temblor(p[0], 3) * 0.5, p[1] + temblor(p[1], 4) * 0.5);
-  x.closePath();
+  const caminoTorso = () => {
+    x.beginPath();
+    x.moveTo(tPts[0][0], tPts[0][1]);
+    for (const p of tPts.slice(1)) x.lineTo(p[0] + temblor(p[0], 3) * 0.5, p[1] + temblor(p[1], 4) * 0.5);
+    x.closePath();
+  };
+  caminoTorso();
   rellenarYContornear(x, cam.base);
   // diseño de la camiseta (recortado al torso)
   x.save();
@@ -542,6 +575,22 @@ function dibujar(x, o, e, t, temblor) {
   } else if (cam.diseno === "pecho") {
     x.fillStyle = cam.detalle;
     x.fillRect(CX - 160, 545, 320, 44);
+  } else if (cam.diseno === "traje" && !espalda) {
+    // camisa en V, corbata y solapas del saco
+    x.fillStyle = "#f4f1ea";
+    x.beginPath(); x.moveTo(CX - 62, 448); x.lineTo(CX + 62, 448); x.lineTo(CX + 14, 640); x.lineTo(CX - 14, 640); x.closePath(); x.fill();
+    x.fillStyle = cam.corbata || "#b8202a";
+    x.beginPath(); x.moveTo(CX - 16, 468); x.lineTo(CX + 16, 468); x.lineTo(CX + 26, 600); x.lineTo(CX, 640); x.lineTo(CX - 26, 600); x.closePath(); x.fill();
+    x.lineWidth = 6; x.strokeStyle = LINEA; x.stroke();
+    x.fillStyle = oscurecer(cam.base, 0.78);
+    for (const lado of [-1, 1]) {
+      x.beginPath();
+      x.moveTo(CX + lado * 62, 448); x.lineTo(CX + lado * 92, 470); x.lineTo(CX + lado * 70, 540); x.lineTo(CX + lado * 16, 650); x.lineTo(CX + lado * 22, 600);
+      x.closePath(); x.fill();
+      x.lineWidth = 6; x.strokeStyle = LINEA; x.stroke();
+    }
+    x.fillStyle = "#e9e2cf";
+    for (const by of [670, 705]) { x.beginPath(); x.arc(CX + 30, by, 7, 0, Math.PI * 2); x.fill(); }
   }
   // sombra de volumen (de un lado)
   x.fillStyle = "rgba(20,10,40,0.16)";
@@ -549,6 +598,9 @@ function dibujar(x, o, e, t, temblor) {
   x.moveTo(CX + 60, 440); x.quadraticCurveTo(CX + 100, 600, CX + 70, 740); x.lineTo(CX + 200, 740); x.lineTo(CX + 200, 440);
   x.closePath(); x.fill();
   x.restore();
+  // contorno del torso otra vez encima del diseño (antes repasaba el último camino dibujado, la sombra
+  // de volumen, y quedaba un rectángulo fino al costado del personaje)
+  caminoTorso();
   x.lineWidth = GROSOR; x.strokeStyle = LINEA; x.stroke();
   // cuello
   if (!perfil) {
@@ -633,7 +685,7 @@ function dibujar(x, o, e, t, temblor) {
   x.lineWidth = GROSOR; x.strokeStyle = LINEA;
   curva(x, puntosCabeza(hx + (perfil ? 4 : 0), hy, rx, ry, temblor));
   x.stroke();
-  if (perfil) {
+  if (perfil && !o.capucha) {
     // nariz
     x.beginPath();
     x.moveTo(hx - 140, hy - 4);
@@ -641,8 +693,13 @@ function dibujar(x, o, e, t, temblor) {
     x.fillStyle = pielCara; x.fill();
     x.lineWidth = 10; x.stroke();
   }
+  if (o.capucha) capucha(x, o, hx, hy, temblor, espalda);
+  if (o.bufanda) bufanda(x, o, hx, hy, temblor);
 
-  if (!espalda) {
+  if (!espalda && o.capucha) {
+    // con capucha solo se ven los ojos, por los agujeros
+    ojos(x, hx, hy - 4, cara, e.mirar || [0, 0], 64, temblor, false);
+  } else if (!espalda) {
     // cachetes
     if (cara !== "furia") {
       x.fillStyle = "rgba(255,90,90,0.22)";
@@ -665,13 +722,84 @@ function dibujar(x, o, e, t, temblor) {
       rellenarYContornear(x, o.colorPelo, 8);
     }
     boca(x, hx, hy, cara, temblor, perfil);
+    if (o.termometro) termometro(x, hx, hy);
   }
-  peloAdelante(x, o, hx, hy, temblor, vista);
+  if (!o.capucha) peloAdelante(x, o, hx, hy, temblor, vista);
   if (!espalda) extrasCara(x, hx, hy, cara, t, perfil);
   if (o.fotografo && !espalda) camaraDeFoto(x, hx, hy + 30, t, o);
   x.restore();
+  if (o.taza && x.__manoDer && !perfil && !espalda) taza(x, o, x.__manoDer, t);
 
   x.restore();
+}
+
+// ---------- extras de vestuario ----------
+
+// capucha de verdugo: cubre la cabeza, termina en punta y cae sobre los hombros; dos agujeros para los ojos
+function capucha(x, o, hx, hy, temblor, espalda) {
+  const pts = [
+    [hx - 210, hy + 225], [hx - 205, hy + 60], [hx - 180, hy - 110], [hx - 95, hy - 215], [hx, hy - 285],
+    [hx + 95, hy - 215], [hx + 180, hy - 110], [hx + 205, hy + 60], [hx + 210, hy + 225], [hx, hy + 262],
+  ].map(([px, py], i) => [px + temblor(i, 110), py + temblor(i, 111)]);
+  curva(x, pts);
+  const c = o.colorCapucha || "#211d27";
+  rellenarYContornear(x, c);
+  // brillo de tela de un lado
+  x.save(); x.clip();
+  x.fillStyle = "rgba(255,255,255,0.07)";
+  x.beginPath(); x.ellipse(hx - 120, hy - 60, 70, 190, 0.25, 0, Math.PI * 2); x.fill();
+  x.restore();
+  if (espalda) return;
+  for (const lado of [-1, 1]) {
+    curva(x, elipse(hx + lado * 64, hy - 6, 60, 50, 14, temblor, 120 + lado));
+    rellenarYContornear(x, x.__piel, 10);
+  }
+}
+
+function bufanda(x, o, hx, hy, temblor) {
+  const c = typeof o.bufanda === "string" ? o.bufanda : "#c0392b";
+  // cola que cuelga sobre el pecho
+  x.beginPath();
+  x.moveTo(hx + 40, hy + 200); x.lineTo(hx + 110, hy + 200); x.lineTo(hx + 128, hy + 400); x.lineTo(hx + 62, hy + 406);
+  x.closePath();
+  rellenarYContornear(x, oscurecer(c, 0.9), 10);
+  x.strokeStyle = "rgba(255,255,255,0.75)"; x.lineWidth = 12;
+  x.beginPath(); x.moveTo(hx + 58, hy + 330); x.lineTo(hx + 122, hy + 326); x.stroke();
+  // vuelta alrededor del cuello
+  x.beginPath();
+  x.roundRect(hx - 128 + temblor(1, 130), hy + 160, 256, 64, 30);
+  rellenarYContornear(x, c, 10);
+  x.strokeStyle = "rgba(255,255,255,0.75)"; x.lineWidth = 12;
+  for (const dx of [-70, 0, 70]) { x.beginPath(); x.moveTo(hx + dx - 8, hy + 166); x.lineTo(hx + dx + 8, hy + 218); x.stroke(); }
+}
+
+function termometro(x, hx, hy) {
+  x.save();
+  x.translate(hx + 24, hy + 104);
+  x.rotate(0.32);
+  x.beginPath(); x.roundRect(0, -11, 150, 22, 11);
+  rellenarYContornear(x, "#f4f4f4", 7);
+  x.fillStyle = "#d8262b"; x.fillRect(14, -3, 88, 6);
+  x.restore();
+}
+
+function taza(x, o, [mx, my], t) {
+  const c = typeof o.taza === "string" ? o.taza : "#e8e1d0";
+  // vapor
+  x.strokeStyle = "rgba(255,255,255,0.85)"; x.lineWidth = 9; x.lineCap = "round";
+  for (let i = 0; i < 3; i++) {
+    const ox = mx - 26 + i * 26, f = t * 2.2 + i * 1.7;
+    x.beginPath();
+    x.moveTo(ox, my - 92);
+    x.bezierCurveTo(ox + Math.sin(f) * 16, my - 120, ox - Math.sin(f) * 16, my - 140, ox + Math.sin(f + 1) * 10, my - 168);
+    x.stroke();
+  }
+  x.beginPath(); x.arc(mx + 50, my - 30, 26, -Math.PI / 2, Math.PI / 2);
+  x.lineWidth = 26; x.strokeStyle = LINEA; x.stroke();
+  x.lineWidth = 12; x.strokeStyle = c; x.stroke();
+  x.beginPath(); x.roundRect(mx - 52, my - 84, 104, 112, 14);
+  rellenarYContornear(x, c);
+  x.fillStyle = "#b8202a"; x.fillRect(mx - 44, my - 50, 88, 18);
 }
 
 // ---------- secuencias: estados con "toma" al cambiar de cara ----------

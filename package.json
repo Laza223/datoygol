@@ -5,7 +5,9 @@
   "scripts": {
     "revisar-guion": "node herramientas/revisar-guion.mjs",
     "motor:copiar": "node motor/herramientas/copiar-motor.mjs",
-    "motor:comparar": "node motor/herramientas/comparar.mjs"
+    "motor:comparar": "node motor/herramientas/comparar.mjs",
+    "voz:tiempos": "node herramientas/tiempos-voz.mjs",
+    "video:armar": "node herramientas/armar-video.mjs"
   },
   "keywords": [],
   "author": "",

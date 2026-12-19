@@ -1,0 +1,11 @@
+{
+  "proveedor": "ElevenLabs",
+  "voz": "Sam Adam - Captivating and Energetic",
+  "id": null,
+  "modelo": null,
+  "ajustes": { "estabilidad": 50, "similitud": 50 },
+  "velocidad_en_mezcla": 1.04,
+  "palabras_por_segundo": 2.86,
+  "medido_en": "videos/001-barbados/voz/voz-1.04.mp3 (192 palabras en 67,0 s, ya acelerada a 1.04)",
+  "nota": "Generada a mano en la web de ElevenLabs (plan Free: sin uso comercial; para publicar hace falta Starter o más). El id y el modelo no se anotaron: completarlos desde la web. Todo video con esta voz lleva la etiqueta de IA de Instagram."
+}

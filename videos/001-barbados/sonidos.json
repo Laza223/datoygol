@@ -1,0 +1,50 @@
+[
+  { "id": "estadio-1", "archivo": "sonidos/openverse/estadio-ambiente.mp3", "fondo": true, "en": { "t": 0 }, "hasta": { "corte": 4 }, "media": 2, "vol": 0.35, "fadeOut": 0.12 },
+  { "id": "patada", "archivo": "sonidos/patada.wav", "en": { "frase": 1, "palabra": "rompe" }, "desfase": 0.03, "vol": 0.9 },
+  { "id": "red", "archivo": "sonidos/red.wav", "en": { "frase": 1, "palabra": "rompe" }, "desfase": 0.65, "vol": 0.8 },
+  { "id": "tablero-22", "archivo": "sonidos/tablero.wav", "en": { "frase": 3, "palabra": "2", "k": 0 }, "desfase": 0.03, "vol": 0.8 },
+
+  { "id": "a-la-fantasia", "archivo": "sonidos/corte-fantasia.wav", "en": { "corte": 4 }, "desfase": -0.7, "vol": 0.55, "dur": 1.6, "fadeOut": 0.4 },
+  { "id": "calle-noche", "archivo": "sonidos/openverse/calle-noche.mp3", "fondo": true, "en": { "corte": 4 }, "hasta": { "corte": 5 }, "media": 5, "vol": 0.35, "fadeIn": 0.2, "fadeOut": 0.15 },
+  { "id": "hinchada", "archivo": "sonidos/openverse/hinchada-calle.mp3", "fondo": true, "en": { "corte": 4 }, "hasta": { "frase": 4, "palabra": "baúl" }, "media": 30, "vol": 0.4, "fadeIn": 0.15, "fadeOut": 0.3 },
+  { "id": "baul", "archivo": "sonidos/baul.wav", "en": { "frase": 4, "palabra": "duna" }, "desfase": 0.03, "vol": 1 },
+  { "id": "de-vuelta", "archivo": "sonidos/corte.wav", "en": { "corte": 5 }, "desfase": -0.1, "vol": 0.5 },
+
+  { "id": "estadio-2", "archivo": "sonidos/openverse/estadio-ambiente.mp3", "fondo": true, "en": { "corte": 5 }, "hasta": { "frase": 8, "palabra": "como" }, "desfaseHasta": -0.05, "media": 20, "vol": 0.3, "fadeIn": 0.2, "fadeOut": 0.12 },
+  { "id": "tablero-21", "archivo": "sonidos/tablero.wav", "en": { "frase": 6, "palabra": "descontó" }, "desfase": 0.03, "vol": 0.7 },
+  { "id": "festejo-granada", "archivo": "sonidos/openverse/estadio-gol.mp3", "en": { "frase": 6, "palabra": "y" }, "desfase": -0.45, "media": 5.6, "dur": 1.7, "vol": 0.12, "fadeOut": 0.4 },
+  { "id": "torres", "archivo": "sonidos/torres.wav", "en": { "frase": 7, "palabra": "perdiendo" }, "desfase": 0.03, "vol": 0.8 },
+
+  { "id": "cuchara", "archivo": "sonidos/cuchara.wav", "en": { "frase": 8, "palabra": "como" }, "desfase": -0.05, "media": 0.6, "dur": 1.6, "vol": 0.45, "fadeOut": 0.3 },
+  { "id": "estornudo", "archivo": "sonidos/estornudo.wav", "en": { "frase": 8, "palabra": "gripe" }, "desfase": 0.35, "vol": 0.55 },
+  { "id": "viernes", "archivo": "sonidos/golpe-grave.wav", "en": { "frase": 8, "palabra": "viernes" }, "desfase": 0.03, "dur": 1.8, "vol": 0.5, "fadeOut": 0.6 },
+
+  { "id": "estadio-3", "archivo": "sonidos/openverse/estadio-ambiente.mp3", "fondo": true, "en": { "corte": 9 }, "hasta": { "corte": 10 }, "media": 45, "vol": 0.3, "fadeIn": 0.1, "fadeOut": 0.1 },
+  { "id": "patada-oro", "archivo": "sonidos/patada-2.wav", "en": { "corte": 9 }, "desfase": 0.28, "vol": 0.9 },
+  { "id": "red-oro", "archivo": "sonidos/red-2.wav", "en": { "frase": 9, "palabra": "gol" }, "desfase": 0.13, "vol": 0.8 },
+  { "id": "gol-oro", "archivo": "sonidos/openverse/estadio-gol.mp3", "en": { "frase": 9, "palabra": "gol" }, "desfase": -0.25, "media": 5.6, "hasta": { "corte": 10 }, "vol": 0.16, "fadeOut": 0.35 },
+  { "id": "foto-oro-1", "archivo": "sonidos/obturador-3.wav", "en": { "frase": 9, "palabra": "gol" }, "desfase": 0.18, "vol": 0.5 },
+  { "id": "foto-oro-2", "archivo": "sonidos/obturador-2.wav", "en": { "frase": 9, "palabra": "gol" }, "desfase": 0.36, "media": 0.13, "vol": 0.45 },
+
+  { "id": "sello", "archivo": "sonidos/sello.wav", "en": { "frase": 10, "palabra": "doble" }, "desfase": 0.03, "vol": 1 },
+  { "id": "plan-1", "archivo": "sonidos/lapiz.wav", "en": { "frase": 11, "palabra": "gol" }, "media": 1.7, "dur": 0.6, "vol": 0.5, "fadeOut": 0.15 },
+  { "id": "plan-2", "archivo": "sonidos/lapiz.wav", "en": { "frase": 11, "palabra": "empatando" }, "media": 0.9, "dur": 0.6, "vol": 0.5, "fadeOut": 0.15 },
+  { "id": "plan-3", "archivo": "sonidos/lapiz.wav", "en": { "frase": 11, "palabra": "alargue" }, "media": 1.7, "dur": 0.6, "vol": 0.5, "fadeOut": 0.15 },
+  { "id": "plan-4", "archivo": "sonidos/lapiz.wav", "en": { "frase": 11, "palabra": "alcanzaba" }, "media": 0.9, "dur": 0.6, "vol": 0.5, "fadeOut": 0.15 },
+
+  { "id": "flash-1", "archivo": "sonidos/obturador-3.wav", "en": { "corte": 12 }, "desfase": 0.16, "vol": 0.5 },
+  { "id": "flash-2", "archivo": "sonidos/obturador-2.wav", "en": { "corte": 12 }, "desfase": 0.63, "media": 0.13, "vol": 0.45 },
+  { "id": "flash-3", "archivo": "sonidos/obturador-3.wav", "en": { "corte": 12 }, "desfase": 0.91, "vol": 0.4 },
+  { "id": "flash-4", "archivo": "sonidos/obturador-2.wav", "en": { "corte": 12 }, "desfase": 1.51, "media": 0.13, "vol": 0.5 },
+  { "id": "flash-5", "archivo": "sonidos/obturador-3.wav", "en": { "corte": 12 }, "desfase": 2.41, "vol": 0.4 },
+  { "id": "flash-6", "archivo": "sonidos/obturador-2.wav", "en": { "corte": 12 }, "desfase": 3.11, "media": 0.13, "vol": 0.45 },
+  { "id": "flash-7", "archivo": "sonidos/obturador-3.wav", "en": { "corte": 12 }, "desfase": 4.01, "vol": 0.4 },
+
+  { "id": "silla", "archivo": "sonidos/silla.wav", "en": { "corte": 13 }, "media": 3.6, "dur": 2.6, "vol": 0.3, "fadeIn": 0.3, "fadeOut": 0.6 },
+  { "id": "remate", "archivo": "sonidos/golpe-grave.wav", "en": { "frase": 13, "palabra": "ocurrió", "fin": true }, "desfase": 0.05, "dur": 1.2, "vol": 0.4, "fadeOut": 0.5 },
+
+  { "id": "calle-cta", "archivo": "sonidos/openverse/calle-noche.mp3", "fondo": true, "en": { "corte": 14 }, "hasta": { "final": true }, "media": 30, "vol": 0.3, "fadeIn": 0.15, "fadeOut": 0.5 },
+  { "id": "hinchada-cta", "archivo": "sonidos/openverse/hinchada-calle.mp3", "fondo": true, "en": { "corte": 14 }, "hasta": { "frase": 14, "palabra": "y" }, "media": 60, "vol": 0.35, "fadeIn": 0.15, "fadeOut": 0.25 },
+  { "id": "golpe-tapa-1", "archivo": "sonidos/golpe-baul.wav", "en": { "frase": 14, "palabra": "y" }, "desfase": 0.08, "vol": 0.8 },
+  { "id": "golpe-tapa-2", "archivo": "sonidos/golpe-baul-2.wav", "en": { "frase": 14, "palabra": "y" }, "desfase": 0.98, "vol": 0.8 }
+]

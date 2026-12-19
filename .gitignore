@@ -21,3 +21,12 @@ Thumbs.db
 # audios del casting de voces
 voces/*.mp3
 motor/pruebas/tmp/
+
+# sonidos y voz de cada video: no se versionan (los de Earshot se rehacen con su spec;
+# los de Openverse se vuelven a bajar desde creditos.md)
+videos/**/*.mp3
+videos/**/sonidos/manifest.json
+# copias de sonidos y voz que escribe herramientas/armar-video.mjs, y cachés de HyperFrames
+# (la copia del motor de cada video SÍ se versiona: cada video queda con el motor con que se hizo)
+videos/*/video/assets/
+.hyperframes/
