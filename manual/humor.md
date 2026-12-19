@@ -23,7 +23,7 @@ Si para que el chiste funcione hay que exagerar, cambiar o inventar un dato, el 
 - Nosotros los hinchas, y el propio narrador.
 
 **Nunca:**
-- Víctimas, tragedias, muertes, lesiones graves.
+- Víctimas reales y concretas: una persona que murió o se lesionó gravemente, o una tragedia puntual con nombre (un estadio, una fecha, una persona). La violencia del fútbol como exageración hipotética ("vos terminás en el baúl de un Duna") **sí se puede**: Lazar lo decidió el 2026-12-19, porque el humor casi negro es parte del tono del canal.
 - El físico, el origen, la familia, la plata que no tiene o la vida privada de nadie.
 - Hinchadas enteras como grupo ("los de tal son todos...").
 - Chicos, juveniles, jugadores amateurs.

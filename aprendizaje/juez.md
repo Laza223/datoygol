@@ -10,6 +10,9 @@ Cada vez que hay opciones (ganchos, dardos, versiones), el juez dice antes cuál
 | 2026-12-19 | 001 Barbados | Dardo de arranque (hincha "¿para qué lado patea?" / "había colaborado" / "Una definición excelente…") | "había colaborado", movida después del toque con el arquero | Ninguno: "malísimos y sin gracia" | No | Fui blando: puse 8 a chistes educados. Lazar quiere humor fuerte, casi negro. Un chiste que solo da una sonrisa no pasa de 6, aunque cumpla las 4 pruebas del manual. |
 | 2026-12-19 | 001 Barbados | Dardo de giro ("Pagué la entrada…" / "marcando al rival para que no perdiera") | "Pagué la entrada…" | Ninguno | No | Igual que arriba. |
 | 2026-12-19 | 001 Barbados | Dardo de remate ("Sí, gol en contra. El más útil del partido." / "La regla pedía que todo partido tuviera ganador…") | "Sí, gol en contra. El más útil del partido." | Ninguno | No | Igual que arriba. |
+| 2026-12-19 | 001 Barbados | Ácido 2.ª tanda: arranque (soga y verdugo / baúl del Duna, frenado por "Nunca") | soga y verdugo | El baúl del Duna (el que yo había frenado) | No | Frené por la lista "Nunca" algo que para Lazar era lo mejor. Ya se cambió la regla: la violencia hipotética se puede. Si hay una opción más negra y es buena, va primero. |
+| 2026-12-19 | 001 Barbados | Ácido 2.ª tanda: giro (verdugo que te cura la gripe) | verdugo que te cura la gripe | El verdugo con gripe | Sí | La comparación negra con vuelta funciona. |
+| 2026-12-19 | 001 Barbados | Ácido 2.ª tanda: remate ("el que la caga con una lapicera, zafa" / manicomio ofendido) | "la caga con una lapicera" | El manicomio ofendido | No | Entre dos que pasan, eligió la más negra (salud mental) y la que usa una cita real. |
 
 ## Racha
 
