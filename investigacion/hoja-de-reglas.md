@@ -29,7 +29,7 @@ Sale de medir el canal Ricks Clips: vistas y duración de sus últimos 45 videos
 4. **Casi no hay cortes:** de 1 a 7 por video, con tomas de 20 a 35 segundos. La cámara viaja sin parar de una cosa a la otra.
 5. **Alterna plano general y primerísimo plano** del objeto del que se habla.
 6. **El final se mete adentro del mecanismo:** un corte de la vasija, la lista dentro de la máquina, vista de rayos X.
-7. **Letras:** de 1 a 3 palabras, blancas, gruesas, con borde negro, un poco por debajo del centro (no abajo del todo). Nunca tapan una cara.
+7. **Letras:** de 1 a 3 palabras, blancas, gruesas, con borde negro, un poco por debajo del centro (no abajo del todo). Nunca tapan una cara. *Para Dato y Gol esto cambió: ver `manual/animacion.md` (subtítulos abajo, por frase, con palabras clave).*
 
 ## Sonido
 

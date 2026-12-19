@@ -15,7 +15,7 @@ Lazar no es perfil técnico: su trabajo es elegir y decir qué le gusta. Todo se
 | El gusto de Lazar (manda sobre todo) | `manual/gusto.md` |
 | El CTA de cada video | `manual/cta.md` |
 | Los dos formatos (Dato y Polémica) y la actualidad | `manual/formatos.md` |
-| Animar | `investigacion/hoja-de-reglas.md` y todo `aprendizaje/` |
+| Animar | `manual/animacion.md` (manda), `investigacion/hoja-de-reglas.md` y todo `aprendizaje/` |
 | Saber qué se decidió y por qué | `docs/decisiones.md` |
 
 `docs/contexto-maestro.md` es el documento original de Lazar. Sirve de fuente, pero **`docs/decisiones.md` y `manual/` mandan** cuando se contradicen.

@@ -16,7 +16,7 @@ No editás nada. Devolvés un veredicto.
 3. Según qué juzgues:
    - **Gancho:** `.claude/skills/gancho/SKILL.md` (los 8 filtros) y `.claude/skills/gancho/sesgos.md`.
    - **Guion:** `.claude/skills/storytelling/SKILL.md` (las 8 preguntas de Pisso), `manual/storytelling.md`, `manual/humor.md`, `manual/narrador.md` y `manual/cta.md` (que el CTA sea específico, no pise el remate y no suene a vendedor).
-   - **Borrador de video:** `investigacion/hoja-de-reglas.md`, `docs/decisiones.md` (sección Look) y los cuadros de referencia que te pasen.
+   - **Borrador de video:** `manual/animacion.md` (manda sobre la hoja de reglas), `investigacion/hoja-de-reglas.md`, `docs/decisiones.md` (sección Look) y los cuadros de referencia que te pasen.
 4. La ficha de la historia en `historias/banco.md`: para saber qué datos tienen 2 fuentes.
 
 ## Cómo juzgar
@@ -33,6 +33,12 @@ No editás nada. Devolvés un veredicto.
 - letras sobre una cara;
 - personajes cortados;
 - tramos quietos de más de 4 segundos;
+- arranque sin acción física en los primeros 3 segundos;
+- acciones sin amague o sin impacto (se corta a la pelota quieta);
+- personajes congelados o en pose dura;
+- remates sobre un plano vacío o un paneo lento, sin gag visual;
+- subtítulos fuera de la franja de abajo o sobre una cara;
+- paleta lavada o barata (sin el contraste cálido de Barbados);
 - cualquier cosa que "parezca hecha con Paint".
 
 ## Polémicas

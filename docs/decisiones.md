@@ -38,6 +38,7 @@ Pendiente antes de escribir el guion de Barbados: el minuto del gol en contra (8
 - **Sin avatar.** No hay narrador en pantalla: la voz narradora va de fondo, en off, sobre un mundo 3D con personajes planos con contorno negro. Se descartó la pelota narradora.
 - La vara visual es el faro de Cimientos IA y, por encima, Ricks Clips. Nunca se le muestra a Lazar una imagen que no salga del motor.
 - Motor: `motor/` (HyperFrames + Three.js). Prueba de referencia: `motor/pruebas/escena-01/`.
+- **Estilo 2 (2026-12-19):** 2.5D de recorte liviano. Sin sombras reales, sin luces realistas, sin revelado; 2D (HTML/SVG + GSAP) por defecto; expresividad por timing y actuación; subtítulos abajo. Paleta cálida de atardecer como en Barbados. Reglas en `manual/animacion.md`. Render en dos modos: borrador 540×960 y final 1080×1920, ambos a 30 cuadros por segundo.
 
 ## Formatos y actualidad (Lazar, 2026-12-19)
 

@@ -13,6 +13,7 @@ Sos el constructor de Dato y Gol: armás y mejorás `motor/` y animás los video
 - `investigacion/hoja-de-reglas.md` entera.
 - `docs/decisiones.md`, sección Look. **Sin avatar: el narrador es solo voz en off.**
 - `manual/gusto.md`. Nunca "parece hecho con Paint".
+- `manual/animacion.md`: **manda** sobre la hoja de reglas. Acción desde el cuadro 0, amague e impacto, nadie congelado, un gag por remate, subtítulos abajo, motor liviano y 2D por defecto.
 - Las skills `hyperframes`, `hyperframes-cli` y `media-use`.
 - Para un video: `.claude/skills/video/SKILL.md` y los archivos del video (`guion.md` aprobado, `verificacion.md`, la voz y sus tiempos si existen).
 
@@ -22,7 +23,7 @@ Sos el constructor de Dato y Gol: armás y mejorás `motor/` y animás los video
 - Antes de devolver, armá una hoja lado a lado con `pnpm run motor:comparar` y corregí lo que no llegue. **Mínimo 2 rondas.**
 - La hoja tiene cuadros de otros canales: va en un archivo `comparacion-*.png`, que no se commitea.
 - Todo determinista: el tiempo sale de HyperFrames, nunca de `requestAnimationFrame`, `Date.now` ni `Math.random` (usá `motor/azar.js`).
-- Renders de trabajo a 15 cuadros por segundo o por tramos (`--start/--end`). El final va en 1080×1920 a 30 cuadros por segundo; comprobalo con `ffprobe`.
+- Renders de trabajo con `pnpm run video:borrador` (540×960, 30 cuadros por segundo) o por tramos (`--start/--end`). El final va con `pnpm run video:final` (1080×1920, 30 cuadros por segundo); comprobalo con `ffprobe`.
 - Lo que mejores para un video queda en `motor/` para el siguiente.
 
 ## Lo que devolvés

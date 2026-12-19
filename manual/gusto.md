@@ -11,7 +11,8 @@ Lo que ya se sabe (lo dijo Lazar al pedir /reel, 2026-12-19). Los pares de gusto
 - **Cuenta una historia a la manera de Pisso**: normal → conflicto → nuevo normal, con una emoción, alguien con quien identificarse, cosas específicas y una pregunta abierta todo el tiempo (ver la skill `storytelling`).
 - **Tiene el ritmo de Ricks Clips**: frases cortas, cada una mueve la historia, la cámara viaja sin parar, nada queda quieto más de 4 segundos.
 - **Suena a alguien contándolo, no a una planilla.** La frase fluye como un relato de cancha o una charla entre amigos: conectores ("hasta que"), verbos con color ("le rompe el arco a su propio arquero") y una confirmación corta e irónica ("Sí, gol en contra."). Las frases telegráficas de dos o tres palabras ("Minuto 87." "Al suyo.") le suenan menos suyas. El gancho puede pasar de 14 palabras si se oye así.
-- **Se ve como el faro de Cimientos IA o mejor** (Ricks Clips es el techo): mundo 3D con luz y materiales, personajes planos con contorno adentro.
+- **Se ve como el faro de Cimientos IA o mejor** (Ricks Clips es el techo): 2.5D de recorte con personajes planos de contorno negro, paleta vibrante y cálida de atardecer, y gráficos 2D limpios para explicar. Desde el 2026-12-19 la profundidad sale de la paleta, las capas y la cámara, no de sombras reales ni de luces realistas (ver `manual/animacion.md`).
+- **Se mueve con energía**: acción desde el segundo 0, golpes con amague e impacto, personajes que nunca quedan congelados, un gag visual por remate (ver `manual/animacion.md`).
 
 ## Lo descarto si…
 
@@ -20,12 +21,15 @@ Lo que ya se sabe (lo dijo Lazar al pedir /reel, 2026-12-19). Los pares de gusto
 
 - **Hay un narrador en pantalla** (mascota, pelota que habla, avatar). El narrador es solo voz en off; en pantalla va la historia.
 
-- **Parece hecho con Paint.** Dibujos planos sin profundidad, sin luz, sin textura ni cámara que viaja. La vara es el resultado del video de Cimientos IA (el faro: `investigacion/descargas/cimientos/faro/`) y los videos de Ricks Clips: mundo 3D con materiales, luz que cambia, sombras, atmósfera, y personajes planos con contorno negro adentro.
+- **Parece hecho con Paint.** Dibujos planos sin profundidad, sin paleta cuidada ni cámara que viaja. La vara es el resultado del video de Cimientos IA (el faro: `investigacion/descargas/cimientos/faro/`) y los videos de Ricks Clips. Ojo: sacar sombras reales y luces realistas está decidido (2026-12-19); lo que no se negocia es que se vea rico, con paleta vibrante y contraste cálido, nunca lavado ni barato.
+
+- **Arranca quieto, la acción no pega, hay poses duras, un remate cae sobre un plano muerto o los subtítulos tapan caras.** Detalle en `manual/animacion.md`.
 
 ## Registro de rechazos (cada vez que Lazar rechaza o cambia algo)
 
 | Fecha | Qué se le mostró | Qué dijo | Por qué | Regla que deja |
 |---|---|---|---|---|
+| 2026-12-19 | Borrador v2 de Barbados (67 s, motor 3D con sombras y revelado). | Pidió evolucionar el estilo: arranque estático (personaje congelado y paneo lento), acciones sin impacto (se corta a la pelota quieta), poses rígidas, planos muertos en los remates y subtítulos en el centro tapando caras. Mantener el 2.5D de recorte y los gráficos 2D ("lo más claro y efectivo"). | Quiere expresividad de timing y actuación, no de geometría 3D; y renders mucho más livianos. | `manual/animacion.md`: acción desde el cuadro 0, amague e impacto, nadie congelado, un gag por remate, subtítulos abajo con palabras clave. Motor liviano (sin sombras reales, sin luces realistas, sin revelado), 2D por defecto, paleta cálida que no quede lavada. Barbados en pausa hasta probar la escena piloto. |
 | 2026-12-19 | Guion final de Barbados con los 3 dardos (65 s) y la escena de prueba ronda 4 (cámara con peso, sin zooms, cortes en vez de vuelos). | "Apruebo el guion y el video me gusta también." | — | La cámara de la ronda 4 es la base: un movimiento suave por toma, plano más cerrado con torso y fondo, cortes secos. |
 | 2026-12-19 | Ácido de Barbados, 2.ª tanda (más pesada). Arranque: soga y verdugo (8) o el baúl del Duna (frenado por el juez por la lista "Nunca"). Giro: el verdugo que te cura la gripe. Remate: "la caga con una lapicera" o el manicomio ofendido. | Eligió **el baúl del Duna** ("el chiste es buenísimo; que alguien del nicho diga 'ese año pasó algo similar' puede pasar, pero es minoría"), **el verdugo con gripe** y **el manicomio ofendido**. Pidió sacar la regla que frenaba al Duna. | Le gusta lo negro de verdad: violencia de cancha exagerada, ejecuciones como imagen, salud mental como vara. El riesgo de que alguien lo relacione con un caso real no le alcanza para frenar un chiste buenísimo. | En `humor.md`, la lista "Nunca" ahora solo frena las víctimas reales y concretas; la violencia hipotética se puede. Lo negro gana a lo prolijo. |
 | 2026-12-19 | Pasada de ácido de Barbados: 3 lugares con 2 o 3 opciones cada uno, todos con 8/10 del juez ("había colaborado", el hincha "¿para qué lado patea?", "Pagué la entrada…", "El más útil del partido", "la regla pedía ganador"). | "Ninguno, malísimos y sin gracia. Humor fuerte necesito, no sé si humor negro pero casi, ¿entendés?" (igual en los tres lugares) | El manual de humor empujaba a lo seco y educado; él quiere golpe. | Humor fuerte, casi negro. Lo tibio se descarta aunque pase las 4 pruebas del manual. |
