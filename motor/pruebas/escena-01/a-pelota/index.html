@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Escena 01 · A con la pelota</title>
+<style>
+  html, body { margin: 0; background: #000; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Montserrat", "Archivo Black", sans-serif; }
+  #gl { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+  .fuente-carga { position: absolute; left: -9999px; font-family: "Archivo Black"; font-weight: 900; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="escena-01-a" data-start="0" data-duration="15" data-width="1080" data-height="1920" data-fps="30">
+  <canvas id="gl" width="1080" height="1920"></canvas>
+  <div id="letras" class="clip" data-start="0" data-duration="15" data-track-index="2" data-track-kind="captions">
+      <div class="palabra" data-desde="0.25" data-hasta="0.60"><span>Iban</span></div>
+      <div class="palabra" data-desde="0.60" data-hasta="1.10"><span>ganando</span></div>
+      <div class="palabra" data-desde="1.10" data-hasta="2.30"><span>2 a 1</span></div>
+      <div class="palabra" data-desde="2.55" data-hasta="2.75"><span>y</span></div>
+      <div class="palabra" data-desde="2.75" data-hasta="2.95"><span>se</span></div>
+      <div class="palabra" data-desde="2.95" data-hasta="3.35"><span>hicieron</span></div>
+      <div class="palabra" data-desde="3.35" data-hasta="3.55"><span>un</span></div>
+      <div class="palabra" data-desde="3.55" data-hasta="3.90"><span>gol</span></div>
+      <div class="palabra" data-desde="3.90" data-hasta="4.15"><span>en</span></div>
+      <div class="palabra" data-desde="4.15" data-hasta="5.00"><span>contra.</span></div>
+      <div class="palabra" data-desde="5.40" data-hasta="5.60"><span>A</span></div>
+      <div class="palabra" data-desde="5.60" data-hasta="7.00"><span>propósito.</span></div>
+      <div class="palabra" data-desde="7.30" data-hasta="7.75"><span>Resulta</span></div>
+      <div class="palabra" data-desde="7.75" data-hasta="7.95"><span>que</span></div>
+      <div class="palabra" data-desde="7.95" data-hasta="8.55"><span>Barbados</span></div>
+      <div class="palabra" data-desde="8.55" data-hasta="9.40"><span>necesitaba</span></div>
+      <div class="palabra" data-desde="9.80" data-hasta="10.20"><span>ganar</span></div>
+      <div class="palabra" data-desde="10.20" data-hasta="10.45"><span>por</span></div>
+      <div class="palabra" data-desde="10.45" data-hasta="11.90"><span>dos.</span></div>
+  </div>
+  <div class="fuente-carga" data-layout-ignore>0123 GRANADA</div>
+</div>
+<script src="motor/lib/gsap.min.js"></script>
+<script type="importmap">{ "imports": { "three": "./motor/lib/three.module.js" } }</script>
+<script type="module">
+  import { montarLetras } from "./motor/letras.js";
+  import { iniciar } from "./escena.js";
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  montarLetras(tl, document.getElementById("letras"));
+  iniciar({ narrador: true });
+  window.__timelines["escena-01-a"] = tl;
+</script>
+</body>
+</html>

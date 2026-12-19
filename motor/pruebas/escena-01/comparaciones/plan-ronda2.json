@@ -1,0 +1,101 @@
+[
+ {
+  "rotulo": "0.3 s plano general",
+  "nuestro": {
+   "video": "../renders/b-sin-avatar.mp4",
+   "t": 0.3
+  },
+  "referenciaNombre": "faro (Cimientos IA)",
+  "referencia": {
+   "video": "C:/Users/Lazar/Documents/github/datoygol/.claude/worktrees/reel-automation-taste-judge-f9f2ad/investigacion/descargas/cimientos/cimientos.mp4",
+   "t": 503,
+   "recorte": "488:968:716:56"
+  }
+ },
+ {
+  "rotulo": "3.4 s la accion",
+  "nuestro": {
+   "video": "../renders/b-sin-avatar.mp4",
+   "t": 3.4
+  },
+  "referenciaNombre": "Ricks Clips (VS1Z 4 s)",
+  "referencia": {
+   "video": "C:/Users/Lazar/Documents/github/datoygol/investigacion/descargas/rc_VS1Z_Q-Klt8.mp4",
+   "t": 4.0
+  }
+ },
+ {
+  "rotulo": "5.6 s primerisimo plano",
+  "nuestro": {
+   "video": "../renders/b-sin-avatar.mp4",
+   "t": 5.6
+  },
+  "referenciaNombre": "faro (pescador)",
+  "referencia": {
+   "video": "C:/Users/Lazar/Documents/github/datoygol/.claude/worktrees/reel-automation-taste-judge-f9f2ad/investigacion/descargas/cimientos/cimientos.mp4",
+   "t": 509,
+   "recorte": "488:968:716:56"
+  }
+ },
+ {
+  "rotulo": "8.9 s contrapicado",
+  "nuestro": {
+   "video": "../renders/b-sin-avatar.mp4",
+   "t": 8.9
+  },
+  "referenciaNombre": "faro (contrapicado)",
+  "referencia": {
+   "video": "C:/Users/Lazar/Documents/github/datoygol/.claude/worktrees/reel-automation-taste-judge-f9f2ad/investigacion/descargas/cimientos/cimientos.mp4",
+   "t": 505.5,
+   "recorte": "488:968:716:56"
+  }
+ },
+ {
+  "rotulo": "10.6 s hinchada",
+  "nuestro": {
+   "video": "../renders/b-sin-avatar.mp4",
+   "t": 10.6
+  },
+  "referenciaNombre": "Ricks Clips (VS1Z 14 s)",
+  "referencia": {
+   "video": "C:/Users/Lazar/Documents/github/datoygol/investigacion/descargas/rc_VS1Z_Q-Klt8.mp4",
+   "t": 14.0
+  }
+ },
+ {
+  "rotulo": "11.6 s personaje de noche",
+  "nuestro": {
+   "video": "../renders/b-sin-avatar.mp4",
+   "t": 11.6
+  },
+  "referenciaNombre": "Ricks Clips (VS1Z 39 s)",
+  "referencia": {
+   "video": "C:/Users/Lazar/Documents/github/datoygol/investigacion/descargas/rc_VS1Z_Q-Klt8.mp4",
+   "t": 39.0
+  }
+ },
+ {
+  "rotulo": "A 7.0 s narradora",
+  "nuestro": {
+   "video": "../renders/a-pelota.mp4",
+   "t": 7.0
+  },
+  "referenciaNombre": "Ricks Clips (VS1Z 23 s)",
+  "referencia": {
+   "video": "C:/Users/Lazar/Documents/github/datoygol/investigacion/descargas/rc_VS1Z_Q-Klt8.mp4",
+   "t": 23.0
+  }
+ },
+ {
+  "rotulo": "A 11.2 s narradora",
+  "nuestro": {
+   "video": "../renders/a-pelota.mp4",
+   "t": 11.2
+  },
+  "referenciaNombre": "Ricks Clips (VS1Z 4 s)",
+  "referencia": {
+   "video": "C:/Users/Lazar/Documents/github/datoygol/investigacion/descargas/rc_VS1Z_Q-Klt8.mp4",
+   "t": 4.5
+  }
+ }
+]

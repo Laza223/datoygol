@@ -58,7 +58,9 @@ El contenido se hace **por pasos, con el comando de cada paso**, no a mano. El m
 | 7. Video | `/video NNN` | Opus |
 | 8. Aprender | `/aprender NNN` | Sonnet |
 
-- Si Lazar pide contenido sin nombrar un paso, decile qué comando corresponde y corré ese paso. **No produzcas personajes, escenas ni videos por fuera del procedimiento.**
+**Lo normal es `/reel`** (o un mensaje como "haceme un reel de X"): hace todos los pasos de abajo solo, con subagentes (`.claude/agents/`), y los pasa por el **juez**, que usa el gusto de Lazar (`manual/gusto.md`). Frena solo donde decide él. Los pasos sueltos de la tabla quedan para rehacer una parte.
+
+- Si Lazar pide contenido sin nombrar un paso, usá `/reel`. Si pide una parte puntual, decile qué comando corresponde y corré ese paso. **No produzcas personajes, escenas ni videos por fuera del procedimiento.**
 - Sonnet dirige y Opus construye. No uses un modelo más caro que el que marca la tabla, salvo en el guion.
 - Cada paso frena donde Lazar tiene que elegir. No elijas por él.
 - `pnpm run revisar-guion NNN` revisa un guion contra los manuales (lista negra, largo, dardos, fuentes).

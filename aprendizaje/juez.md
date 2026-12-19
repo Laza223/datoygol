@@ -1,0 +1,16 @@
+# Calibración del juez
+
+Cada vez que hay opciones (ganchos, dardos, versiones), el juez dice antes cuál elegiría Lazar. Acá se anota la predicción y lo que eligió Lazar de verdad. El juez lee este archivo antes de juzgar, para no repetir errores.
+
+## Registro
+
+| Fecha | Reel | Qué se elegía | El juez predijo | Lazar eligió | ¿Acertó? | Qué aprende el juez |
+|---|---|---|---|---|---|---|
+
+## Racha
+
+- Reels seguidos en que el juez acertó todo: **0**
+- Cuando llegue a **3**, /reel pasa a **modo solo final**: a Lazar le llega solo el borrador terminado.
+- Si en modo solo final Lazar rechaza un borrador por algo que el juez dejó pasar, la racha vuelve a 0 y se vuelve al modo aprendizaje.
+
+**Modo actual: aprendizaje**

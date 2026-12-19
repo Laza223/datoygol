@@ -33,6 +33,12 @@ Lo que está acá manda sobre `docs/contexto-maestro.md` cuando se contradicen.
 
 Pendiente antes de escribir el guion de Barbados: el minuto del gol en contra (87) y la fecha exacta (27/1/1994) tienen una sola fuente.
 
+## Look (elegido por Lazar, 2026-12-19)
+
+- **Sin avatar.** No hay narrador en pantalla: la voz narradora va de fondo, en off, sobre un mundo 3D con personajes planos con contorno negro. Se descartó la pelota narradora.
+- La vara visual es el faro de Cimientos IA y, por encima, Ricks Clips. Nunca se le muestra a Lazar una imagen que no salga del motor.
+- Motor: `motor/` (HyperFrames + Three.js). Prueba de referencia: `motor/pruebas/escena-01/`.
+
 ## Lo que sigue vigente del contexto maestro
 
 - Rigor: nunca inventar datos, fechas, citas ni resultados. Lo no verificado se dice.

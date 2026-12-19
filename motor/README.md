@@ -1,0 +1,57 @@
+# El motor de Dato y Gol
+
+Piezas de código que arman cada video: el lugar, los personajes, la cámara, la luz y las letras.
+Cada video usa las mismas piezas; solo cambian la historia, el lugar y el elenco.
+
+Todo se mueve con el reloj de HyperFrames (el segundo `t` que pide cada cuadro). No hay animaciones
+sueltas ni azar sin semilla: el mismo cuadro sale siempre igual, aunque se dibuje fuera de orden.
+
+## Las piezas
+
+| Archivo | Qué hace | Cómo se usa |
+|---|---|---|
+| `lugar/estadio.js` | Estadio caribeño de los 90 (genérico): cancha con franjas y desgaste, pista, tres tribunas con hinchada que se mueve, marcador de lamparitas, cuatro torres de luz, carteles inventados, palmeras, cerros con casitas y el mar. | `crearEstadio({ local, visita, huecos })` → `grupo`, `marcador.poner(2, 1)`, `actualizar(t, { focos })`, `obstaculos` |
+| `lugar/texturas.js` | Texturas pintadas por código (pasto, cemento, butacas, carteles, red, corteza, hojas, chapa). | Las usa el estadio. |
+| `personaje.js` | Los "cabezones": personajes planos con contorno negro grueso, cabeza grande, camiseta con mangas, short, medias con raya y botines. Vistas `frente`, `perfil`, `espalda`; caras `normal`, `sorpresa`, `sudor`, `furia`, `duda`. Pelos: rulos, rapado, afro, vincha; piluso, bigote, bandera. El trazo "tiembla" 12 veces por segundo como dibujo a mano. | `crearPersonaje({ camiseta, short, medias, piel, pelo, ... })` → `objeto`, `actualizar(t, estado, camara, tinte)`. Para cambios de cara con "toma" (se encoge, cambia, rebota): `estadoEn(t, claves)`. |
+| `pelota.js` | La pelota 3D de gajos (con contorno) y la **narradora**: plana, con cara (`seca`, `ceja`, `harta`) y una curita. | `crearPelota3D()`, `crearNarradora()` |
+| `camara.js` | Recorridos de cámara por tomas: dentro de una toma la cámara pasa por claves con una curva suave; entre tomas, corte seco. Revisa que ningún cuadro entre en un obstáculo. | `crearRecorrido(tomas)` → `en(t)`, `verificar(obstaculos)` |
+| `luz.js` | Cielo (degradé, nubes, sol, estrellas), sol con sombras, luz ambiente, niebla y luces de estadio. Dos perillas: `hora` (0 atardecer, 0.5 crepúsculo, 1 noche) y `focos` (0 a 1). | `crearLuz(escena, { torres })` → `aplicar({ hora, focos, foco, radioSombra })` |
+| `nucleo.js` | El renderizador y el "revelado": brillo en las luces, desenfoque de movimiento de cámara, desenfoque de fondo en planos cortos, color, viñeta y grano. Conecta la escena con HyperFrames. | `crearMotor({ canvas })`, `montar(clave, async () => dibujarEn)` |
+| `letras.js` | Una palabra a la vez: blanca, muy gruesa, borde negro, un poco debajo del centro (dentro de la zona segura de Reels). | Palabras en el HTML con `data-desde`/`data-hasta`; `montarLetras(tl, contenedor)` |
+| `azar.js` | Azar con semilla y ruido suave. | Lo usan todas las piezas. |
+| `lib/` | Three.js 0.187.0 y GSAP 3.15.1 copiados de `node_modules`. | Se cargan con un `importmap` (ver abajo). |
+
+## Cómo se arma un video o una prueba
+
+1. La carpeta del video tiene su `index.html` (la composición de HyperFrames) y su `escena.js` (elenco, tomas de cámara, luz en el tiempo). Ejemplo completo: `pruebas/escena-01/`.
+2. HyperFrames solo sirve archivos de adentro de la carpeta del proyecto. Por eso el motor se **copia** adentro de cada video:
+   `node motor/herramientas/copiar-motor.mjs <carpeta-del-video>`
+   (cada video queda con la versión del motor con la que se hizo).
+3. Revisar: `pnpm exec hyperframes check <carpeta>` y `pnpm exec hyperframes snapshot <carpeta> --at 1,4,9`.
+4. Borrador: `pnpm exec hyperframes render <carpeta> --quality draft -o <carpeta>/../renders/x.mp4`.
+5. Comparar con la referencia: `node motor/herramientas/comparar.mjs plan.json salida.png` (arma la hoja "lo nuestro | la referencia").
+
+Fuera de HyperFrames, la escena también abre en un navegador común: `index.html?t=4.4` dibuja ese segundo.
+
+## Por qué Three se carga con `importmap`
+
+El lint de HyperFrames lee los scripts locales que importa la escena y marca `requestAnimationFrame` y
+`setTimeout` aunque estén dentro de Three.js y no se usen (Three los trae para su propio bucle, que acá
+no corre). La forma limpia: la escena importa `"three"` por nombre y un `importmap` dice dónde está.
+El lint solo sigue rutas relativas (`./algo.js`), así que lee **nuestro** código (que sí tiene que
+estar limpio) y no el de Three. No hay que renombrar ni minificar nada.
+
+```html
+<script type="importmap">{ "imports": { "three": "./motor/lib/three.module.js" } }</script>
+```
+
+## Reglas de las piezas
+
+- Nada de `requestAnimationFrame`, `setTimeout`, `Date.now()` ni `Math.random()`: todo sale de `t` y de `azar.js`.
+- Los personajes son propios: cabeza "bocha" con cachetes, ojos grandes con brillo, camiseta con mangas y botines. No se copian los de Ricks Clips (cabeza blanca redonda, cuerpo de píldora, piernas de palito).
+- Nada se baja de internet: texturas, personajes y carteles se pintan por código. Los nombres de los carteles son inventados.
+- La cámara no atraviesa nada: `camara.verificar()` avisa en la consola si algún cuadro toca una tribuna, un arco, una torre o una palmera.
+
+## Tiempos de render (PC de Lazar)
+
+Ver `pruebas/escena-01/NOTAS.md`.

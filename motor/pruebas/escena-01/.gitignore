@@ -1,0 +1,8 @@
+# copias generadas por preparar.mjs
+*/motor/
+*/escena.js
+renders/
+.hyperframes/
+*/.hyperframes/
+# hojas con cuadros de otros canales: solo para estudiar, no se commitean
+comparacion-*.png

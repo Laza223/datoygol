@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "Dato y Gol: sistema para hacer videos cortos sobre las trampas del futbol",
   "scripts": {
-    "revisar-guion": "node herramientas/revisar-guion.mjs"
+    "revisar-guion": "node herramientas/revisar-guion.mjs",
+    "motor:copiar": "node motor/herramientas/copiar-motor.mjs",
+    "motor:comparar": "node motor/herramientas/comparar.mjs"
   },
   "keywords": [],
   "author": "",
