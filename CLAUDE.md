@@ -12,6 +12,8 @@ Lazar no es perfil técnico: su trabajo es elegir y decir qué le gusta. Todo se
 | Escribir un guion | la skill `storytelling`, `manual/storytelling.md`, `manual/narrador.md` |
 | Escribir un gancho | la skill `gancho` y su `sesgos.md` |
 | Meter humor | `manual/humor.md` |
+| El gusto de Lazar (manda sobre todo) | `manual/gusto.md` |
+| El CTA de cada video | `manual/cta.md` |
 | Animar | `investigacion/hoja-de-reglas.md` y todo `aprendizaje/` |
 | Saber qué se decidió y por qué | `docs/decisiones.md` |
 

@@ -90,6 +90,11 @@ Y `videos/NNN-nombre/fuentes.md`:
 - https://…
 ```
 
+**CTA (siempre).** Leé `manual/cta.md`. Sumá al final del guion, después del remate, la línea de CTA en voz ("Mandáselo al que…", con la persona de "A quién se lo mandan") marcada con `[[cta]]`. Guardá `videos/NNN-nombre/publicacion.md` con:
+- el texto del post;
+- el comentario fijado (una pregunta que divida opiniones);
+- el texto de pantalla para seguir.
+
 Después corré `pnpm run revisar-guion NNN` y arreglá lo que marque en rojo. Mostrale la salida a Lazar tal cual. Commit.
 
 ## Reglas

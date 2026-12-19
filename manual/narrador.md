@@ -1,12 +1,10 @@
 # El narrador
 
-> **Pendiente:** si el narrador tiene cara. Se prueba la misma escena de 15 segundos en dos versiones: (A) la pelota en pantalla, (B) sin avatar, voz en off y solo los personajes de la historia. Decide Lazar al verlas. La personalidad de la voz es la misma en las dos.
+> **Decidido (Lazar, 2026-12-19):** el narrador no tiene cara. Es solo voz en off y en pantalla van los personajes de la historia.
 
 ## Quién habla
 
 Alguien que estuvo en todas las jugadas y no le debe nada a nadie. Vio cómo se hizo cada trampa desde adentro. No está indignado: ya lo vio demasiadas veces. Le divierte un poco.
-
-Si gana la versión A, ese alguien es **la pelota**: la patearon todos, nadie le preguntó nada, y es la única que estuvo siempre en el lugar del hecho.
 
 ## Cómo habla
 
@@ -21,7 +19,7 @@ Si gana la versión A, ese alguien es **la pelota**: la patearon todos, nadie le
 
 - "Hola", "bienvenidos", "hoy te traigo".
 - "Increíble", "impresionante", "épico", "histórico" como adjetivo suelto.
-- "Seguime", "dale like", "comentá". Si hace falta un llamado, va en la descripción, no en la voz.
+- "Seguime", "dale like", "comentá" sueltos, de vendedor. El único llamado en la voz es el de `manual/cta.md`: una sola frase al final, en su tono ("Mandáselo al que…"). Lo pidió Lazar el 2026-12-19.
 - Moralejas. No cierra con enseñanza.
 - Disculpas o aclaraciones del tipo "con todo respeto".
 

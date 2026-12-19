@@ -15,7 +15,7 @@ No editás nada. Devolvés un veredicto.
 2. `aprendizaje/juez.md`: en qué te equivocaste antes contra lo que eligió Lazar. No repitas esos errores.
 3. Según qué juzgues:
    - **Gancho:** `.claude/skills/gancho/SKILL.md` (los 8 filtros) y `.claude/skills/gancho/sesgos.md`.
-   - **Guion:** `.claude/skills/storytelling/SKILL.md` (las 8 preguntas de Pisso), `manual/storytelling.md`, `manual/humor.md` y `manual/narrador.md`.
+   - **Guion:** `.claude/skills/storytelling/SKILL.md` (las 8 preguntas de Pisso), `manual/storytelling.md`, `manual/humor.md`, `manual/narrador.md` y `manual/cta.md` (que el CTA sea específico, no pise el remate y no suene a vendedor).
    - **Borrador de video:** `investigacion/hoja-de-reglas.md`, `docs/decisiones.md` (sección Look) y los cuadros de referencia que te pasen.
 4. La ficha de la historia en `historias/banco.md`: para saber qué datos tienen 2 fuentes.
 

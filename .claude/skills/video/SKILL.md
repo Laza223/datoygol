@@ -38,6 +38,7 @@ Si falta algo, frená y decile a Lazar qué paso correr. No lo improvises.
    - Cambiá la luz a medida que avanza la historia.
    - El final se mete **adentro del mecanismo**: el reglamento abierto, la tabla, lo que veía el árbitro.
 3. **Letras.** De 1 a 3 palabras, blancas, gruesas, con borde negro, un poco por debajo del centro. Nunca tapan una cara.
+3b. **CTA en pantalla.** Durante la línea `[[cta]]` va el texto de seguir de `publicacion.md` (ver `manual/cta.md`), dentro de la zona segura y lejos de los botones de abajo a la derecha.
 4. **Sonido.** Un sonido por acción y música suave. Todo con licencia que permita videos que ganan plata. Decile a Lazar de dónde sale cada uno y **pedile permiso antes de bajarlo**. Anotá origen y licencia en `videos/NNN-*/creditos.md`.
 5. **Borrador en baja calidad.** Antes de mostrárselo, revisalo vos cuadro por cuadro (`pnpm exec hyperframes check` y `pnpm exec hyperframes snapshot --review`): cámara que atraviesa algo, letras sobre una cara, personajes cortados, tramos quietos de más de 4 segundos. Corregí y recién ahí mostráselo.
 6. **Lazar lo mira dos veces:** una poniendo atención a la imagen, otra solo escuchando. Pedile que anote en qué segundo pasa cada cosa y qué quiere ver. Corregí solo esas partes.

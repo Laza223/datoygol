@@ -125,8 +125,16 @@ else ok.push("Dardos: 3.");
 if (dialogos.length === 0) avisos.push("No hay ninguna línea de diálogo: falta el burlón.");
 else if (dardos.length > 0 && !dardos.some(esDialogo))
   avisos.push("Ningún dardo va en boca del burlón (se recomienda al menos uno).");
-const ultima = lineas[lineas.length - 1] || "";
+// El CTA ([[cta]], ver manual/cta.md) va después del remate: no cuenta como "última frase".
+const ctas = lineas.filter((l) => l.includes("[[cta]]"));
+const sinCta = lineas.filter((l) => !l.includes("[[cta]]"));
+const ultima = sinCta[sinCta.length - 1] || "";
 if (dardos.length > 0 && !ultima.includes("[[dardo]]")) avisos.push("La última frase no está marcada como dardo (el remate).");
+if (ctas.length === 0) avisos.push("No hay línea de CTA ([[cta]]): ver manual/cta.md.");
+else if (ctas.length > 1) avisos.push(`Hay ${ctas.length} líneas de CTA: va una sola, en voz (manual/cta.md).`);
+else if (lineas[lineas.length - 1] !== ctas[0]) avisos.push("El CTA tiene que ser la última línea, después del remate.");
+else if (palabras(ctas[0]) > 10) avisos.push(`El CTA tiene ${palabras(ctas[0])} palabras (máximo 10).`);
+else ok.push(`CTA: ${palabras(ctas[0])} palabras, al final.`);
 
 // Datos y fuentes
 const datos = [...new Set([...resto.matchAll(/\[\[dato:(\d+)\]\]/g)].map((m) => m[1]))];
@@ -175,9 +183,11 @@ if (existsSync(rutaVoz)) {
 const total = lineas.reduce((a, l) => a + palabras(l), 0);
 const seg = total / pps;
 const nota = provisorio ? " (ritmo provisorio: todavía no hay voz medida)" : "";
-if (seg < MIN_SEG || seg > MAX_SEG) {
+// El CTA tiene hasta 3 segundos de tolerancia (manual/cta.md).
+const maxSeg = MAX_SEG + (ctas.length ? 3 : 0);
+if (seg < MIN_SEG || seg > maxSeg) {
   (provisorio ? avisos : errores).push(
-    `Largo: ${total} palabras, unos ${seg.toFixed(0)} segundos${nota}. Tiene que quedar entre ${MIN_SEG} y ${MAX_SEG}.`,
+    `Largo: ${total} palabras, unos ${seg.toFixed(0)} segundos${nota}. Tiene que quedar entre ${MIN_SEG} y ${maxSeg}.`,
   );
 } else ok.push(`Largo: ${total} palabras, unos ${seg.toFixed(0)} segundos${nota}.`);
 
