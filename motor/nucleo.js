@@ -53,7 +53,7 @@ void main() {
   vec4 pv = prevVP * wp; pv.xy /= pv.w;
   vec2 vel = (vUv - (pv.xy * 0.5 + 0.5)) * obturador;
   float lv = length(vel);
-  if (lv > 0.05) vel *= 0.05 / lv;
+  if (lv > 0.02) vel *= 0.02 / lv; // tope: nunca se borronea más de 2 % del cuadro
   vec3 col = vec3(0.0);
   const int N = 10;
   for (int i = 0; i < N; i++) {
@@ -141,7 +141,7 @@ export function crearMotor({ canvas, ancho = 1080, alto = 1920, fps = 30, muestr
     tEscena: { value: rtEscena.texture }, tProf: { value: prof },
     tBrillo1: { value: rtB1a.texture }, tBrillo2: { value: rtB2a.texture },
     invVP: { value: new THREE.Matrix4() }, prevVP: { value: new THREE.Matrix4() },
-    obturador: { value: 0.5 }, exposicion: { value: 1.0 }, saturacion: { value: 1.18 },
+    obturador: { value: 0.3 }, exposicion: { value: 1.0 }, saturacion: { value: 1.18 },
     contraste: { value: 1.06 }, brillo: { value: 0.55 }, vineta: { value: 0.22 },
     grano: { value: 0.022 }, cuadro: { value: 0 },
     tDesenfoque: { value: rtDa.texture }, cerca: { value: 0.1 }, lejos: { value: 2000 }, focoDist: { value: 10 }, dof: { value: 0 },

@@ -10,6 +10,11 @@
 //   { "rotulo": "primer plano", "nuestro": { "imagen": "frame.png" }, "referencia": { "imagen": "ref.jpg" } }
 // ]
 // Las rutas son relativas a la carpeta del plan.
+//
+// Para comparar MOVIMIENTOS (ritmo de cámara), un par puede ser "secuencia": cada lado sale como una tira
+// de cuadros seguidos, la nuestra arriba y la de referencia abajo:
+//   { "rotulo": "grúa final", "secuencia": { "n": 6, "paso": 0.2 },
+//     "nuestro": { "video": "renders/b.mp4", "desde": 12.2 }, "referencia": { "video": "rc.mp4", "desde": 14.0 } }
 
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync } from "node:fs";
@@ -40,6 +45,38 @@ function cuadro(lado, destino, rotulo, color) {
     ? ["-ss", String(lado.t), "-i", resolve(base, lado.video), "-frames:v", "1"]
     : ["-i", resolve(base, lado.imagen), "-frames:v", "1"];
   execFileSync("ffmpeg", ["-v", "error", "-y", ...entrada, "-vf", filtros.join(","), destino]);
+}
+
+// Tira de `n` cuadros seguidos, uno cada `paso` segundos, desde `lado.desde`.
+function tira(lado, destino, rotulo, color, { n = 6, paso = 0.2 }) {
+  const w = Math.round(ANCHO / 2), h = Math.round(ALTO / 2);
+  const filtros = [];
+  if (lado.recorte) filtros.push(`crop=${lado.recorte}`);
+  filtros.push(`fps=${1 / paso}`);
+  filtros.push(`scale=${w}:${h}:force_original_aspect_ratio=decrease`, `pad=${w}:${h}:(ow-iw)/2:(oh-ih)/2:color=0x111111`);
+  filtros.push(`tile=${n}x1:padding=4:color=0x111111`);
+  filtros.push(`pad=iw:ih+44:0:44:color=0x111111`);
+  const texto = rotulo.replace(/[:'\\]/g, " ");
+  filtros.push(`drawbox=x=0:y=0:w=iw:h=44:color=${color}@0.85:t=fill`);
+  filtros.push(`drawtext=fontfile='${FUENTE}':text='${texto}  (un cuadro cada ${paso} s)':x=12:y=11:fontsize=22:fontcolor=white`);
+  execFileSync("ffmpeg", ["-v", "error", "-y", "-ss", String(lado.desde), "-t", String(n * paso + 0.05), "-i", resolve(base, lado.video), "-vf", filtros.join(","), "-frames:v", "1", destino]);
+}
+
+if (plan.some((p) => p.secuencia)) {
+  const filasS = plan.map((par, i) => {
+    const a = join(tmp, `a${i}.png`), b = join(tmp, `b${i}.png`), f = join(tmp, `f${i}.png`);
+    tira(par.nuestro, a, `DATO Y GOL - ${par.rotulo}`, "0x1b4fd8", par.secuencia || {});
+    tira(par.referencia, b, `REFERENCIA - ${par.referenciaNombre || ""}`, "0x8a1a1a", par.secuencia || {});
+    execFileSync("ffmpeg", ["-v", "error", "-y", "-i", a, "-i", b, "-filter_complex", "[0][1]vstack=inputs=2,pad=iw+16:ih+16:8:8:color=0x111111", f]);
+    return f;
+  });
+  const entradasS = filasS.flatMap((f) => ["-i", f]);
+  const escalas = filasS.map((_, i) => `[${i}]scale=1400:-2,setsar=1[s${i}]`).join(";");
+  const filtroS = filasS.length === 1 ? "scale=1400:-2" : `${escalas};${filasS.map((_, i) => `[s${i}]`).join("")}vstack=inputs=${filasS.length}`;
+  execFileSync("ffmpeg", ["-v", "error", "-y", ...entradasS, "-filter_complex", filtroS, resolve(salidaArg)]);
+  rmSync(tmp, { recursive: true, force: true });
+  console.log(`Hoja guardada en ${resolve(salidaArg)}`);
+  process.exit(0);
 }
 
 const filas = plan.map((par, i) => {

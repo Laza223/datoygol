@@ -90,6 +90,19 @@ function crearCesped(grupo) {
         float dm = clamp(texture2D(tDesgaste, uvD).r * 1.3, 0.0, 1.0);
         vec3 tierra = vec3(0.36, 0.25, 0.12) * (0.75 + 0.5 * diffuseColor.g);
         diffuseColor.rgb = mix(diffuseColor.rgb, tierra, dm);
+        // de noche: menos verde, franjas más marcadas y charcos de luz de cada torre (las puntas más oscuras)
+        if (uNoche > 0.0) {
+          float lum = dot(diffuseColor.rgb, vec3(0.3, 0.59, 0.11));
+          vec3 noche = mix(diffuseColor.rgb, vec3(lum), 0.4) * mix(0.82, 1.1, fr);
+          float pool = 0.0;
+          pool += exp(-pow(length(vMundo.xz - vec2(-38.0, -26.0)) / 34.0, 2.0));
+          pool += exp(-pow(length(vMundo.xz - vec2(38.0, -26.0)) / 34.0, 2.0));
+          pool += exp(-pow(length(vMundo.xz - vec2(-38.0, 26.0)) / 34.0, 2.0));
+          pool += exp(-pow(length(vMundo.xz - vec2(38.0, 26.0)) / 34.0, 2.0));
+          pool += 0.5 * exp(-pow(length(vMundo.xz) / 30.0, 2.0));
+          noche *= 0.55 + 0.45 * clamp(pool, 0.0, 1.3);
+          diffuseColor.rgb = mix(diffuseColor.rgb, noche, uNoche);
+        }
         `,
       );
   })(mat.onBeforeCompile);

@@ -1,0 +1,98 @@
+[
+ {
+  "rotulo": "accion - patada y gol (corta en vez de volar)",
+  "secuencia": {
+   "n": 6,
+   "paso": 0.2
+  },
+  "nuestro": {
+   "video": "../renders/b-sin-avatar-r4.mp4",
+   "desde": 2.9
+  },
+  "referenciaNombre": "Ricks Clips VS1Z 0-1,2 s",
+  "referencia": {
+   "video": "C:/Users/Lazar/Documents/github/datoygol/investigacion/descargas/rc_VS1Z_Q-Klt8.mp4",
+   "desde": 0.0
+  }
+ },
+ {
+  "rotulo": "plano medio - hincha, empuje lento",
+  "secuencia": {
+   "n": 6,
+   "paso": 0.2
+  },
+  "nuestro": {
+   "video": "../renders/b-sin-avatar-r4.mp4",
+   "desde": 9.65
+  },
+  "referenciaNombre": "Ricks Clips VS1Z 21,5 s",
+  "referencia": {
+   "video": "C:/Users/Lazar/Documents/github/datoygol/investigacion/descargas/rc_VS1Z_Q-Klt8.mp4",
+   "desde": 21.5
+  }
+ },
+ {
+  "rotulo": "plano medio - hincha (ronda 4)",
+  "secuencia": {
+   "n": 6,
+   "paso": 0.4
+  },
+  "nuestro": {
+   "video": "../renders/b-sin-avatar-r4.mp4",
+   "desde": 9.65
+  },
+  "referenciaNombre": "ronda 3 (antes, se metia)",
+  "referencia": {
+   "video": "../renders/b-sin-avatar-r3.mp4",
+   "desde": 9.65
+  }
+ },
+ {
+  "rotulo": "final - grua que se aleja",
+  "secuencia": {
+   "n": 6,
+   "paso": 0.4
+  },
+  "nuestro": {
+   "video": "../renders/b-sin-avatar-r4.mp4",
+   "desde": 12.2
+  },
+  "referenciaNombre": "Ricks Clips VS1Z 13,4 s (se aleja)",
+  "referencia": {
+   "video": "C:/Users/Lazar/Documents/github/datoygol/investigacion/descargas/rc_VS1Z_Q-Klt8.mp4",
+   "desde": 13.4
+  }
+ },
+ {
+  "rotulo": "final - grua (ronda 4)",
+  "secuencia": {
+   "n": 6,
+   "paso": 0.4
+  },
+  "nuestro": {
+   "video": "../renders/b-sin-avatar-r4.mp4",
+   "desde": 12.2
+  },
+  "referenciaNombre": "ronda 3 (antes)",
+  "referencia": {
+   "video": "../renders/b-sin-avatar-r3.mp4",
+   "desde": 12.2
+  }
+ },
+ {
+  "rotulo": "contrapicado - torres",
+  "secuencia": {
+   "n": 6,
+   "paso": 0.4
+  },
+  "nuestro": {
+   "video": "../renders/b-sin-avatar-r4.mp4",
+   "desde": 7.2
+  },
+  "referenciaNombre": "Ricks Clips VS1Z 3,1 s",
+  "referencia": {
+   "video": "C:/Users/Lazar/Documents/github/datoygol/investigacion/descargas/rc_VS1Z_Q-Klt8.mp4",
+   "desde": 3.1
+  }
+ }
+]

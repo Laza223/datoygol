@@ -74,3 +74,31 @@ Qué todavía no llega (honesto):
 - **La noche del final**: el pasto iluminado sigue muy verde y parejo; se lee "estadio de noche" por el cielo, el fondo oscuro y las torres, pero el contraste dentro de la cancha es bajo. En el último cuadro el marcador 2-2 queda fuera de cuadro (antes dominaba; ahora no aparece).
 - En la subida de la grúa (13 a 14 s) el desenfoque de movimiento es fuerte: queda cinematográfico, pero un cuadro suelto se ve borroso.
 - `check`: 0 errores. Aviso: `canvas_content_at_edge` (el 3D va a sangre, es a propósito).
+
+### Ronda 4 (`comparacion-4.png`): la cámara
+Lazar, sobre la ronda 3: "los movimientos de cámara son antinaturales, me molesta verlos; a veces parece que hace un zoom muy acercado".
+Render: `renders/b-sin-avatar-r4.mp4`, 30 fps, 1080x1920, 15 s, **13 min 8 s**.
+
+**Medición** (flujo óptico con OpenCV sobre cuadros a 15 por segundo; el script quedó fuera del repo porque es de una sola vez):
+
+| | Ricks Clips VS1Z (0–30 s) | Ricks Clips 7xS8 (0–30 s) | Nosotros ronda 3 | Nosotros ronda 4 |
+|---|---|---|---|---|
+| Tomas detectadas | 14 | 18 | 9 | 10 |
+| Duración media de toma | 1,85 s | 1,0 s | 1,4 s | 1,4 s |
+| Cambio de encuadre por toma (zoom, log) | 0,12 | 0,21 | **0,33** (la grúa final 1,44 = 4 veces; el hincha 0,49) | 0,06 (final 0,20) |
+| Movimiento de imagen medio (anchos de cuadro/s) | 0,38 | 0,72 | 0,77 | 0,10 |
+
+Ojo: en Ricks Clips el "movimiento de imagen" incluye la animación de los personajes y las transiciones, así que exagera cuánto se mueve su cámara. A ojo (`comparacion-4.png`), sus tomas son: **un solo movimiento suave por toma, que arranca y frena con peso y muchas veces termina quieto**. El primer plano más cerrado deja ver el torso y el fondo (la cabeza ocupa un 30–45 % del ancho). Corta cada 1 a 2 s, a veces con un fundido corto. Cuando muestra un lugar enorme, la grúa sube por detrás del personaje en algo más de 1 s y se queda quieta.
+
+**Qué se cambió:**
+- `camara.js` nuevo: un movimiento por toma (`fija`, `dolly`, `grua`, `paneo`, `sigue`). La velocidad sube y baja en forma de S, sin tirones. El lente queda fijo dentro de la toma, la cámara flota como steadicam (2 cm, lento) en vez de temblar, y hay `fisica()`, que mide cada toma contra `LIMITES` (velocidad y aceleración relativas a la distancia, giro de la mirada y cambio de encuadre ≤ 0,25; 0,4 si la toma "revela"). La escena avisa en la consola si una toma se pasa. Las 10 tomas de la escena pasan.
+- Escena: 10 tomas en vez de 4. Donde antes la cámara volaba (del aire a la cancha, del arquero a la pelota, del hincha al estadio), ahora **corta**. El arquero y el hincha se ven más lejos (el arquero de cuerpo entero con el arco; el hincha primero entero entre la gente y después, por corte, de las rodillas para arriba). El final ya no sale del hincha: es una grúa lenta que sube y se abre con el 2-2 en cuadro.
+- Desenfoque de movimiento: obturador de 0,5 a 0,3 y tope del 2 % del cuadro (antes 5 %).
+- Lo pendiente de la ronda 3: de noche la cancha pierde verde, se marcan más las franjas y tiene charcos de luz de cada torre con las puntas más oscuras. El 2-2 queda dentro del último cuadro. Las butacas vacías alrededor del hincha ya no están (el hueco en la hinchada es solo su lugar).
+
+**Qué todavía no llega (honesto):**
+- **Ahora nos quedamos cortos de movimiento.** La ronda 4 se mueve bastante menos que Ricks Clips (cambio de encuadre 0,06 contra 0,12–0,21). Se siente calma y natural, pero puede leerse quieta. Si a Lazar le parece estática, el próximo paso es subir el recorrido de cada toma hasta el nivel de Ricks Clips (encuadre 0,12–0,2) sin cambiar la forma del movimiento.
+- **La grúa final se queda corta frente a su "revelación".** Ellos arrancan detrás del personaje y suben hasta mostrar el lugar; la nuestra arranca ya abierta y sube poco. Se ve el estadio y el 2-2, pero no hay sorpresa.
+- **En la toma abierta del hincha (9,6 a 10,85 s) el hincha se pierde** entre la gente con los brazos arriba de la fila de adelante. El corte a más cerca lo resuelve, pero esa primera toma es floja.
+- Ricks Clips usa fundidos y barridos cortos entre algunas tomas; nosotros solo corte seco.
+- `check`: 0 errores. Avisos: `nested_structure_needs_subcomposition` (#letras) y `canvas_content_at_edge` (el 3D llena todo el cuadro hasta los bordes, a propósito).

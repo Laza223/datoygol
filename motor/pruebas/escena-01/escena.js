@@ -30,47 +30,64 @@ const HINCHA_FILA = 3;
 const HINCHA_Z = 3.0;
 
 // ---------- cámara ----------
+// Como un camarógrafo: un movimiento suave por toma, lente fijo, y corte cuando hay que ir a otro lado.
+// Las tomas duran 0,7 a 2,9 s (Ricks Clips corta cada 1 a 2 s). Medido con recorrido.fisica().
+const CORTE_MARCADOR_21 = 1.6;
+const CORTE_PATADA = 2.85;
+const CORTE_GOL = 3.75;
+const CORTE_RED = 6.45;
+const CORTE_HINCHA_CERCA = 10.85;
+const CORTE_FINAL = 12.1;
 const tomas = [
   {
-    id: "llegada", desde: 0, hasta: CORTE_ARQUERO, temblor: 0.05,
-    claves: [
-      { t: 0.0, pos: [-2, 24, 30], mira: [-79, 12.5, -1], fov: 44 },
-      { t: 1.7, pos: [-40, 15.5, 7.5], mira: [-79, 11.2, 0], fov: 46 },
-      { t: 2.7, pos: [-31.5, 3.6, 16.5], mira: [-36.5, 1.3, 5], fov: 46 },
-      { t: 3.55, pos: [-32.4, 1.35, 10.2], mira: [-36.6, 1.05, 4.9], fov: 44 },
-      { t: 4.3, pos: [-44.2, 1.35, 7.6], mira: [-50.5, 1.0, 1.0], fov: 44 },
-      { t: 5.3, pos: [-46.4, 1.25, 4.6], mira: [-50.0, 1.05, 0.2], fov: 44 },
-    ],
+    // el estadio de día, el 2-1 en el marcador; la grúa baja apenas
+    id: "general", desde: 0, hasta: CORTE_MARCADOR_21, mov: "dolly", fov: 44, arranca: 0.3, frena: 0.5,
+    desdePos: [-2, 24, 30], hastaPos: [-7, 21.5, 27], desdeMira: [-79, 12.5, -1], hastaMira: [-79, 12.3, -1],
   },
   {
-    // primerísimo plano del arquero y viaje hasta la pelota en la red
-    id: "arquero", desde: CORTE_ARQUERO, hasta: CORTE_MARCADOR, temblor: 0.015,
-    claves: [
-      { t: CORTE_ARQUERO, pos: [-47.55, 1.62, -0.2], mira: [-49.25, 1.52, -0.55], fov: 38 },
-      { t: 6.05, pos: [-47.7, 1.55, -0.05], mira: [-49.3, 1.45, -0.45], fov: 38 },
-      { t: 6.75, pos: [-48.6, 0.95, 1.55], mira: [-51.1, 0.5, 1.45], fov: 40 },
-      { t: CORTE_MARCADOR, pos: [-48.95, 0.85, 1.6], mira: [-51.2, 0.48, 1.4], fov: 40 },
-    ],
+    // el marcador más cerca: riel lateral lento
+    id: "marcador-2-1", desde: CORTE_MARCADOR_21, hasta: CORTE_PATADA, mov: "dolly", fov: 50,
+    desdePos: [-41, 13.5, 9.5], hastaPos: [-41, 13.8, 6.8], desdeMira: [-79, 13.4, 0.4], hastaMira: [-79, 13.4, -0.4],
   },
   {
-    // contrapicado: el arco adelante, la hinchada y el marcador que cambia
-    id: "marcador", desde: CORTE_MARCADOR, hasta: CORTE_HINCHA, temblor: 0.03,
-    claves: [
-      { t: CORTE_MARCADOR, pos: [-43.2, 0.55, 6.2], mira: [-79, 12.5, -0.5], fov: 58, giro: 0.04 },
-      { t: CORTE_HINCHA, pos: [-41.8, 0.9, 4.4], mira: [-79, 13.6, 0], fov: 56, giro: -0.02 },
-    ],
+    // el de Barbados con la pelota: la cámara lo acompaña de costado y corta apenas patea
+    id: "patada", desde: CORTE_PATADA, hasta: CORTE_GOL, mov: "dolly", fov: 44, arranca: 0, frena: 0,
+    desdePos: [-31.6, 1.45, 10.4], hastaPos: [-32.3, 1.4, 10.1], desdeMira: [-35.6, 1.0, 5.7], hastaMira: [-36.3, 1.0, 5.5],
   },
   {
-    id: "hincha", desde: CORTE_HINCHA, hasta: 15, temblor: 0.03,
-    claves: [
-      { t: CORTE_HINCHA, pos: [-62.6, 3.9, 0.4], mira: [-68.6, 4.1, 2.6], fov: 40 },
-      { t: 11.0, pos: [-65.0, 4.55, 2.1], mira: [-68.6, 4.25, 3.0], fov: 38 },
-      { t: 12.1, pos: [-65.15, 4.6, 2.2], mira: [-68.6, 4.3, 3.0], fov: 38 },
-      // grúa: se aleja hasta ver el estadio entero de noche, con las torres prendidas
-      { t: 13.0, pos: [-60.5, 7.5, 6.5], mira: [-66.5, 4.6, 2.6], fov: 42 },
-      { t: 14.0, pos: [-25, 32, 40], mira: [-52, 2, 0], fov: 48 },
-      { t: 15.0, pos: [55, 46, 125], mira: [-22, 2, -8], fov: 50 },
-    ],
+    // la pelota entra en su propio arco; la cámara ya viene andando y frena
+    id: "gol", desde: CORTE_GOL, hasta: CORTE_ARQUERO, mov: "dolly", fov: 44, arranca: 0, frena: 0.5,
+    desdePos: [-43.4, 1.45, 8.2], hastaPos: [-44.4, 1.35, 7.3], desdeMira: [-50.4, 1.1, 1.4], hastaMira: [-50.3, 1.0, 1.0],
+  },
+  {
+    // el arquero, de los muslos para arriba con el arco atrás (no más cerca que eso)
+    id: "arquero", desde: CORTE_ARQUERO, hasta: CORTE_RED, mov: "dolly", fov: 38, arranca: 0.45, frena: 0.55,
+    desdePos: [-45.39, 1.66, 1.05], hastaPos: [-45.66, 1.65, 0.93], desdeMira: [-49.25, 1.35, -0.55], hastaMira: [-49.25, 1.35, -0.55],
+  },
+  {
+    // la pelota en la red: inserto corto, casi quieto
+    id: "red", desde: CORTE_RED, hasta: CORTE_MARCADOR, mov: "fija", fov: 40,
+    desdePos: [-47.25, 1.15, 1.95], desdeMira: [-51.15, 0.55, 1.35],
+  },
+  {
+    // contrapicado: el arco adelante, el marcador pasa a 2-2 y se prenden las torres
+    id: "marcador", desde: CORTE_MARCADOR, hasta: CORTE_HINCHA, mov: "dolly", fov: 58, giro: 0.02, arranca: 0.4, frena: 0.4,
+    desdePos: [-43.2, 0.55, 6.2], hastaPos: [-42.5, 0.7, 5.2], desdeMira: [-79, 12.5, -0.5], hastaMira: [-79, 13.2, -0.3],
+  },
+  {
+    // el hincha entero entre la gente
+    id: "hincha", desde: CORTE_HINCHA, hasta: CORTE_HINCHA_CERCA, mov: "dolly", fov: 40,
+    desdePos: [-62.82, 4.3, 1.2], hastaPos: [-63.3, 4.27, 1.35], desdeMira: [-68.52, 4.0, 3.0], hastaMira: [-68.52, 4.0, 3.0],
+  },
+  {
+    // corte a más cerca (de las rodillas para arriba): lo más cerrado del video
+    id: "hincha-cerca", desde: CORTE_HINCHA_CERCA, hasta: CORTE_FINAL, mov: "dolly", fov: 38,
+    desdePos: [-64.45, 4.54, 2.08], hastaPos: [-64.74, 4.51, 2.14], desdeMira: [-68.52, 4.2, 3.0], hastaMira: [-68.52, 4.2, 3.0],
+  },
+  {
+    // final: grúa que sube y se abre para mostrar el estadio entero de noche con el 2-2
+    id: "final", desde: CORTE_FINAL, hasta: 15, mov: "grua", revela: true, fov: 50, arranca: 0.4, frena: 0.45,
+    desdePos: [2, 14, 24], via: [10, 24, 34], hastaPos: [20, 32, 40], desdeMira: [-58, 6, -2], hastaMira: [-55, 5, -3],
   },
 ];
 
@@ -103,7 +120,10 @@ export function iniciar({ narrador = false } = {}) {
 
     // el hincha va en la cabecera oeste; se le hace lugar en la hinchada
     const est0 = { x: -65.5 - (HINCHA_FILA * 0.85 + 0.47), y: 1.4 + HINCHA_FILA * 0.5 };
-    const estadio = crearEstadio({ local: "BARBADOS", visita: "GRANADA", huecos: [[est0.x, HINCHA_Z, 1.3], [est0.x, HINCHA_Z - 1.1, 0.5]] });
+    // solo su lugar (y en la versión con narradora, el de al lado): sin butacas vacías alrededor
+    const huecos = [[est0.x, HINCHA_Z, 0.45]];
+    if (narrador) huecos.push([est0.x, HINCHA_Z - 1.1, 0.5]);
+    const estadio = crearEstadio({ local: "BARBADOS", visita: "GRANADA", huecos });
     escena.add(estadio.grupo);
     const luz = crearLuz(escena, { torres: estadio.torres });
 
@@ -151,7 +171,9 @@ export function iniciar({ narrador = false } = {}) {
     const recorrido = crearRecorrido(tomas);
     const obst = [...estadio.obstaculos];
     const problemas = recorrido.verificar(obst);
-    window.__motor = { problemasCamara: problemas, escena, estadio, luz, motor, THREE };
+    const fisica = recorrido.fisica();
+    window.__motor = { problemasCamara: problemas, fisicaCamara: fisica, escena, estadio, luz, motor, THREE };
+    if (fisica.some((f) => !f.ok)) console.warn("[motor] tomas que se mueven de más:", JSON.stringify(fisica.filter((f) => !f.ok)));
     if (problemas.length) console.warn("[motor] la cámara toca obstáculos:", JSON.stringify(problemas.slice(0, 12)));
 
     const tinte = new THREE.Color();
