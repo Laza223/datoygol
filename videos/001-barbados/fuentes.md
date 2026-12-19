@@ -44,7 +44,8 @@ Todas salen de la ficha n.º 1 de `historias/banco.md` (ahí figura cuáles se a
 - Qué afirma: la regla la pusieron los organizadores del torneo (no la FIFA): todo partido debía tener ganador; si empataban había alargue con gol de oro, y ese gol valía doble.
 - https://en.wikipedia.org/wiki/Barbados_4%E2%80%932_Grenada
 - https://thesefootballtimes.co/2019/07/24/the-day-scoring-own-goals-was-the-only-way-to-win-an-international-football-match/
-- https://www.planetfootball.com/nostalgia/when-barbados-grenada-both-tried-to-score-deliberate-own-goals
+- https://infobae.com/en/2022/03/20/the-most-unusual-match-in-football-history-barbados-grenada-and-the-1994-caribbean-cup
+- Nota: Planet Football no dice quién inventó la regla (la mezcla con un interés de la FIFA), por eso no figura como fuente de este dato.
 
 ## dato:8
 - Qué afirma: Barbados metió el gol de oro en el alargue (4 a 2 oficial), avanzó a la fase final y Granada quedó eliminada. (Planet Football dice que Barbados no avanzó: es un error, ver la ficha; no se usa como fuente de este dato.)
@@ -53,14 +54,14 @@ Todas salen de la ficha n.º 1 de `historias/banco.md` (ahí figura cuáles se a
 - https://thesefootballtimes.co/2019/07/24/the-day-scoring-own-goals-was-the-only-way-to-win-an-international-football-match/
 
 ## dato:9
-- (Hoy no está en el guion: la frase salió en el retoque por largo. Se deja verificada por si vuelve en el remate.)
-- Qué afirma: el técnico de Granada, James Clarkson, dijo "I feel cheated". En el guion va traducido y en estilo indirecto: "dijo que se sentía estafado".
+- Qué afirma: el técnico de Granada, James Clarkson, dijo que la persona a la que se le ocurrieron esas reglas debía ser candidata a un manicomio ("The person who came up with these rules must be a candidate for a madhouse"). En el guion va traducido, en estilo indirecto y atribuido a "el técnico de Granada". Dijo "rules", en plural: en el guion va "esas reglas". La cita y el comentario van en líneas separadas para que el comentario se oiga como nuestro. La segunda oración del remate ("una falta de respeto para el manicomio…") es comentario nuestro, no cita.
 - https://en.wikipedia.org/wiki/Barbados_4%E2%80%932_Grenada
+- https://thesefootballtimes.co/2019/07/24/the-day-scoring-own-goals-was-the-only-way-to-win-an-international-football-match/
 - https://www.planetfootball.com/nostalgia/when-barbados-grenada-both-tried-to-score-deliberate-own-goals
-- https://infobae.com/en/2022/03/20/the-most-unusual-match-in-football-history-barbados-grenada-and-the-1994-caribbean-cup
-- Nota: Infobae lo trae como "I feel like I was cheated". These Football Times no trae esta frase (trae la del manicomio), por eso no figura acá. Las tres pueden venir de la misma cita original: independencia mediana.
+- Nota: la otra frase suya, "I feel cheated" (Wikipedia, Planet Football, Infobae), quedó verificada pero ya no está en el guion.
 
 ## dato:10
+- (Hoy no está en el guion: "Esa regla no se volvió a usar" salió para que cierre el remate. Se deja verificado.)
 - Qué afirma: la regla del gol de oro doble no se volvió a usar. El guion dice solo eso ("no se volvió a usar"): no dice cuándo se sacó ni que hubo una decisión formal.
 - https://thesefootballtimes.co/2019/07/24/the-day-scoring-own-goals-was-the-only-way-to-win-an-international-football-match/
 - https://infobae.com/en/2022/03/20/the-most-unusual-match-in-football-history-barbados-grenada-and-the-1994-caribbean-cup

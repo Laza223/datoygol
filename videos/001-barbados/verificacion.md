@@ -103,3 +103,99 @@ Primero lo que hay que resolver antes de dar el guion por bueno:
 6. **`guion.md`:** agregar `[[dato:4]]` a "Y así, el que pasaba era Granada." y `[[dato:3]] [[dato:7]]` a "O sea, un gol ahí eran los dos que Barbados necesitaba."
 7. Opcional, más exacto: "ahí el primer gol valía doble" en vez de "ahí el gol valía doble".
 8. **Para `/video`:** no mostrar un marcador final sin decidir si es 3-2 (cancha, RSSSF) o 4-2 (Wikipedia, con el doble). Y el hincha burlón tiene que quedar como personaje anónimo.
+
+---
+
+# Segunda verificación de 001 (2026-12-19): guion con los 3 dardos de Lazar y relato recortado
+
+**Veredicto:** listo con cambios. Nada de lo que afirma el guion está mal. Lo que hay que resolver es el largo (68 s contra el tope de 65), una palabra de la cita y la cabecera desactualizada.
+
+`pnpm run revisar-guion 001`: 0 en rojo y 2 en amarillo (sin línea de diálogo; 191 palabras, unos 68 segundos con ritmo provisorio). Datos con 2 fuentes: 9. Las fuentes que cito son las que abrí en la primera pasada de hoy, más una relectura de Planet Football y These Football Times para el motivo del gol en contra y la cita del manicomio.
+
+## Lectura como espectador (antes de leer nada más)
+
+- Me dio gracia: "pero vos terminás en el baúl de un Duna" (rompe lo que venía), "el verdugo que te cura la gripe" y sobre todo "Una falta de respeto para el manicomio: ahí adentro a nadie se le ocurrió" (el mejor remate de los tres; no lo vi venir).
+- Me sonó a insulto, a sarcasmo explicado o a chiste de tío: nada. "te necesita sano para el viernes" explica un poco la comparación, pero no la mata.
+- No entendí a la primera: "Con el empate, Granada saca la cuenta: perdiendo por uno pasa igual" necesita una pausa y un marcador en pantalla. "Venía bien" es vago para lo que antes era "dos arriba".
+- Dejaría de mirar: en ningún punto. Sacar el tramo repetido del gol en contra y el hincha mejoró el ritmo.
+- Al final me dieron ganas de volver al principio: sí. "Por eso el gol en contra: empatando, le alcanzaba con uno" cierra el arranque (de papelón a plan) y después el remate corta en seco.
+
+## Datos (guion nuevo)
+
+| Frase | Marca | Veredicto | Nota |
+|---|---|---|---|
+| "Minuto 87... ganando 2 a 1... su defensor le rompe el arco a su propio arquero... 2 a 2" | 1 | **firme** | Igual que antes. El toque con el arquero ya no está en el guion: no hay nada que sostener ahí. |
+| "Barbados, para clasificar a la Copa del Caribe, tenía que ganar por dos" | 2, 3 | **firme** | Sin cambios. |
+| "Venía bien, hasta que Granada descontó y la que pasaba era ella" | 4 | **firme** | Cuatro fuentes dicen que el 2 a 1 lo hizo Granada (83'), y que con eso pasaba Granada. La contradicción del artículo de Wikipedia del torneo ya está anotada en `fuentes.md`. "Venía bien" no afirma un dato; es la forma suave de "ganaba 2 a 0". |
+| "Con el empate, Granada saca la cuenta: perdiendo por uno pasa igual, y va por su gol en contra" | 3, 5 | **firme, exacta** | Wikipedia (partido): "they would still qualify for the finals with a one-goal loss". Planet Football: Grenada "score a deliberate own-goal, accepting defeat but still qualifying by a single goal". These Football Times: "A Grenada win would see them through, and so would a single-goal defeat." Es exacta en la cuenta: con Barbados ganando por un gol, Granada conservaba la mejor diferencia de gol. "Saca la cuenta" le atribuye un razonamiento a los jugadores: Wikipedia dice que "caught on to the Barbadians' plan, and realised..." y el artículo del torneo dice "realized what was happening". Alcanza. La frase solo nombra el camino del gol en contra; las fuentes dicen que intentaba en los dos arcos, no choca. |
+| "Barbados le cuidó el arco a Granada como el verdugo que te cura la gripe..." | 5 | **firme (la parte de hecho)** | Barbados defendió los dos arcos (Wikipedia, Planet Football, Marginal Revolution). La frase solo dice que le cuidó el de Granada: es verdad, solo que incompleta. El verdugo y el viernes son comparación, no dato. |
+| "Llegó al alargue, metió un gol y con ese solo la dejó afuera" | 6, 8 | **firme, exacta** | Barbados llegó al alargue con el 2 a 2 (Wikipedia, Planet Football, These Football Times). Metió **un** gol, el de Trevor Thorne, a los 4 minutos del alargue (These Football Times; Wikipedia lo nombra sin minuto). Ese gol valía doble y le dio el margen de dos: Granada eliminada (Wikipedia, RSSSF, These Football Times, Infobae). "Con ese solo" es correcto: no hizo falta otro. Ojo de lectura: "la dejó afuera" dice quién queda afuera por el pronombre; si el relato suena ambiguo, "dejó afuera a Granada". |
+| "Es que los organizadores tenían una regla: el gol del alargue valía doble" | 7 | **firme** | Organizadores y no FIFA: Wikipedia (partido y torneo), These Football Times ("the tournament organisers, the Caribbean Football Union") e Infobae. Planet Football es ambiguo sobre quién la inventó, así que en `fuentes.md` hay que cambiarlo por Infobae como segunda fuente. Matiz de exactitud: el que valía doble era el **primer** gol del alargue (que además terminaba el partido). Como el guion dice "metió un gol", no confunde. |
+| "Por eso el gol en contra: empatando, le alcanzaba con uno" | 3, 7 | **firme** | El motivo está dicho así en tres fuentes. Planet Football: si Grenada empataba, "the game would go to extra-time and Barbados would have 30 minutes to score a Golden Goal that... would have counted as those two precious goals". These Football Times: "how could they ensure it went to extra-time? By scoring an own goal" y "a single golden-goal score would give them the two-goal advantage". Wikipedia (partido): lo hicieron "to force extra-time so that they could take advantage of the golden goal rule". Ojo: el artículo de Wikipedia del torneo da otro motivo (más tiempo para romper la defensa); no es el que usa el guion y las otras tres fuentes lo contradicen. Sugiero agregar `[[dato:1]]` a esta frase porque es la que une el gol en contra con el plan. |
+| "El técnico de Granada dijo que el que inventó esa regla era candidato al manicomio" | 9 | **firme, con un cambio** | Ver abajo. |
+
+### La cita del manicomio
+
+- La frase original, tal cual: "The person who came up with these rules must be a candidate for a madhouse." Está en Wikipedia (conferencia de prensa; cita el libro *Sports Law*, 2005), en Planet Football (con "a madhouse") y en These Football Times (con "the madhouse"). Tres artículos, que la dicen igual salvo el artículo.
+- El que la dijo: James Clarkson, técnico (manager) de Granada. Correcto en el guion.
+- **Independencia: mediana.** Son tres textos, pero hay una sola declaración original (la conferencia de prensa después del partido). Planet Football y These Football Times no dicen de dónde la sacan; Wikipedia la fuenta en el libro. No hay una fuente periodística contemporánea que yo haya abierto (Wikipedia menciona The Times del 1/2/1994 y The Guardian del 5/2/1994; no los abrí). La cita es verdadera, pero el requisito de "2 fuentes independientes" está cumplido por repetición, no por confirmación aparte. Si Lazar quiere que quede firme, hay que abrir esa nota de The Times.
+- **Fidelidad.** Clarkson dijo "rules", en plural, y el guion dice "esa regla" en singular. El que valía doble era una regla; la que obligaba a que no hubiera empate, otra. Cambio mínimo: "el que inventó esas reglas". Con "candidato al manicomio" no hay problema: "candidate for a madhouse" es lo que dijo.
+- "Dijo que" y estilo indirecto: correcto, no se le pone una frase textual en la boca.
+- La segunda oración ("Una falta de respeto para el manicomio: ahí adentro a nadie se le ocurrió") es comentario nuestro, está separada por el punto y no se le atribuye a Clarkson. Bien. En voz hay que cuidar que no suene a que la dijo él (cambio de entonación o de plano en el video).
+
+## Línea legal
+
+- No se afirma ningún delito de nadie real. Los organizadores no tienen nombre y la regla no fue violada: Wikipedia dice que la FIFA no sancionó a Barbados.
+- No se nombra a ninguna persona real en voz salvo el técnico de Granada, que es una cita documentada e indirecta.
+- **El Duna:** "Hacés eso en una cancha argentina... vos terminás en el baúl de un Duna" es hipotético, en segunda persona, sin víctima ni caso real, y Lazar lo aprobó. No afirma ni insinúa un delito de nadie real: no lo marco. Dos avisos que no frenan:
+  - `manual/foco.md` (línea 33) todavía dice "No entra: Tragedias, muertes, violencia. Ni como contexto de un chiste". Contradice lo que se cambió en `manual/humor.md`. Hay que actualizar `foco.md` para que el próximo verificador no frene el Duna de nuevo.
+  - Es un chiste con violencia y alusión a un modelo de auto asociado a delitos. Instagram puede limitarle alcance; no es un problema del guion, es un riesgo de plataforma, y lo decide Lazar.
+- El manicomio: el blanco son los organizadores (eligieron su cargo), no los pacientes. Pero "ahí adentro a nadie se le ocurrió" usa a los internados como vara. No está en la lista de "nunca" y Lazar lo eligió; lo dejo anotado por si el tono preocupa.
+
+## Humor (los tres dardos con las cuatro pruebas)
+
+| Dardo | Me dio gracia | Prueba 1 (hincha aludido) | Prueba 2 (sin él sigue) | Prueba 3 (eligió estar) | Prueba 4 (más seco) |
+|---|---|---|---|---|---|
+| Duna (arranque) | Sí | Pasa: el que se ríe es el hincha argentino de sí mismo | Pasa | Pasa: "nosotros los hinchas" | Pasa; no hay versión más seca que guste |
+| Verdugo con gripe (giro) | Sí | Pasa: Barbados no se ofende, el chiste es del mecanismo | Pasa | Pasa | La segunda mitad ("te necesita sano para el viernes") explica el chiste; la versión más seca termina en "gripe". Lo decide Lazar. |
+| Manicomio (remate) | Sí | Pasa | Pasa: la cita queda sola | Pasa: organizadores | Pasa |
+
+Nota sobre el orden: el dardo del arranque va **antes** del "Resulta que"; el relato seco entre el 1 y el 2 son las frases 5 a 7, el 2 y el 3 quedan con relato seco en medio. Dosis correcta.
+
+## Gancho
+
+Sin cambios: la primera frase sigue siendo la de Lazar, 24 palabras. El dardo del Duna viene justo después del 2 a 2 y no adelanta el porqué.
+
+## Estructura
+
+- Prueba de Pisso: persona (el defensor, sin nombre en voz), emoción (incredulidad), curiosidad: el porqué ahora aparece en la frase 10 de 12, más al final que antes. Mejor.
+- Largo: 191 palabras, unos 68 segundos con el ritmo provisorio. **Pasa el tope de 65** (45 a 65). Hay que recortar unas 8 a 12 palabras o confirmar con la voz real. Candidatos: "Venía bien," y "Es que", que son conectores sin dato.
+- Hincha burlón: sacado a propósito. `revisar-guion` marca amarillo y es una decisión de Lazar. El narrador lleva la burla.
+
+## Cabecera de `guion.md`: lo desactualizado y cómo quedaría
+
+Esto es propuesta; no edité el archivo.
+
+| Campo | Hoy dice | Problema | Propuesta |
+|---|---|---|---|
+| Se identifica con | "el que mira desde la tribuna y no entiende para qué lado patea su propio equipo" | El hincha ("¿este para qué lado patea?") salió del guion. | "El hincha argentino que putea a su defensor por un gol en contra: el Duna le habla a él, y después se entera de que el gol en contra era un plan." |
+| Las dos preguntas | 1) ¿por qué un equipo que va ganando se hace un gol en contra? 2) ¿por qué ahora el rival quiere hacerse otro y Barbados cuida los dos arcos? | La 2 habla de "los dos arcos"; el guion ahora dice "le cuidó el arco a Granada". La 1 se contesta tarde, bien. | "1) ¿por qué un equipo que va ganando se hace un gol en contra? 2) ¿por qué ahora Granada quiere hacerse uno y Barbados le cuida el arco?" |
+| Conflicto | "...Barbados tuvo que cuidar los dos arcos para que Granada no hiciera lo mismo" | Es correcto (los dos arcos), pero el guion solo dice el de Granada. | Dejar y aclarar entre paréntesis: "(la voz solo dice el de Granada)". |
+| Nuevo normal | "Barbados pasó, Granada quedó afuera y la regla no se volvió a usar" | El guion ya no dice lo de la regla (el dato 10 salió). | "Barbados pasó con un solo gol en el alargue y Granada quedó afuera." |
+| Burlón | Anotado como "sin línea de diálogo; la burla la lleva el narrador" | Ya está actualizado. | Dejar así. |
+| Protagonista | "el defensor de Barbados (Terry Sealey; ... el nombre no se dice en la voz)" | Ya está actualizado. | Dejar así. |
+| Palanca del gancho | "contradicción + número seco (finalista A...)" | Sigue siendo cierta. | Dejar así. |
+
+## Qué frena y cambios que propongo
+
+Lo que frena (en este orden):
+1. **Largo.** 68 s contra un tope de 65. Recortar unas 8 a 12 palabras ("Venía bien," y "Es que" son candidatas) o medir con la voz real.
+2. **`manual/foco.md` línea 33** contradice a `manual/humor.md` sobre la violencia en el chiste. Hay que alinearlo antes de que otro revisor trabe el Duna.
+3. **Cita del manicomio:** cambiar "esa regla" por "esas reglas". La cita está en 3 textos pero con una sola declaración original; para dejarla firme, abrir The Times del 1/2/1994.
+
+Lo demás (no frena):
+4. `fuentes.md` dato 7: cambiar Planet Football por Infobae (Planet no dice quién inventó la regla del gol doble).
+5. `guion.md` frase "Por eso el gol en contra...": agregar `[[dato:1]]`.
+6. Cabecera: aplicar la tabla de arriba (Se identifica con, Las dos preguntas, Nuevo normal).
+7. Para `/video`: no mostrar el marcador final sin decidir entre 3-2 y 4-2 (ver la primera verificación).
+8. Dardo 2, opcional: cortar "te necesita sano para el viernes" si Lazar lo oye como chiste explicado.
