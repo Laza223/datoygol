@@ -9,7 +9,7 @@ Reglas de lectura:
 
 | N | Título de trabajo | Carril | Contradicción | Solidez |
 |---|---|---|---|---|
-| 1 | Los dos querían hacerse el gol en contra (Barbados–Granada) | trampa / vacío legal | Iban 2 a 0 y se hicieron un gol en contra a propósito. | alta |
+| 1 | Los dos querían hacerse el gol en contra (Barbados–Granada) | trampa / vacío legal | Iban ganando 2 a 1 y se hicieron un gol en contra a propósito. | alta |
 | 2 | La vergüenza de Gijón | mecanismo | Alemania y Austria jugaron sabiendo el resultado que les servía a los dos. | alta |
 | 3 | Tailandia–Indonesia: perder para no jugar con el local | trampa | En el último minuto, un defensor se la metió en su propio arco. | alta |
 | 4 | El Cóndor Rojas y la navaja | trampa | Se cortó la cara para ganar en la mesa. Perdió el Mundial y la carrera. | alta |
@@ -30,7 +30,7 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 
 ## 1. Los dos querían hacerse el gol en contra (Barbados–Granada, 1994)
 - **Carril:** trampa / vacío legal
-- **La contradicción (≤12 palabras):** Iban 2 a 0 y se hicieron un gol en contra a propósito.
+- **La contradicción (≤12 palabras):** Iban ganando 2 a 1 y se hicieron un gol en contra a propósito.
 - **Qué pasó (solo hechos verificados):**
   - Eliminatoria de la Copa del Caribe 1994. El reglamento exigía que todo partido tuviera ganador: si empataban, había alargue con gol de oro, y ese gol valía doble.
   - Barbados necesitaba ganar por dos goles para clasificar (Granada tenía mejor diferencia de gol).
