@@ -1,0 +1,746 @@
+{
+ "video": "002",
+ "fuente": "voz",
+ "audio": "video/assets/voz.mp3",
+ "audioOriginal": "voz-final.mp3",
+ "duracion": 44.614,
+ "parametros": {
+  "ruidoDb": -35,
+  "pausaMinima": 0.1,
+  "tramosDeHabla": 17,
+  "total": 16,
+  "cortes": 10,
+  "adentro": 6,
+  "sinPausa": 0
+ },
+ "frases": [
+  {
+   "n": 1,
+   "texto": "El presidente de River puso el torneo local arriba de la Sudamericana que ganó Boca. Sí, justo el que ganó River por penales. ¿Tiene razón?",
+   "cta": false,
+   "desde": 0,
+   "hasta": 8.638,
+   "palabras": [
+    {
+     "texto": "El",
+     "desde": 0,
+     "hasta": 0.162
+    },
+    {
+     "texto": "presidente",
+     "desde": 0.162,
+     "hasta": 0.809
+    },
+    {
+     "texto": "de",
+     "desde": 0.809,
+     "hasta": 0.97
+    },
+    {
+     "texto": "River",
+     "desde": 0.97,
+     "hasta": 1.294
+    },
+    {
+     "texto": "puso",
+     "desde": 1.294,
+     "hasta": 1.617
+    },
+    {
+     "texto": "el",
+     "desde": 1.617,
+     "hasta": 1.779
+    },
+    {
+     "texto": "torneo",
+     "desde": 1.779,
+     "hasta": 2.264
+    },
+    {
+     "texto": "local",
+     "desde": 2.264,
+     "hasta": 2.588
+    },
+    {
+     "texto": "arriba",
+     "desde": 2.588,
+     "hasta": 3.073
+    },
+    {
+     "texto": "de",
+     "desde": 3.073,
+     "hasta": 3.235
+    },
+    {
+     "texto": "la",
+     "desde": 3.235,
+     "hasta": 3.397
+    },
+    {
+     "texto": "Sudamericana",
+     "desde": 3.397,
+     "hasta": 4.367
+    },
+    {
+     "texto": "que",
+     "desde": 4.367,
+     "hasta": 4.529
+    },
+    {
+     "texto": "ganó",
+     "desde": 4.529,
+     "hasta": 4.852
+    },
+    {
+     "texto": "Boca.",
+     "desde": 5.071,
+     "hasta": 5.353
+    },
+    {
+     "texto": "Sí,",
+     "desde": 5.481,
+     "hasta": 5.656
+    },
+    {
+     "texto": "justo",
+     "desde": 5.656,
+     "hasta": 6.007
+    },
+    {
+     "texto": "el",
+     "desde": 6.007,
+     "hasta": 6.183
+    },
+    {
+     "texto": "que",
+     "desde": 6.183,
+     "hasta": 6.359
+    },
+    {
+     "texto": "ganó",
+     "desde": 6.359,
+     "hasta": 6.71
+    },
+    {
+     "texto": "River",
+     "desde": 6.71,
+     "hasta": 7.061
+    },
+    {
+     "texto": "por",
+     "desde": 7.061,
+     "hasta": 7.236
+    },
+    {
+     "texto": "penales.",
+     "desde": 7.236,
+     "hasta": 7.763
+    },
+    {
+     "texto": "¿Tiene",
+     "desde": 7.982,
+     "hasta": 8.31
+    },
+    {
+     "texto": "razón?",
+     "desde": 8.31,
+     "hasta": 8.638
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "texto": "Dijo en ESPN: \"Es el torneo más importante después de la Copa Libertadores\".",
+   "cta": false,
+   "desde": 8.857,
+   "hasta": 14.646,
+   "palabras": [
+    {
+     "texto": "Dijo",
+     "desde": 8.857,
+     "hasta": 9.308
+    },
+    {
+     "texto": "en",
+     "desde": 9.308,
+     "hasta": 9.534
+    },
+    {
+     "texto": "ESPN:",
+     "desde": 9.534,
+     "hasta": 9.759
+    },
+    {
+     "texto": "\"Es",
+     "desde": 9.759,
+     "hasta": 9.985
+    },
+    {
+     "texto": "el",
+     "desde": 9.985,
+     "hasta": 10.21
+    },
+    {
+     "texto": "torneo",
+     "desde": 10.21,
+     "hasta": 10.887
+    },
+    {
+     "texto": "más",
+     "desde": 11.107,
+     "hasta": 11.328
+    },
+    {
+     "texto": "importante",
+     "desde": 11.328,
+     "hasta": 12.213
+    },
+    {
+     "texto": "después",
+     "desde": 12.213,
+     "hasta": 12.655
+    },
+    {
+     "texto": "de",
+     "desde": 12.655,
+     "hasta": 12.876
+    },
+    {
+     "texto": "la",
+     "desde": 12.876,
+     "hasta": 13.097
+    },
+    {
+     "texto": "Copa",
+     "desde": 13.097,
+     "hasta": 13.54
+    },
+    {
+     "texto": "Libertadores\".",
+     "desde": 13.54,
+     "hasta": 14.646
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "texto": "River ganó la final sin hacer un gol.",
+   "cta": false,
+   "desde": 14.866,
+   "hasta": 17.136,
+   "palabras": [
+    {
+     "texto": "River",
+     "desde": 14.866,
+     "hasta": 15.244
+    },
+    {
+     "texto": "ganó",
+     "desde": 15.244,
+     "hasta": 15.623
+    },
+    {
+     "texto": "la",
+     "desde": 15.623,
+     "hasta": 15.812
+    },
+    {
+     "texto": "final",
+     "desde": 15.812,
+     "hasta": 16.19
+    },
+    {
+     "texto": "sin",
+     "desde": 16.19,
+     "hasta": 16.38
+    },
+    {
+     "texto": "hacer",
+     "desde": 16.38,
+     "hasta": 16.758
+    },
+    {
+     "texto": "un",
+     "desde": 16.758,
+     "hasta": 16.947
+    },
+    {
+     "texto": "gol.",
+     "desde": 16.947,
+     "hasta": 17.136
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "texto": "Como festejar el embarazo de tu mujer sin haberla tocado.",
+   "cta": false,
+   "desde": 17.359,
+   "hasta": 20.495,
+   "palabras": [
+    {
+     "texto": "Como",
+     "desde": 17.359,
+     "hasta": 17.658
+    },
+    {
+     "texto": "festejar",
+     "desde": 17.658,
+     "hasta": 18.106
+    },
+    {
+     "texto": "el",
+     "desde": 18.106,
+     "hasta": 18.255
+    },
+    {
+     "texto": "embarazo",
+     "desde": 18.255,
+     "hasta": 18.853
+    },
+    {
+     "texto": "de",
+     "desde": 18.853,
+     "hasta": 19.002
+    },
+    {
+     "texto": "tu",
+     "desde": 19.002,
+     "hasta": 19.151
+    },
+    {
+     "texto": "mujer",
+     "desde": 19.151,
+     "hasta": 19.45
+    },
+    {
+     "texto": "sin",
+     "desde": 19.45,
+     "hasta": 19.599
+    },
+    {
+     "texto": "haberla",
+     "desde": 19.599,
+     "hasta": 20.047
+    },
+    {
+     "texto": "tocado.",
+     "desde": 20.047,
+     "hasta": 20.495
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "texto": "Boca ganó la suya 2 a 0.",
+   "cta": false,
+   "desde": 20.715,
+   "hasta": 22.597,
+   "palabras": [
+    {
+     "texto": "Boca",
+     "desde": 20.715,
+     "hasta": 21.057
+    },
+    {
+     "texto": "ganó",
+     "desde": 21.057,
+     "hasta": 21.399
+    },
+    {
+     "texto": "la",
+     "desde": 21.399,
+     "hasta": 21.57
+    },
+    {
+     "texto": "suya",
+     "desde": 21.57,
+     "hasta": 21.912
+    },
+    {
+     "texto": "2",
+     "desde": 21.912,
+     "hasta": 22.084
+    },
+    {
+     "texto": "a",
+     "desde": 22.084,
+     "hasta": 22.255
+    },
+    {
+     "texto": "0.",
+     "desde": 22.255,
+     "hasta": 22.597
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "texto": "River no jugó la Libertadores este año y esto era \"lo más importante que teníamos para ganar\".",
+   "cta": false,
+   "desde": 22.817,
+   "hasta": 28.527,
+   "palabras": [
+    {
+     "texto": "River",
+     "desde": 22.817,
+     "hasta": 23.144
+    },
+    {
+     "texto": "no",
+     "desde": 23.144,
+     "hasta": 23.307
+    },
+    {
+     "texto": "jugó",
+     "desde": 23.307,
+     "hasta": 23.633
+    },
+    {
+     "texto": "la",
+     "desde": 23.633,
+     "hasta": 23.796
+    },
+    {
+     "texto": "Libertadores",
+     "desde": 23.796,
+     "hasta": 24.612
+    },
+    {
+     "texto": "este",
+     "desde": 24.612,
+     "hasta": 24.938
+    },
+    {
+     "texto": "año",
+     "desde": 24.938,
+     "hasta": 25.265
+    },
+    {
+     "texto": "y",
+     "desde": 25.265,
+     "hasta": 25.428
+    },
+    {
+     "texto": "esto",
+     "desde": 25.428,
+     "hasta": 25.754
+    },
+    {
+     "texto": "era",
+     "desde": 25.754,
+     "hasta": 26.08
+    },
+    {
+     "texto": "\"lo",
+     "desde": 26.08,
+     "hasta": 26.243
+    },
+    {
+     "texto": "más",
+     "desde": 26.243,
+     "hasta": 26.407
+    },
+    {
+     "texto": "importante",
+     "desde": 26.407,
+     "hasta": 27.059
+    },
+    {
+     "texto": "que",
+     "desde": 27.059,
+     "hasta": 27.222
+    },
+    {
+     "texto": "teníamos",
+     "desde": 27.222,
+     "hasta": 27.875
+    },
+    {
+     "texto": "para",
+     "desde": 27.875,
+     "hasta": 28.201
+    },
+    {
+     "texto": "ganar\".",
+     "desde": 28.201,
+     "hasta": 28.527
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "texto": "Es el viudo jurando que lo mejor del matrimonio fue el seguro.",
+   "cta": false,
+   "desde": 28.747,
+   "hasta": 32.28,
+   "palabras": [
+    {
+     "texto": "Es",
+     "desde": 28.747,
+     "hasta": 28.915
+    },
+    {
+     "texto": "el",
+     "desde": 28.915,
+     "hasta": 29.084
+    },
+    {
+     "texto": "viudo",
+     "desde": 29.084,
+     "hasta": 29.42
+    },
+    {
+     "texto": "jurando",
+     "desde": 29.42,
+     "hasta": 29.925
+    },
+    {
+     "texto": "que",
+     "desde": 29.925,
+     "hasta": 30.093
+    },
+    {
+     "texto": "lo",
+     "desde": 30.093,
+     "hasta": 30.261
+    },
+    {
+     "texto": "mejor",
+     "desde": 30.261,
+     "hasta": 30.598
+    },
+    {
+     "texto": "del",
+     "desde": 30.598,
+     "hasta": 30.766
+    },
+    {
+     "texto": "matrimonio",
+     "desde": 30.766,
+     "hasta": 31.439
+    },
+    {
+     "texto": "fue",
+     "desde": 31.439,
+     "hasta": 31.607
+    },
+    {
+     "texto": "el",
+     "desde": 31.607,
+     "hasta": 31.775
+    },
+    {
+     "texto": "seguro.",
+     "desde": 31.775,
+     "hasta": 32.28
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "texto": "Pero Boca no gana la Libertadores desde 2007.",
+   "cta": false,
+   "desde": 32.5,
+   "hasta": 35.529,
+   "palabras": [
+    {
+     "texto": "Pero",
+     "desde": 32.5,
+     "hasta": 32.818
+    },
+    {
+     "texto": "Boca",
+     "desde": 32.818,
+     "hasta": 33.137
+    },
+    {
+     "texto": "no",
+     "desde": 33.137,
+     "hasta": 33.297
+    },
+    {
+     "texto": "gana",
+     "desde": 33.297,
+     "hasta": 33.616
+    },
+    {
+     "texto": "la",
+     "desde": 33.616,
+     "hasta": 33.775
+    },
+    {
+     "texto": "Libertadores",
+     "desde": 33.775,
+     "hasta": 34.572
+    },
+    {
+     "texto": "desde",
+     "desde": 34.572,
+     "hasta": 34.891
+    },
+    {
+     "texto": "2007.",
+     "desde": 34.891,
+     "hasta": 35.529
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "texto": "Para mí no. Una copa internacional pesa más.",
+   "cta": false,
+   "desde": 35.749,
+   "hasta": 38.817,
+   "palabras": [
+    {
+     "texto": "Para",
+     "desde": 35.749,
+     "hasta": 36.185
+    },
+    {
+     "texto": "mí",
+     "desde": 36.185,
+     "hasta": 36.402
+    },
+    {
+     "texto": "no.",
+     "desde": 36.402,
+     "hasta": 36.62
+    },
+    {
+     "texto": "Una",
+     "desde": 36.84,
+     "hasta": 37.098
+    },
+    {
+     "texto": "copa",
+     "desde": 37.098,
+     "hasta": 37.356
+    },
+    {
+     "texto": "internacional",
+     "desde": 37.356,
+     "hasta": 38.001
+    },
+    {
+     "texto": "pesa",
+     "desde": 38.121,
+     "hasta": 38.585
+    },
+    {
+     "texto": "más.",
+     "desde": 38.585,
+     "hasta": 38.817
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "texto": "Es el que chocó borracho explicando que el árbol venía fuerte.",
+   "cta": false,
+   "desde": 39.037,
+   "hasta": 42.66,
+   "palabras": [
+    {
+     "texto": "Es",
+     "desde": 39.037,
+     "hasta": 39.209
+    },
+    {
+     "texto": "el",
+     "desde": 39.209,
+     "hasta": 39.382
+    },
+    {
+     "texto": "que",
+     "desde": 39.382,
+     "hasta": 39.554
+    },
+    {
+     "texto": "chocó",
+     "desde": 39.554,
+     "hasta": 39.899
+    },
+    {
+     "texto": "borracho",
+     "desde": 39.899,
+     "hasta": 40.417
+    },
+    {
+     "texto": "explicando",
+     "desde": 40.417,
+     "hasta": 41.107
+    },
+    {
+     "texto": "que",
+     "desde": 41.107,
+     "hasta": 41.28
+    },
+    {
+     "texto": "el",
+     "desde": 41.28,
+     "hasta": 41.452
+    },
+    {
+     "texto": "árbol",
+     "desde": 41.452,
+     "hasta": 41.797
+    },
+    {
+     "texto": "venía",
+     "desde": 41.797,
+     "hasta": 42.315
+    },
+    {
+     "texto": "fuerte.",
+     "desde": 42.315,
+     "hasta": 42.66
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "texto": "Mandáselo a tu amigo de River.",
+   "cta": true,
+   "desde": 42.88,
+   "hasta": 44.42,
+   "palabras": [
+    {
+     "texto": "Mandáselo",
+     "desde": 42.88,
+     "hasta": 43.393
+    },
+    {
+     "texto": "a",
+     "desde": 43.393,
+     "hasta": 43.522
+    },
+    {
+     "texto": "tu",
+     "desde": 43.522,
+     "hasta": 43.65
+    },
+    {
+     "texto": "amigo",
+     "desde": 43.65,
+     "hasta": 44.035
+    },
+    {
+     "texto": "de",
+     "desde": 44.035,
+     "hasta": 44.163
+    },
+    {
+     "texto": "River.",
+     "desde": 44.163,
+     "hasta": 44.42
+    }
+   ]
+  }
+ ],
+ "avisos": [
+  "El audio tiene 16 pausas y el guion 11 frases (esperaba 10 pausas entre frases).",
+  "6 pausa(s) quedaron DENTRO de una frase (comas), no como corte: 4.9 s (0.22 s, frase 1); 5.4 s (0.13 s, frase 1); 7.8 s (0.22 s, frase 1); 10.9 s (0.22 s, frase 2); 36.6 s (0.22 s, frase 9); 38.0 s (0.12 s, frase 9)."
+ ]
+}
