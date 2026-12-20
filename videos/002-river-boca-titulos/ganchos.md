@@ -1,6 +1,6 @@
 # Ganchos: 002 River–Boca, ¿qué título vale más?
 
-**Elegido: (pendiente)**
+**Elegido (Lazar, 2026-12-19): el 1b, versión del juez del gancho 1, tal cual.** "El presidente de River puso el torneo local arriba de la Sudamericana que ganó Boca. Sí, justo el que ganó River por penales. ¿Tiene razón?" Primer cuadro: la balanza con una copa en cada platillo; el hincha de River salta sobre el suyo y la copa de Boca sale disparada. Texto en pantalla: ¿CUÁL PESA MÁS?
 
 - **Formato:** Polémica (`manual/formatos.md`), 40 a 45 segundos. El gancho es la pregunta picante.
 - **Ficha:** candidata 1 de `historias/polemicas.md` (no está en `historias/banco.md`).
