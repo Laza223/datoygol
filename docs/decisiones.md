@@ -39,6 +39,7 @@ Pendiente antes de escribir el guion de Barbados: el minuto del gol en contra (8
 - La vara visual es el faro de Cimientos IA y, por encima, Ricks Clips. Nunca se le muestra a Lazar una imagen que no salga del motor.
 - Motor: `motor/` (HyperFrames + Three.js). Prueba de referencia: `motor/pruebas/escena-01/`.
 - **Estilo 2 (2026-12-19):** 2.5D de recorte liviano. Sin sombras reales, sin luces realistas, sin revelado; 2D (HTML/SVG + GSAP) por defecto; expresividad por timing y actuación; subtítulos abajo. Paleta cálida de atardecer como en Barbados. Reglas en `manual/animacion.md`. Render en dos modos: borrador 540×960 y final 1080×1920, ambos a 30 cuadros por segundo.
+- **Barbados (001) archivado como prueba de laboratorio** (Lazar, 2026-12-19): no se publica ni se rehace con el guion viejo. Sirvió para armar el sistema, el juez y el estilo 2. El próximo es el reel #2, con guion de 40 a 45 s.
 
 ## Formatos y actualidad (Lazar, 2026-12-19)
 

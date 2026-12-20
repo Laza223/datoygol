@@ -57,9 +57,10 @@ export function montarLetras(tl, contenedor, { centroY = 1130, base = 124, minim
 }
 
 // ---------- SUBTÍTULOS (estilo 2, manual/animacion.md) ----------
-// Por frase corta (2 a 5 palabras), en la franja segura de abajo: una línea centrada en ~1.340 px de alto;
-// dos líneas en ~1.300 y ~1.400 (tope duro: la última no baja de 1.450, porque desde ~1.500 Instagram pone
-// el texto de la publicación). De 120 a 780 px de ancho. Nunca sobre una cara: si la toma lo exige, se
+// Por frase corta (2 a 5 palabras), en la franja segura de abajo. Se ubica desde abajo: el borde inferior
+// de la tinta de la última línea (letra, borde negro, sombra, coma y el rebote de la palabra clave) queda
+// por encima de `borde` = 1.380 px, para no chocar con las descripciones de dos líneas de Instagram Reels
+// (Lazar, 2026-12-19). Con letra de 88 px, una línea queda centrada en ~1.320. De 120 a 780 px de ancho. Nunca sobre una cara: si la toma lo exige, se
 // corre el encuadre, no el subtítulo. Blancas, gruesas, borde negro. La frase entra entera, ya armada en su
 // lugar final (nada de palabras sueltas ni huecos que se van llenando); las clave (1 o 2 por frase,
 // `class="clave"`) ya ocupan su lugar en blanco y, cuando se dicen, se ponen amarillas con un rebote en su sitio.
@@ -109,8 +110,15 @@ function lineas(palabras, px, ancho) {
   return n;
 }
 
-// centros: dónde va el centro de cada línea según cuántas sean (1 o 2). `tope` = la última línea nunca más abajo.
-export function montarSubtitulos(tl, contenedor, { centro1 = 1340, centro2 = [1300, 1400], tope = 1450, izq = 120, ancho = 660, base = 88, minimo = 56, unaLinea = 68 } = {}) {
+// Cuánta tinta queda por debajo del centro de una línea con letra de `px`: media altura de mayúscula de una
+// palabra clave (1,2 em × 0,72 / 2), la coma que baja (0,12 em), medio borde negro (7,5 px), la sombra (8 px)
+// y lo que crece la clave al rebotar (6 px).
+function tintaDebajo(px) {
+  return px * 1.2 * 0.36 + px * 0.12 + 7.5 + 8 + 6;
+}
+
+// `borde`: nada de la frase pasa más abajo de esta altura. `interlinea`: distancia entre líneas, en em.
+export function montarSubtitulos(tl, contenedor, { borde = 1380, interlinea = 1.15, izq = 120, ancho = 660, base = 88, minimo = 56, unaLinea = 68 } = {}) {
   if (!document.getElementById("subtitulos-css")) {
     const s = document.createElement("style");
     s.id = "subtitulos-css";
@@ -128,10 +136,12 @@ export function montarSubtitulos(tl, contenedor, { centro1 = 1340, centro2 = [13
       while (px > minimo && lineas(palabras, px, ancho) > 2) px -= 2;
     }
     const n = lineas(palabras, px, ancho);
-    const paso = n === 1 ? px * 1.3 : Math.min(centro2[1] - centro2[0], tope - centro2[0]);
-    const centro = n === 1 ? Math.min(centro1, tope) : (centro2[0] + Math.min(centro2[1], tope)) / 2;
+    const paso = Math.round(px * interlinea);
+    // se arma desde abajo: centro de la última línea y, arriba de ella, las demás
+    const centroUltima = borde - tintaDebajo(px);
+    const arriba = centroUltima - paso / 2 - (n - 1) * paso;
     Object.assign(f.style, {
-      left: `${izq}px`, width: `${ancho}px`, top: `${Math.round(centro - (n * paso) / 2)}px`, height: `${Math.round(n * paso)}px`,
+      left: `${izq}px`, width: `${ancho}px`, top: `${Math.floor(arriba)}px`, height: `${n * paso}px`,
       fontSize: `${px}px`, lineHeight: `${Math.round(paso)}px`,
     });
     const desde = parseFloat(f.dataset.desde);
