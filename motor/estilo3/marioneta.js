@@ -785,12 +785,15 @@ export function crearMarioneta(op = {}) {
     el("path", { d: curva(L([[-wU * 0.46, M.largo * 0.3], [wU * 0.46, M.largo * 0.3], [wU * 0.52, B.l1 * 0.45], [wE * 0.5, B.l1 * 0.92], [0, B.l1 + wE * 0.42], [-wE * 0.5, B.l1 * 0.92], [-wU * 0.58, B.l1 * 0.5]])), fill: pielBrazo, stroke: bordeBrazo }, sup);
     // manga: sigue la línea del hombro; arriba no lleva contorno, así se funde con el torso
     const W = M.ancho, ML2 = M.largo;
-    const pm = L([[-W * 0.42, 8], [0, -4], [W * 0.42, 4], [W * 0.56, ML2 * 0.38], [W * 0.52, ML2, 0.5], [W * 0.05, ML2 + 3], [-W * 0.42, ML2 - 2, 0.5], [-W * 0.5, ML2 * 0.42]]);
+    // con traje no hay manga corta: la manga larga sale del hombro en curva y sigue del ancho del brazo
+    const pm = traje
+      ? L([[-wU * 0.5, 14], [0, 2], [wU * 0.5, 4], [wU * 0.64, ML2 * 0.45], [wU * 0.56, ML2 * 1.2, 0.5], [0, ML2 * 1.25], [-wU * 0.5, ML2 * 1.2, 0.5], [-wU * 0.58, ML2 * 0.5]])
+      : L([[-W * 0.42, 8], [0, -4], [W * 0.42, 4], [W * 0.56, ML2 * 0.38], [W * 0.52, ML2, 0.5], [W * 0.05, ML2 + 3], [-W * 0.42, ML2 - 2, 0.5], [-W * 0.5, ML2 * 0.42]]);
     const clipM = el("clipPath", { id: `${ids}-manga${lado}` }, defs);
     el("path", { d: curva(pm) }, clipM);
     el("path", { d: curva(pm), fill: lado < 0 ? P.mangaIzq : P.mangaDer, stroke: "none" }, sup);
-    el("rect", { x: -W, y: ML2 - 9, width: W * 2, height: 7, fill: detalle, stroke: "none", "clip-path": `url(#${ids}-manga${lado})` }, sup);
-    el("path", { d: curvaAbierta(pm, 1, 7), fill: "none", stroke: borde(camiseta) }, sup);
+    if (!traje) el("rect", { x: -W, y: ML2 - 9, width: W * 2, height: 7, fill: detalle, stroke: "none", "clip-path": `url(#${ids}-manga${lado})` }, sup);
+    el("path", { d: traje ? curvaAbierta(pm, 2, 4) + curvaAbierta(pm, 6, 7) : curvaAbierta(pm, 1, 7), fill: "none", stroke: borde(camiseta) }, sup);
     // arruga de la manga en la axila
     el("path", { d: `M${n(-lado * W * 0.38)},${n(ML2 * 0.55)} Q${n(-lado * W * 0.12)},${n(ML2 * 0.7)} ${n(-lado * W * 0.05)},${n(ML2 * 0.86)}`, fill: "none", stroke: oscurecer(camiseta, 0.2), opacity: 0.55, style: "stroke-width: calc(var(--trazo) * 0.9)" }, sup);
     const puente = el("path", { fill: lado < 0 ? P.mangaIzq : P.mangaDer, stroke: "none" });
