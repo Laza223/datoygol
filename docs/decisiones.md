@@ -50,6 +50,7 @@ Pendiente antes de escribir el guion de Barbados: el minuto del gol en contra (8
 - **Zonas seguras:** siguen los topes de Instagram. Los subtítulos pasan **arriba** (y 320–500), como en la referencia. Nada que haya que leer debajo de y = 1.380 ni sobre los botones de la derecha. *Lo decidió Claude; si Lazar los quiere abajo, se vuelve a la franja de abajo.*
 - **Se mantiene de los estilos anteriores:** sin narrador en pantalla, humor fuerte, reglas de actuación (nadie congelado, reacciones que escalan, sin poses en T), cámara con peso, un gag por remate, render en dos modos y todo determinista.
 - **Sonido medido** con una segunda grabación con audio (2026-12-20): mezcla a −14 LUFS, música 14 dB debajo de la voz y pareja, efectos pocos y con motivo. Reglas en `manual/animacion.md`, sección 11. La placa final de 4 s y la marca de agua de la descarga son de Instagram, no del video: el reel dura 63,3 s y vuelve a empezar solo.
+- **Tipografía de los subtítulos:** Baloo 2 ExtraBold, licencia OFL, bajada de Google Fonts con permiso de Lazar (2026-12-20). Origen en `motor/fuentes/CREDITOS.md`.
 - El motor 3D (`motor/`, estilo 2) queda archivado. Hay que armar el motor del estilo 3: es el paso 2 (`/personaje-y-motor`) otra vez.
 
 ## Formatos y actualidad (Lazar, 2026-12-19)
