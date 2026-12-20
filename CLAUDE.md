@@ -1,6 +1,6 @@
 # Dato y Gol (datoygol.ar)
 
-Videos verticales cortos (Reels, Shorts, TikTok) sobre **las trampas del fútbol y el fútbol argentino absurdo**, con humor ácido, narrados en rioplatense. Personajes 2D simples dentro de un mundo 3D, hechos por código.
+Videos verticales de 1 a 2 minutos (Reels, Shorts, TikTok) sobre **las trampas del fútbol y el fútbol argentino absurdo**, con humor ácido, narrados en rioplatense. Personajes 2D de marioneta en escenarios por capas (2.5D), hechos por código.
 
 Lazar no es perfil técnico: su trabajo es elegir y decir qué le gusta. Todo se le explica en criollo.
 
@@ -15,7 +15,7 @@ Lazar no es perfil técnico: su trabajo es elegir y decir qué le gusta. Todo se
 | El gusto de Lazar (manda sobre todo) | `manual/gusto.md` |
 | El CTA de cada video | `manual/cta.md` |
 | Los dos formatos (Dato y Polémica) y la actualidad | `manual/formatos.md` |
-| Animar | `manual/animacion.md` (manda), `investigacion/hoja-de-reglas.md` y todo `aprendizaje/` |
+| Animar | `manual/animacion.md` (estilo 3, manda), `investigacion/rea/detras-del-balon-ronaldo/desarme.md`, `investigacion/hoja-de-reglas.md` y todo `aprendizaje/` |
 | Saber qué se decidió y por qué | `docs/decisiones.md` |
 
 `docs/contexto-maestro.md` es el documento original de Lazar. Sirve de fuente, pero **`docs/decisiones.md` y `manual/` mandan** cuando se contradicen.

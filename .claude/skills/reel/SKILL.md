@@ -14,7 +14,7 @@ Vos sos el **director**: no escribís ganchos ni guiones, no animás. Lanzás su
 
 1. Leé `CLAUDE.md`, `docs/decisiones.md`, `manual/gusto.md` y `aprendizaje/juez.md`.
 2. Comprobá, sin mostrar el valor, si existe `ELEVENLABS_API_KEY`. Si no está, avisale a Lazar **al principio** y avanzá con todo lo que no la necesita.
-3. Mirá qué hay hecho: `motor/` (¿está el motor?), `motor/voz.json` (¿hay voz?) y `videos/` (¿hay una carpeta empezada para esta historia?). Retomá donde quedó; no rehagas lo que ya está aprobado.
+3. Mirá qué hay hecho: `motor/` (¿está el motor del estilo 3, `motor/estilo3/`? el 3D es del estilo 2 y está archivado), `motor/voz.json` (¿hay voz?) y `videos/` (¿hay una carpeta empezada para esta historia?). Retomá donde quedó; no rehagas lo que ya está aprobado.
 
 ## El formato
 
@@ -32,7 +32,7 @@ Lo que está en la misma fila corre **en paralelo**: lanzá esos subagentes en u
 
 | # | Qué | Quién (agente) | Freno |
 |---|---|---|---|
-| 0 | Solo la primera vez: motor y look / casting de voz | `constructor` / sesión con la skill `voz` | Una vez: el look y la voz |
+| 0 | Solo la primera vez: motor del estilo 3 (`/personaje-y-motor`) / casting de voz | `constructor` / sesión con la skill `voz` | Una vez: el motor y la voz |
 | 1 | Elegir la historia y crear la carpeta del video | `investigador` | Solo si Lazar no nombró una historia: elige él |
 | 2 | Ganchos ‖ verificar los datos de la ficha | `guionista` ‖ `verificador` (modo A) | — |
 | 3 | Juzgar los ganchos | `juez` | **Gancho:** Lazar elige entre 3 |

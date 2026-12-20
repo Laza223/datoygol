@@ -15,7 +15,7 @@ const LISTA_NEGRA = [
 ];
 const PPS_PROVISORIO = 2.8; // palabras por segundo si todavía no hay voz elegida
 // Largo según el formato (manual/formatos.md). El guion lo declara en su cabecera: "- Formato: Polémica".
-const LARGOS = { dato: [45, 65], polemica: [30, 45] };
+const LARGOS = { dato: [60, 120], polemica: [60, 120] }; // de 1 a 2 minutos desde el estilo 3 (2026-12-20)
 
 const args = process.argv.slice(2);
 const limpio = args.includes("--limpio");

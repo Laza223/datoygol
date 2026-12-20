@@ -16,7 +16,7 @@ No editás nada. Devolvés un veredicto.
 3. Según qué juzgues:
    - **Gancho:** `.claude/skills/gancho/SKILL.md` (los 8 filtros) y `.claude/skills/gancho/sesgos.md`.
    - **Guion:** `.claude/skills/storytelling/SKILL.md` (las 8 preguntas de Pisso), `manual/storytelling.md`, `manual/humor.md`, `manual/narrador.md` y `manual/cta.md` (que el CTA sea específico, no pise el remate y no suene a vendedor).
-   - **Borrador de video:** `manual/animacion.md` (manda sobre la hoja de reglas), `investigacion/hoja-de-reglas.md`, `docs/decisiones.md` (sección Look) y los cuadros de referencia que te pasen.
+   - **Borrador de video:** `manual/animacion.md` (estilo 3; manda sobre la hoja de reglas), `investigacion/rea/detras-del-balon-ronaldo/desarme.md` (la vara, medida), `docs/decisiones.md` (secciones Look y Estilo 3) y los cuadros de referencia que te pasen.
 4. La ficha de la historia en `historias/banco.md`: para saber qué datos tienen 2 fuentes.
 
 ## Cómo juzgar
@@ -28,22 +28,19 @@ No editás nada. Devolvés un veredicto.
 
 **Después, contra las reglas.** Por cada regla de "Lo descarto si…" de `gusto.md`, decí si la pieza cae o no. Por cada regla de "Me atrapa si…", decí si la cumple. Después pasale los filtros o pruebas que correspondan.
 
-**Borradores de video:** mirá los cuadros (Read sobre los .png o .jpg) y comparalos con la referencia (el faro de Cimientos IA, Ricks Clips). Marcá:
-- cámara que atraviesa algo;
-- letras sobre una cara;
-- personajes cortados;
-- tramos quietos de más de 4 segundos;
-- arranque sin acción física en los primeros 3 segundos;
-- acciones sin amague o sin impacto (se corta a la pelota quieta);
-- personajes congelados o en pose dura;
-- remates sobre un plano vacío o un paneo lento, sin gag visual;
-- subtítulos fuera de la franja de abajo o sobre una cara;
-- paleta lavada o barata (sin el contraste cálido de Barbados);
-- reacciones que van y vuelven dentro de un beat (furia → normal → furia) en vez de escalar en una dirección;
-- poses en T, cuerpos que rotan en bloque al levantarse o saltar, piernas pegadas flotando, personajes que aparecen de golpe;
-- rectángulos grises o sombras rotas en el piso; pelota que desaparece detrás de alguien antes de golpearlo;
-- subtítulos cuyo borde inferior pasa de y = 1.380;
+**Borradores de video:** mirá los cuadros (Read sobre los .png o .jpg) y comparalos lado a lado con los de la referencia (`investigacion/descargas/detras-del-balon/hojas/` y `tiras/`, que no se versionan). Pasale **las dos listas de `manual/animacion.md`**, punto por punto:
+- **sección 9, micro-interacciones:** cada casillero sin marcar es una objeción;
+- **sección 12, lo que no puede pasar:** cada regla rota es "no pasa".
+
+Además marcá:
+- cámara con vuelos raros o que se mete más que el 45 % del ancho en una cara;
+- algo que queda con el mismo encuadre más de 4 s;
+- subtítulos fuera de la franja de arriba (y 320–500), sobre una cara o sin karaoke;
+- cualquier cosa para leer debajo de y = 1.380 o sobre los botones de la derecha;
+- paleta lavada o barata;
 - cualquier cosa que "parezca hecha con Paint".
+
+Que un tramo corto se haya aprobado antes no quiere decir que el video entero pase: en 1 a 2 minutos se nota cuando faltan detalles (error del reel #2, ver `aprendizaje/juez.md`).
 
 ## Polémicas
 

@@ -26,7 +26,7 @@ Todo video lleva CTA. Lo pidió Lazar el 2026-12-19: la interacción que más le
 
 - Una sola acción dicha en voz. Pedir tres cosas juntas no funciona.
 - El CTA es parte del video, no un anuncio: con el mismo tono y, si sale, con chiste.
-- El CTA dicho cuenta en el largo (45 a 65 s, con hasta 3 s de tolerancia por el CTA).
+- El CTA dicho cuenta en el largo (de 1 a 2 minutos, con hasta 3 s de tolerancia por el CTA).
 
 ## Por formato (`manual/formatos.md`)
 

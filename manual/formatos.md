@@ -6,7 +6,7 @@ Lo decidió Lazar el 2026-12-19: dos formatos. Lo que busca es "llenar de polém
 
 - **Qué es:** una historia loca y verdadera, contada con humor negro.
 - **Molde:** gancho → historia → mecanismo → remate. Es el de `manual/storytelling.md`.
-- **Duración:** 45 a 65 segundos.
+- **Duración:** de 1 a 2 minutos (desde el estilo 3, 2026-12-20; antes 45 a 65 s).
 - **CTA:** en voz, que lo manden; en pantalla, que nos sigan (`manual/cta.md`).
 
 ## 2. Polémica
@@ -17,7 +17,7 @@ Lo decidió Lazar el 2026-12-19: dos formatos. Lo que busca es "llenar de polém
   2. **Datos firmes de los dos lados**: títulos, resultados, fechas, cada uno con 2 fuentes.
   3. **Opinión venenosa del narrador** al final, que toma partido sin guardarse nada.
   4. **CTA para comentar.**
-- **Duración:** 30 a 45 segundos.
+- **Duración:** de 1 a 2 minutos (desde el estilo 3, 2026-12-20; antes 30 a 45 s). Con más tiempo entran más datos de cada lado, siempre con 2 fuentes.
 - **Imagen:** escenas simples y reutilizables (tribuna, dos hinchas discutiendo, marcador, comparación lado a lado), para producir rápido.
 - **CTA:** en voz, que comenten ("¿Quién pesa más? Te leo") o que se lo manden al hincha del otro equipo; en pantalla, que nos sigan.
 

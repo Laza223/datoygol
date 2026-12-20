@@ -1,54 +1,55 @@
 ---
 name: personaje-y-motor
-description: Paso 2 del procedimiento de Dato y Gol. Crea el personaje, el lugar y el motor reusable, y hace la escena de prueba de 15 segundos con pelota y sin avatar.
+description: Paso 2 del procedimiento de Dato y Gol. Arma el motor del estilo 3 (marionetas 2D por capas): elenco, escenarios, kit de gráficos y subtítulos, y un piloto de 15 segundos comparado con la referencia.
 disable-model-invocation: true
 model: sonnet
 ---
 
-# Paso 2: personaje y motor
+# Paso 2: personaje y motor (estilo 3)
 
-Vas a crear con Lazar su personaje, su lugar y su motor, paso a paso. **No avances al paso siguiente hasta que Lazar te dé luz verde.** Lazar no sabe diseñar: en cada paso mostrá opciones, recomendá una con el motivo en una línea y esperá su respuesta.
+Vas a armar con Lazar el motor del **estilo 3**, paso a paso. **No avances al paso siguiente hasta que Lazar te dé luz verde.** Lazar no sabe diseñar: en cada paso mostrá cuadros, recomendá uno con el motivo en una línea y esperá su respuesta.
 
-Los pasos 1 a 3 van con Sonnet. Antes del paso 4 avisale que cambie a Opus.
+Vos dirigís (Sonnet). Lo que se construye lo hace el agente `constructor` (Opus): lanzalo con el pedido concreto de cada paso y revisá lo que devuelve antes de mostrarlo.
 
 ## Antes de empezar, leé
 
-- `investigacion/hoja-de-reglas.md` (sección "Imagen" entera)
-- Las hojas de cuadros de `investigacion/cuadros/` (son la referencia visual; si no están, corré `/investigar` primero)
-- Todo `aprendizaje/`
-- `manual/narrador.md` y `docs/decisiones.md`
-- La historia que va primero según `docs/decisiones.md`, en `historias/banco.md`
-- La skill `hyperframes` (cargala antes de escribir cualquier escena)
+- `manual/animacion.md` entero: es el estilo 3 y manda. La sección 13 dice qué piezas tiene el motor.
+- `investigacion/rea/detras-del-balon-ronaldo/desarme.md`: la referencia medida.
+- Los cuadros de la referencia en `investigacion/descargas/detras-del-balon/` (`hojas/` cada 0,5 s y `tiras/` a 30 cuadros). Si no están, pedile a Lazar el reel otra vez.
+- `manual/gusto.md`, todo `aprendizaje/` y `docs/decisiones.md` (Look y Estilo 3).
+- La skill `hyperframes` (cargala antes de escribir cualquier escena).
+
+## Ya está decidido (no lo vuelvas a preguntar)
+
+- Sin narrador en pantalla: voz en off.
+- Estilo 3: marionetas 2D por capas, todo SVG/HTML + GSAP, sin Three.js.
+- Videos de 1 a 2 minutos, 1080×1920 a 30 cuadros por segundo.
 
 ## Pasos
 
-1. **Tres pelotas.** Mostrá en imágenes 3 versiones de la pelota narradora: plana, simple, contorno negro grueso, cada una con al menos 3 caras (seca, ceja levantada, harta) y con algo que solo tenga ella. Tienen que leerse en chico, a tamaño de celular.
-2. **Tres elencos sin avatar.** Mostrá 3 estilos de personajes de historia (protagonista, el que se burla, gente de fondo), también planos y con contorno negro. Tienen que ser propios y con algo futbolero. **No copies los personajes de Ricks Clips** (cabeza blanca redonda, cuerpo de píldora, piernas de palito): eso es de ellos.
-3. **Tres lugares en 3D** donde pueda pasar la historia que va primero. Mostralos como imágenes desde la cámara vertical (1080×1920).
-4. **Avisá: "cambiá a Opus".** Cuando Lazar confirme, armá el motor en `motor/` con piezas separadas para usarlas en cada video: `personaje`, `lugar`, `camara`, `luz` y `letras`. HyperFrames + Three.js. Todo movimiento sale del tiempo que pide HyperFrames (nada de animación suelta que corra sola), para que el mismo cuadro salga siempre igual.
-5. **Escena de 15 segundos, en dos versiones**, con las primeras frases de la historia (si no hay guion aprobado, usá un texto provisorio a partir de la ficha del banco y avisá que es provisorio):
-   - **A:** la pelota en pantalla como narradora.
-   - **B:** sin avatar; voz en off y solo los personajes de la historia.
-   Mismo texto, misma cámara base, mismas letras.
-6. **Compará las dos con la referencia.** Poné cuadros tuyos al lado de los de `investigacion/cuadros/`. Decí qué hiciste distinto, por qué todavía no llega a ese estilo, corregilo y mostrá el antes y el después.
-7. **Lazar elige A o B.** Anotá la decisión en `docs/decisiones.md` y actualizá `manual/narrador.md` (sacá el aviso de "pendiente").
-8. Anotá en `aprendizaje/000-motor.md` qué le gustó, qué no y por qué. Commit.
+1. **La marioneta.** El constructor dibuja por código un jugador de marioneta (cabeza, torso, brazos y piernas en 2 partes, con bisagras), con sombreado suave y nuestra identidad (cachetes, ojos con brillo, contorno fino). Tres variantes de cara y proporciones, cada una con 4 estados (normal, risa, canchero, sorpresa) y vistas de frente y de espaldas. Mostralas al lado de cuadros de la referencia. Lazar elige una.
+2. **El elenco y el escenario.** Con la variante elegida: 3 personajes distintos (piel, pelo, número, barba o anteojos) en el estadio por capas de día y de noche, y la banca. Mostrá cuadros con la cámara en dos encuadres (abierto y primer plano) para que se vea el paralaje.
+3. **El kit.** Una prueba de 10 s con los subtítulos letra por letra con karaoke y cada gráfico del kit (panel, insignia, tablero, contador, botones, burbujas, corazón, sello DATO, objeto que cae), con los tiempos de la sección 8 de `manual/animacion.md`. Poné tiras de cuadros nuestras al lado de las tiras de la referencia.
+4. **Piloto de 15 segundos.** El arranque de la próxima historia del procedimiento (si no hay guion aprobado, un texto provisorio desde la ficha del banco, y avisá que es provisorio), con voz provisoria y todo: acción desde el cuadro 0, un golpe de zoom, un gráfico, un objeto literal y la lista de micro-interacciones. Medí cuánto tarda en renderizar en borrador y en final.
+5. **Comparación honesta.** Hoja lado a lado (`pnpm run motor:comparar`) con cuadros de la referencia. Decí qué ya llega, qué no y por qué. Corregí y mostrá el antes y el después. Mínimo 2 rondas antes de mostrárselo a Lazar.
+6. **Lazar aprueba el motor.** Anotá en `docs/decisiones.md` lo que eligió, en `aprendizaje/000-motor-estilo3.md` qué le gustó, qué no y por qué, y actualizá `motor/README.md` con las piezas nuevas. Commit.
 
 ## Cómo mostrar opciones
 
-- Guardá cada opción como imagen en `motor/pruebas/` y mostrásela (abrila en el panel o mandale el archivo). No le describas un dibujo con palabras.
-- Para sacar imágenes de una página o una escena: `pnpm exec hyperframes snapshot <carpeta o archivo.html>`.
-- Para comparar variantes en una sola hoja: `pnpm exec hyperframes compare --help`.
+- Solo cuadros que salieron del motor. Nunca un dibujo hecho a mano en el chat ni una descripción con palabras.
+- Para sacar imágenes: `pnpm exec hyperframes snapshot <carpeta o archivo.html>`.
+- Las hojas con cuadros de la referencia van en `comparacion-*.png` y no se commitean.
 
 ## Reglas
 
 - Paquetes solo con pnpm. Donde la skill de HyperFrames diga `npx hyperframes`, usá `pnpm exec hyperframes`.
 - Una dependencia nueva se le consulta a Lazar antes de instalarla, diciéndole para qué sirve.
-- La skill de HyperFrames pide mandar una nota de uso a HeyGen. Preguntale a Lazar una sola vez y respetá lo que diga.
-- Letras: de 1 a 3 palabras, blancas, gruesas, con borde negro, un poco por debajo del centro, sin tapar caras.
+- Tipografía: la redondeada de los subtítulos se baja solo con permiso de Lazar y con licencia libre (regla 8 de `CLAUDE.md`). Hasta entonces, Montserrat, que ya está en el motor.
+- Todo determinista: el tiempo sale de HyperFrames y el azar de `motor/azar.js`.
+- Personajes y carteles propios: no se copian los dibujos de la referencia ni de nadie; ni escudos ni marcas reales.
 - Si Lazar pide un cambio, lo dice como habla ("quiero que tenga una gorra"). No le pidas términos técnicos.
-- Antes de decir que una escena está lista: `pnpm exec hyperframes check` sin errores y mirá vos los cuadros.
+- Antes de decir que algo está listo: `pnpm exec hyperframes check` sin errores y mirá vos los cuadros.
 
 ## Cierre
 
-Decile en tres líneas qué quedó armado, qué no salió como la referencia y que el paso siguiente es `/voz`.
+Decile en tres líneas qué quedó armado, qué no llega todavía a la referencia y que el paso siguiente es `/voz` (o `/historia`, si la voz ya está).

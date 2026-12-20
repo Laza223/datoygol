@@ -23,13 +23,15 @@ Sale de medir el canal Ricks Clips: vistas y duración de sus últimos 45 videos
 
 ## Imagen
 
+> Desde el estilo 3 (2026-12-20) manda `manual/animacion.md`, con la vara de @detrasdel_balon. Lo de abajo es Ricks Clips y queda como referencia de fondo.
+
 1. **Personajes:** cabeza redonda blanca, contorno negro grueso, cuerpo de píldora de color, piernas de palito. Se distinguen por sombrero y color. La cara cambia mucho: gotas de sudor, ojos de anteojo para el susto, cara violeta para la furia.
 2. **Elenco por historia:** protagonista, uno que se burla, y gente de fondo. No hay narrador en pantalla.
 3. **Mundo 3D muy detallado y saturado.** La luz cambia con la historia: día, atardecer, noche, amanecer.
 4. **Casi no hay cortes:** de 1 a 7 por video, con tomas de 20 a 35 segundos. La cámara viaja sin parar de una cosa a la otra.
 5. **Alterna plano general y primerísimo plano** del objeto del que se habla.
 6. **El final se mete adentro del mecanismo:** un corte de la vasija, la lista dentro de la máquina, vista de rayos X.
-7. **Letras:** de 1 a 3 palabras, blancas, gruesas, con borde negro, un poco por debajo del centro (no abajo del todo). Nunca tapan una cara. *Para Dato y Gol esto cambió: ver `manual/animacion.md` (subtítulos abajo, por frase, con palabras clave).*
+7. **Letras:** de 1 a 3 palabras, blancas, gruesas, con borde negro, un poco por debajo del centro (no abajo del todo). Nunca tapan una cara. *Para Dato y Gol esto cambió: ver `manual/animacion.md` (estilo 3: subtítulos arriba, letra por letra, con la palabra que suena en amarillo).*
 
 ## Sonido
 
@@ -40,7 +42,7 @@ Sale de medir el canal Ricks Clips: vistas y duración de sus últimos 45 videos
 - La historia arranca con **alguien haciendo algo que parece una locura en una cancha**, no con el dato.
 - **Los dardos van en boca de personajes de la historia** (el hincha de atrás, el dirigente, el relator), además de en el narrador.
 - **El mecanismo de la trampa se muestra al final**, metiéndose adentro: el reglamento abierto, la tabla, lo que veía el árbitro.
-- Apuntar a **45–65 segundos**, no a 35–45 como decía el contexto maestro.
+- Apuntar a **45–65 segundos**, no a 35–45 como decía el contexto maestro. *Desde el estilo 3 (2026-12-20) la duración es de 1 a 2 minutos: ver `manual/formatos.md`.*
 
 ## De qué estoy menos seguro
 

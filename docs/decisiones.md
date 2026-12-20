@@ -38,8 +38,19 @@ Pendiente antes de escribir el guion de Barbados: el minuto del gol en contra (8
 - **Sin avatar.** No hay narrador en pantalla: la voz narradora va de fondo, en off, sobre un mundo 3D con personajes planos con contorno negro. Se descartó la pelota narradora.
 - La vara visual es el faro de Cimientos IA y, por encima, Ricks Clips. Nunca se le muestra a Lazar una imagen que no salga del motor.
 - Motor: `motor/` (HyperFrames + Three.js). Prueba de referencia: `motor/pruebas/escena-01/`.
-- **Estilo 2 (2026-12-19):** 2.5D de recorte liviano. Sin sombras reales, sin luces realistas, sin revelado; 2D (HTML/SVG + GSAP) por defecto; expresividad por timing y actuación; subtítulos abajo. Paleta cálida de atardecer como en Barbados. Reglas en `manual/animacion.md`. Render en dos modos: borrador 540×960 y final 1080×1920, ambos a 30 cuadros por segundo.
+- **Estilo 2 (2026-12-19, reemplazado por el estilo 3 el 2026-12-20):** 2.5D de recorte liviano. Sin sombras reales, sin luces realistas, sin revelado; 2D (HTML/SVG + GSAP) por defecto; expresividad por timing y actuación; subtítulos abajo. Paleta cálida de atardecer como en Barbados. Reglas en `manual/animacion.md`. Render en dos modos: borrador 540×960 y final 1080×1920, ambos a 30 cuadros por segundo.
 - **Barbados (001) archivado como prueba de laboratorio** (Lazar, 2026-12-19): no se publica ni se rehace con el guion viejo. Sirvió para armar el sistema, el juez y el estilo 2. El próximo es el reel #2, con guion de 40 a 45 s.
+
+## Estilo 3: marionetas 2D con cámara de capas (Lazar, 2026-12-20)
+
+- **Reemplaza al estilo 2.** Después de ver el borrador del reel #2, Lazar dijo que no era el estilo que quería. Eligió como vara un reel de @detrasdel_balon (Ronaldo limpiando los zapatos de Romario): "es el contenido con el que quiero salir con Dato y Gol… es fácil y rápido de hacer… no más vueltas".
+- **Qué es:** ilustración vectorial con sombreado suave, personajes de marioneta, escenarios por capas con paralaje (2.5D), subtítulos arriba letra por letra con karaoke, gráficos con rebote para cada número y la vuelta al principio al final. Todo 2D (SVG/HTML + GSAP en HyperFrames), **sin Three.js**. Reglas en `manual/animacion.md`; desarme medido en `investigacion/rea/detras-del-balon-ronaldo/desarme.md`.
+- **Muy parecido, pero nuestro:** voz rioplatense y humor ácido, personajes propios (cachetes, ojos con brillo, contorno fino), colores propios en los subtítulos, sello "DATO" y cierre en bucle sin placa muerta.
+- **Duración: de 1 a 2 minutos** para los dos formatos. Reemplaza los 45–65 s (Dato) y 30–45 s (Polémica).
+- **Zonas seguras:** siguen los topes de Instagram. Los subtítulos pasan **arriba** (y 320–500), como en la referencia. Nada que haya que leer debajo de y = 1.380 ni sobre los botones de la derecha. *Lo decidió Claude; si Lazar los quiere abajo, se vuelve a la franja de abajo.*
+- **Se mantiene de los estilos anteriores:** sin narrador en pantalla, humor fuerte, reglas de actuación (nadie congelado, reacciones que escalan, sin poses en T), cámara con peso, un gag por remate, render en dos modos y todo determinista.
+- **Pendiente:** el reel de referencia llegó sin sonido (grabación de pantalla). Voz, música y efectos se miden cuando llegue con audio.
+- El motor 3D (`motor/`, estilo 2) queda archivado. Hay que armar el motor del estilo 3: es el paso 2 (`/personaje-y-motor`) otra vez.
 
 ## Formatos y actualidad (Lazar, 2026-12-19)
 
@@ -59,7 +70,7 @@ Pendiente antes de escribir el guion de Barbados: el minuto del gol en contra (8
 
 - Rigor: nunca inventar datos, fechas, citas ni resultados. Lo no verificado se dice.
 - Las 3 puertas binarias (sección 4.1).
-- El arco de 7 etapas (sección 4.2) como chequeo. El molde principal y la duración (45 a 65 segundos) salen de `investigacion/hoja-de-reglas.md`.
+- El arco de 7 etapas (sección 4.2) como chequeo. El molde principal sale de `investigacion/hoja-de-reglas.md`; la duración es de 1 a 2 minutos desde el estilo 3.
 - Lenguaje concreto y lista negra (sección 4.3).
 - La numeración de la serie va solo en pantalla.
 - No copiar el melodrama de Elefutbol.

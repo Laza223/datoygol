@@ -1,0 +1,1088 @@
+{
+ "by": "claude-opus-5.5",
+ "shots": [
+  {
+   "id": "shot_001",
+   "time": "0.00-7.70",
+   "label_probs": {
+    "anim_2d": 0.88,
+    "code_render": 0.12,
+    "live_action": 0,
+    "ai_video": 0,
+    "avatar": 0,
+    "cg_3d": 0,
+    "screen_capture": 0,
+    "still_motion": 0,
+    "static_hold": 0,
+    "stop_motion": 0,
+    "film_footage": 0
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "flat vector illustration with soft gradient shading, no texture noise",
+    "rigged cut-out puppets (limbs rotate on pivots), tweened on ones at 30 fps",
+    "multiplane parallax: crowd plate scales <5% while foreground scales 15-60% in camera moves",
+    "captions and infographic panels composited on top (per-letter rise-in, pop-in badges)"
+   ],
+   "description": "Hook. Close-up of young Ronaldo (#20, braces) brushing a muddy boot held across his chest; mud chunks fly off with gravity, the boot turns clean and gold with a trophy reflection that tints his face warm. Snap pull-out (~0.35 s) to the bench; 'MINUTOS JUGADOS 0' dark panel rises from behind him, overshoots, red digit glows on.",
+   "narrative": {
+    "role": "hook",
+    "point": "Ronaldo won a World Cup cleaning boots, without playing a minute"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_002",
+   "time": "7.70-18.23",
+   "label_probs": {
+    "anim_2d": 0.88,
+    "code_render": 0.12,
+    "live_action": 0,
+    "ai_video": 0,
+    "avatar": 0,
+    "cg_3d": 0,
+    "screen_capture": 0,
+    "still_motion": 0,
+    "static_hold": 0,
+    "stop_motion": 0,
+    "film_footage": 0
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "flat vector illustration with soft gradient shading, no texture noise",
+    "rigged cut-out puppets (limbs rotate on pivots), tweened on ones at 30 fps",
+    "multiplane parallax: crowd plate scales <5% while foreground scales 15-60% in camera moves",
+    "captions and infographic panels composited on top (per-letter rise-in, pop-in badges)"
+   ],
+   "description": "White flash to a tilted polaroid 'BRASIL 1994' on green diagonal stripes; push through the photo into the live team line-up. '17 años' yellow badge pops at his waist (scale 0->1.25->1, 8 frames), age badges 26-30 for the others. Fast push-in to his face (braces), pull-out to teammates laughing; a smiling tin can falls in, bounces and settles ('boca de lata').",
+   "narrative": {
+    "role": "context + mockery",
+    "point": "youngest of the squad, mocked as 'boca de lata'"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_003",
+   "time": "18.23-24.20",
+   "label_probs": {
+    "anim_2d": 0.88,
+    "code_render": 0.12,
+    "live_action": 0,
+    "ai_video": 0,
+    "avatar": 0,
+    "cg_3d": 0,
+    "screen_capture": 0,
+    "still_motion": 0,
+    "static_hold": 0,
+    "stop_motion": 0,
+    "film_footage": 0
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "flat vector illustration with soft gradient shading, no texture noise",
+    "rigged cut-out puppets (limbs rotate on pivots), tweened on ones at 30 fps",
+    "multiplane parallax: crowd plate scales <5% while foreground scales 15-60% in camera moves",
+    "captions and infographic panels composited on top (per-letter rise-in, pop-in badges)"
+   ],
+   "description": "Romario (#11) sits on a red quilted throne with a gold star; smug slow blink, 4-point sparkle on 'estrella'. Pull-out with slight roll reveals Ronaldo walking in with a coffee cup; muddy boots fly into his arms; push-in on him holding them.",
+   "narrative": {
+    "role": "humiliation",
+    "point": "the star made him fetch coffee and clean his boots"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_004",
+   "time": "24.20-33.67",
+   "label_probs": {
+    "anim_2d": 0.88,
+    "code_render": 0.12,
+    "live_action": 0,
+    "ai_video": 0,
+    "avatar": 0,
+    "cg_3d": 0,
+    "screen_capture": 0,
+    "still_motion": 0,
+    "static_hold": 0,
+    "stop_motion": 0,
+    "film_footage": 0
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "flat vector illustration with soft gradient shading, no texture noise",
+    "rigged cut-out puppets (limbs rotate on pivots), tweened on ones at 30 fps",
+    "multiplane parallax: crowd plate scales <5% while foreground scales 15-60% in camera moves",
+    "captions and infographic panels composited on top (per-letter rise-in, pop-in badges)"
+   ],
+   "description": "Dark scoreboard 'PARTIDOS DE BRASIL' with 7 empty rings over the bench; 7 balls fly in from bottom-left with motion trails, one every ~0.17 s, ring glows green; '0 min' under each. Tilt down to the full bench. Then Romario dribbles with yellow motion swooshes while Ronaldo watches and learns, slow push-in.",
+   "narrative": {
+    "role": "stakes + turn",
+    "point": "7 games on the bench, but he watched Romario and learned"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_005",
+   "time": "33.67-35.53",
+   "label_probs": {
+    "anim_2d": 0.88,
+    "code_render": 0.12,
+    "live_action": 0,
+    "ai_video": 0,
+    "avatar": 0,
+    "cg_3d": 0,
+    "screen_capture": 0,
+    "still_motion": 0,
+    "static_hold": 0,
+    "stop_motion": 0,
+    "film_footage": 0
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "flat vector illustration with soft gradient shading, no texture noise",
+    "rigged cut-out puppets (limbs rotate on pivots), tweened on ones at 30 fps",
+    "multiplane parallax: crowd plate scales <5% while foreground scales 15-60% in camera moves",
+    "captions and infographic panels composited on top (per-letter rise-in, pop-in badges)"
+   ],
+   "description": "Penalty shoot-out: back view of the Italian taker in blue, keeper, 'PENALES BRASIL 3 ITALIA 2' board.",
+   "narrative": {
+    "role": "payoff setup",
+    "point": "Brazil won the final on penalties"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_006",
+   "time": "35.53-38.47",
+   "label_probs": {
+    "anim_2d": 0.88,
+    "code_render": 0.12,
+    "live_action": 0,
+    "ai_video": 0,
+    "avatar": 0,
+    "cg_3d": 0,
+    "screen_capture": 0,
+    "still_motion": 0,
+    "static_hold": 0,
+    "stop_motion": 0,
+    "film_footage": 0
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "flat vector illustration with soft gradient shading, no texture noise",
+    "rigged cut-out puppets (limbs rotate on pivots), tweened on ones at 30 fps",
+    "multiplane parallax: crowd plate scales <5% while foreground scales 15-60% in camera moves",
+    "captions and infographic panels composited on top (per-letter rise-in, pop-in badges)"
+   ],
+   "description": "Team group; Ronaldo still holding the clean boot; on 'levantó' a trophy pops up with a white flash, rotating light rays and confetti; all players raise arms in 3 frames.",
+   "narrative": {
+    "role": "payoff",
+    "point": "the boot kid lifted the cup"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_007",
+   "time": "38.47-41.10",
+   "label_probs": {
+    "anim_2d": 0.88,
+    "code_render": 0.12,
+    "live_action": 0,
+    "ai_video": 0,
+    "avatar": 0,
+    "cg_3d": 0,
+    "screen_capture": 0,
+    "still_motion": 0,
+    "static_hold": 0,
+    "stop_motion": 0,
+    "film_footage": 0
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "flat vector illustration with soft gradient shading, no texture noise",
+    "rigged cut-out puppets (limbs rotate on pivots), tweened on ones at 30 fps",
+    "multiplane parallax: crowd plate scales <5% while foreground scales 15-60% in camera moves",
+    "captions and infographic panels composited on top (per-letter rise-in, pop-in badges)"
+   ],
+   "description": "Time-lapse: big bevelled year counter 1994->2002 (one step every ~4 frames), sky shifts day blue to night navy, character turns and grows into the 2002 Ronaldo (#9); 2002 turns gold with a bump; he lifts the trophy with rays and confetti.",
+   "narrative": {
+    "role": "second payoff",
+    "point": "8 years later he won it again"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_008",
+   "time": "41.10-44.87",
+   "label_probs": {
+    "anim_2d": 0.88,
+    "code_render": 0.12,
+    "live_action": 0,
+    "ai_video": 0,
+    "avatar": 0,
+    "cg_3d": 0,
+    "screen_capture": 0,
+    "still_motion": 0,
+    "static_hold": 0,
+    "stop_motion": 0,
+    "film_footage": 0
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "flat vector illustration with soft gradient shading, no texture noise",
+    "rigged cut-out puppets (limbs rotate on pivots), tweened on ones at 30 fps",
+    "multiplane parallax: crowd plate scales <5% while foreground scales 15-60% in camera moves",
+    "captions and infographic panels composited on top (per-letter rise-in, pop-in badges)"
+   ],
+   "description": "Wide night shot: Ronaldo #9 shoots goals, white streaks, a big 3D goal counter pops 1,3,4,6,8; '8' goes gold with confetti on 'dos de la final'.",
+   "narrative": {
+    "role": "second payoff",
+    "point": "8 goals, two in the final"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_009",
+   "time": "44.87-55.10",
+   "label_probs": {
+    "anim_2d": 0.88,
+    "code_render": 0.12,
+    "live_action": 0,
+    "ai_video": 0,
+    "avatar": 0,
+    "cg_3d": 0,
+    "screen_capture": 0,
+    "still_motion": 0,
+    "static_hold": 0,
+    "stop_motion": 0,
+    "film_footage": 0
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "flat vector illustration with soft gradient shading, no texture noise",
+    "rigged cut-out puppets (limbs rotate on pivots), tweened on ones at 30 fps",
+    "multiplane parallax: crowd plate scales <5% while foreground scales 15-60% in camera moves",
+    "captions and infographic panels composited on top (per-letter rise-in, pop-in badges)"
+   ],
+   "description": "Back view of a player with a '?' on his shirt, slow push-in (+44% in 3.6 s); '20 años' badge; turns into Kaká (#23) with flash and confetti. Pull-out to a bench; arrows point at an empty glowing seat; '¡ENTRA! TÚ' panel rises.",
+   "narrative": {
+    "role": "pattern + moral",
+    "point": "Kaká barely played too; if you are on the bench, your turn is coming"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_010",
+   "time": "55.10-57.47",
+   "label_probs": {
+    "anim_2d": 0.88,
+    "code_render": 0.12,
+    "live_action": 0,
+    "ai_video": 0,
+    "avatar": 0,
+    "cg_3d": 0,
+    "screen_capture": 0,
+    "still_motion": 0,
+    "static_hold": 0,
+    "stop_motion": 0,
+    "film_footage": 0
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "flat vector illustration with soft gradient shading, no texture noise",
+    "rigged cut-out puppets (limbs rotate on pivots), tweened on ones at 30 fps",
+    "multiplane parallax: crowd plate scales <5% while foreground scales 15-60% in camera moves",
+    "captions and infographic panels composited on top (per-letter rise-in, pop-in badges)"
+   ],
+   "description": "Romario-like #11 receives the muddy boots; green 'SÍ' and red 'NO' pills pop in staggered by 0.27 s.",
+   "narrative": {
+    "role": "engagement question",
+    "point": "would you have cleaned Romario's boots?"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_011",
+   "time": "57.47-60.23",
+   "label_probs": {
+    "anim_2d": 0.88,
+    "code_render": 0.12,
+    "live_action": 0,
+    "ai_video": 0,
+    "avatar": 0,
+    "cg_3d": 0,
+    "screen_capture": 0,
+    "still_motion": 0,
+    "static_hold": 0,
+    "stop_motion": 0,
+    "film_footage": 0
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "flat vector illustration with soft gradient shading, no texture noise",
+    "rigged cut-out puppets (limbs rotate on pivots), tweened on ones at 30 fps",
+    "multiplane parallax: crowd plate scales <5% while foreground scales 15-60% in camera moves",
+    "captions and infographic panels composited on top (per-letter rise-in, pop-in badges)"
+   ],
+   "description": "Three anonymous players with '?' shirts (red, purple, blue); comment-style bubbles with avatars pop in ('¡Rivaldo!', '¡Zidane!', '¡Cafú!'); Kaká appears with confetti.",
+   "narrative": {
+    "role": "engagement question",
+    "point": "who is next? ask for comments"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_012",
+   "time": "60.23-63.27",
+   "label_probs": {
+    "anim_2d": 0.88,
+    "code_render": 0.12,
+    "live_action": 0,
+    "ai_video": 0,
+    "avatar": 0,
+    "cg_3d": 0,
+    "screen_capture": 0,
+    "still_motion": 0,
+    "static_hold": 0,
+    "stop_motion": 0,
+    "film_footage": 0
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "flat vector illustration with soft gradient shading, no texture noise",
+    "rigged cut-out puppets (limbs rotate on pivots), tweened on ones at 30 fps",
+    "multiplane parallax: crowd plate scales <5% while foreground scales 15-60% in camera moves",
+    "captions and infographic panels composited on top (per-letter rise-in, pop-in badges)"
+   ],
+   "description": "Back to the opening shot (loop point): Ronaldo brushing the muddy boot; a white like button with a grey heart sits, on 'like' turns red, scales up with a burst of small hearts.",
+   "narrative": {
+    "role": "CTA + loop",
+    "point": "like if you enjoyed it"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "shot_013",
+   "time": "63.27-67.30",
+   "label_probs": {
+    "anim_2d": 0.7,
+    "code_render": 0.3,
+    "live_action": 0,
+    "ai_video": 0,
+    "avatar": 0,
+    "cg_3d": 0,
+    "screen_capture": 0,
+    "still_motion": 0,
+    "static_hold": 0,
+    "stop_motion": 0,
+    "film_footage": 0
+   },
+   "image_source": "graphic",
+   "evidence": [
+    "flat vector illustration with soft gradient shading, no texture noise",
+    "rigged cut-out puppets (limbs rotate on pivots), tweened on ones at 30 fps",
+    "multiplane parallax: crowd plate scales <5% while foreground scales 15-60% in camera moves",
+    "captions and infographic panels composited on top (per-letter rise-in, pop-in badges)"
+   ],
+   "description": "One black frame, then the last frame dimmed ~75% with the Instagram logo (white to gradient) and '@detrasdel_balon' handle, static ~4 s.",
+   "narrative": {
+    "role": "end card",
+    "point": "follow the account"
+   },
+   "embedded_assets": [],
+   "ai_edits": [],
+   "same_clip_as": null,
+   "replication": {
+    "image_prompt": "",
+    "video_prompt": "",
+    "video_prompt_en": "",
+    "motion_prompt": "",
+    "motion_prompt_en": ""
+   },
+   "performance": {
+    "who": "",
+    "emotion": "",
+    "intensity": "",
+    "face": "",
+    "body": "",
+    "arc": [],
+    "voice": "",
+    "key": false,
+    "move": "",
+    "movers": 0,
+    "full_body": null,
+    "backdrop": "",
+    "en": ""
+   }
+  }
+ ],
+ "aspects": {
+  "camera": {
+   "setups": "",
+   "gear_guess": ""
+  },
+  "lighting": {
+   "lighting_overall": ""
+  },
+  "grade": {
+   "grade_overall": ""
+  },
+  "editing": {
+   "editing": ""
+  },
+  "format": {
+   "format": ""
+  }
+ },
+ "story": {
+  "summary": "",
+  "hook": "",
+  "highlights": [
+   ""
+  ]
+ },
+ "cast": {
+  "style": "",
+  "characters": [
+   {
+    "id": "A",
+    "name": "",
+    "kind": "",
+    "look": "",
+    "role": "",
+    "voice": "",
+    "shots": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "S1",
+    "where": "",
+    "when": "",
+    "look": "",
+    "shots": []
+   }
+  ],
+  "props": [
+   {
+    "name": "",
+    "note": "",
+    "shots": []
+   }
+  ]
+ },
+ "packaging": {
+  "stickers": [],
+  "text": [
+   {
+    "id": "text_001",
+    "kind": ""
+   },
+   {
+    "id": "text_002",
+    "kind": ""
+   },
+   {
+    "id": "text_003",
+    "kind": ""
+   },
+   {
+    "id": "text_006",
+    "kind": ""
+   },
+   {
+    "id": "text_008",
+    "kind": ""
+   },
+   {
+    "id": "text_010",
+    "kind": ""
+   },
+   {
+    "id": "text_012",
+    "kind": ""
+   },
+   {
+    "id": "text_014",
+    "kind": ""
+   },
+   {
+    "id": "text_015",
+    "kind": ""
+   },
+   {
+    "id": "text_016",
+    "kind": ""
+   },
+   {
+    "id": "text_017",
+    "kind": ""
+   },
+   {
+    "id": "text_018",
+    "kind": ""
+   },
+   {
+    "id": "text_019",
+    "kind": ""
+   },
+   {
+    "id": "text_020",
+    "kind": ""
+   },
+   {
+    "id": "text_023",
+    "kind": ""
+   },
+   {
+    "id": "text_024",
+    "kind": ""
+   },
+   {
+    "id": "text_025",
+    "kind": ""
+   },
+   {
+    "id": "text_026",
+    "kind": ""
+   },
+   {
+    "id": "text_030",
+    "kind": ""
+   },
+   {
+    "id": "text_033",
+    "kind": ""
+   },
+   {
+    "id": "text_034",
+    "kind": ""
+   },
+   {
+    "id": "text_037",
+    "kind": ""
+   },
+   {
+    "id": "text_036",
+    "kind": ""
+   },
+   {
+    "id": "text_039",
+    "kind": ""
+   },
+   {
+    "id": "text_041",
+    "kind": ""
+   },
+   {
+    "id": "text_042",
+    "kind": ""
+   },
+   {
+    "id": "text_043",
+    "kind": ""
+   },
+   {
+    "id": "text_046",
+    "kind": ""
+   },
+   {
+    "id": "text_047",
+    "kind": ""
+   },
+   {
+    "id": "text_049",
+    "kind": ""
+   },
+   {
+    "id": "text_052",
+    "kind": ""
+   },
+   {
+    "id": "text_054",
+    "kind": ""
+   },
+   {
+    "id": "text_053",
+    "kind": ""
+   },
+   {
+    "id": "text_055",
+    "kind": ""
+   },
+   {
+    "id": "text_057",
+    "kind": ""
+   },
+   {
+    "id": "text_063",
+    "kind": ""
+   },
+   {
+    "id": "text_066",
+    "kind": ""
+   },
+   {
+    "id": "text_068",
+    "kind": ""
+   },
+   {
+    "id": "text_069",
+    "kind": ""
+   },
+   {
+    "id": "text_070",
+    "kind": ""
+   },
+   {
+    "id": "text_071",
+    "kind": ""
+   },
+   {
+    "id": "text_074",
+    "kind": ""
+   },
+   {
+    "id": "text_073",
+    "kind": ""
+   },
+   {
+    "id": "text_075",
+    "kind": ""
+   },
+   {
+    "id": "text_076",
+    "kind": ""
+   },
+   {
+    "id": "text_078",
+    "kind": ""
+   },
+   {
+    "id": "text_083",
+    "kind": ""
+   },
+   {
+    "id": "text_084",
+    "kind": ""
+   },
+   {
+    "id": "text_085",
+    "kind": ""
+   },
+   {
+    "id": "text_086",
+    "kind": ""
+   },
+   {
+    "id": "text_087",
+    "kind": ""
+   },
+   {
+    "id": "text_092",
+    "kind": ""
+   },
+   {
+    "id": "text_090",
+    "kind": ""
+   },
+   {
+    "id": "text_094",
+    "kind": ""
+   },
+   {
+    "id": "text_095",
+    "kind": ""
+   },
+   {
+    "id": "text_096",
+    "kind": ""
+   },
+   {
+    "id": "text_097",
+    "kind": ""
+   },
+   {
+    "id": "text_099",
+    "kind": ""
+   },
+   {
+    "id": "text_100",
+    "kind": ""
+   },
+   {
+    "id": "text_101",
+    "kind": ""
+   },
+   {
+    "id": "text_102",
+    "kind": ""
+   },
+   {
+    "id": "text_103",
+    "kind": ""
+   },
+   {
+    "id": "text_104",
+    "kind": ""
+   },
+   {
+    "id": "text_105",
+    "kind": ""
+   },
+   {
+    "id": "text_106",
+    "kind": ""
+   },
+   {
+    "id": "text_110",
+    "kind": ""
+   },
+   {
+    "id": "text_111",
+    "kind": ""
+   },
+   {
+    "id": "text_116",
+    "kind": ""
+   },
+   {
+    "id": "text_117",
+    "kind": ""
+   },
+   {
+    "id": "text_118",
+    "kind": ""
+   },
+   {
+    "id": "text_121",
+    "kind": ""
+   },
+   {
+    "id": "text_122",
+    "kind": ""
+   },
+   {
+    "id": "text_123",
+    "kind": ""
+   },
+   {
+    "id": "text_125",
+    "kind": ""
+   },
+   {
+    "id": "text_127",
+    "kind": ""
+   },
+   {
+    "id": "text_130",
+    "kind": ""
+   },
+   {
+    "id": "text_132",
+    "kind": ""
+   },
+   {
+    "id": "text_133",
+    "kind": ""
+   },
+   {
+    "id": "text_136",
+    "kind": ""
+   },
+   {
+    "id": "text_139",
+    "kind": ""
+   }
+  ],
+  "missed": []
+ }
+}

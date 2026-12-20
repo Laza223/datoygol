@@ -1,5 +1,7 @@
 # El motor de Dato y Gol
 
+> **Desde el 2026-12-20 manda el estilo 3** (marionetas 2D por capas, sin Three.js): `manual/animacion.md`. Sus piezas van en `motor/estilo3/` y todavía no están armadas (paso 2, `/personaje-y-motor`). Todo lo de abajo es el motor 3D de los estilos 1 y 2: queda **archivado** como referencia. Del estilo 3 se reusan `azar.js`, las herramientas de voz (`voz:tiempos`), de armado (`video:armar`) y de render (`video:borrador`, `video:final`).
+
 Piezas de código que arman cada video: el lugar, los personajes, la cámara, la luz y las letras.
 Cada video usa las mismas piezas; solo cambian la historia, el lugar y el elenco.
 
