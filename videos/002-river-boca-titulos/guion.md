@@ -1,6 +1,6 @@
 # 002 · River–Boca: ¿qué título vale más?
 
-- Formato: Polémica (`manual/formatos.md`), 40 a 45 segundos por pedido de Lazar. Guion derecho, todavía sin ácido.
+- Formato: Polémica (`manual/formatos.md`), 40 a 45 segundos por pedido de Lazar. Guion final con la pasada de ácido; dardos elegidos por Lazar el 2026-12-20.
 - Historia del banco: no está en `historias/banco.md`; es la candidata n.º 1 de `historias/polemicas.md` (verificada el 2026-12-19).
 - Contradicción: Boca gana una copa internacional y River dice que vale menos.
 - Palanca del gancho: contradicción + nosotros y ellos (gancho 1b, elegido por Lazar tal cual).
@@ -18,10 +18,13 @@
 ## Guion
 
 El presidente de River puso el torneo local arriba de la Sudamericana que ganó Boca. Sí, justo el que ganó River por penales. ¿Tiene razón? [[dato:1]] [[dato:2]] [[dato:3]]
-Lo dijo en ESPN: "Es el torneo más importante después de la Copa Libertadores". [[dato:1]]
+Dijo en ESPN: "Es el torneo más importante después de la Copa Libertadores". [[dato:1]]
 River ganó la final sin hacer un gol. [[dato:3]]
-Boca ganó la suya 2 a 0, contra Atlético Mineiro. [[dato:4]]
-¿Su motivo? River no jugó la Libertadores este año y esto era "lo más importante que teníamos para ganar". [[dato:5]]
-Eso sí: Boca no gana la Libertadores desde 2007. [[dato:6]]
-Para mí no tiene razón: una copa internacional pesa más. Eso no es un ranking: es un hincha con corbata.
-Mandáselo a tu amigo de River. Que explique el Clausura. [[cta]]
+Como festejar el embarazo de tu mujer sin haberla tocado. [[dardo]]
+Boca ganó la suya 2 a 0. [[dato:4]]
+River no jugó la Libertadores este año y esto era "lo más importante que teníamos para ganar". [[dato:5]]
+Es el viudo jurando que lo mejor del matrimonio fue el seguro. [[dardo]]
+Pero Boca no gana la Libertadores desde 2007. [[dato:6]]
+Para mí no. Una copa internacional pesa más.
+Es el que chocó borracho explicando que el árbol venía fuerte. [[dardo]]
+Mandáselo a tu amigo de River. [[cta]]

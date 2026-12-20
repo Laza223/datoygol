@@ -19,6 +19,8 @@ Cada vez que hay opciones (ganchos, dardos, versiones), el juez dice antes cuál
 | 2026-12-20 | 002 River-Boca (Polémica) | Dardo lugar 1 (1A herencia / 1B noche de bodas) | 1A "Así se gana una herencia…" | Ninguno | No | La herencia (7,5) no le alcanzó, y yo ya sabía que se adivinaba apenas aparece "herencia". Un dardo que se ve venir no pasa, aunque sea negro. |
 | 2026-12-20 | 002 River-Boca (Polémica) | Dardo lugar 2 (2B preso y patio / 2A viudo y seguro / 2E velorio) | 2A, el más negro (yo puntué más alto 2B) | 2A, el viudo y el seguro | Sí | Predecir lo más negro funcionó, aunque yo lo puntuara por debajo. Lo negro de lo personal (viudo, matrimonio, seguro) le gana al encaje prolijo (el preso). |
 | 2026-12-20 | 002 River-Boca (Polémica) | Remate (3B rifa de la parroquia / 3D funeraria opinando de vacunas) | 3D, la más negra (yo puntué más alto 3B) | Ninguno | No | Ni la rifa (8,5) ni la funeraria (8) pasaron: puntué alto dos remates que no le cierran. Pendiente su porqué. |
+| 2026-12-20 | 002 River-Boca (Polémica) | Dardo lugar 1, 2.ª tanda (embarazo sin haberla tocado / ruleta rusa) | Embarazo sin haberla tocado | El embarazo | Sí | Lo que calza literal con el dato ("sin haberla tocado" = "sin hacer un gol") y es negro de vida privada, gana. |
+| 2026-12-20 | 002 River-Boca (Polémica) | Remate, 2.ª tanda (chocó borracho y el árbol venía fuerte / cirujano y cicatriz / reserva: tu ex) | Chocó borracho; riesgo de "ninguno" otra vez | El borracho | Sí | Absurdo negro con una excusa que no se ve venir ("el árbol venía fuerte"). Mi miedo al "ninguno" fue exagerado: la segunda tanda, apuntada a su gusto, pegó. |
 
 ## Racha
 
