@@ -21,6 +21,7 @@ Cada vez que hay opciones (ganchos, dardos, versiones), el juez dice antes cuál
 | 2026-12-20 | 002 River-Boca (Polémica) | Remate (3B rifa de la parroquia / 3D funeraria opinando de vacunas) | 3D, la más negra (yo puntué más alto 3B) | Ninguno | No | Ni la rifa (8,5) ni la funeraria (8) pasaron: puntué alto dos remates que no le cierran. Pendiente su porqué. |
 | 2026-12-20 | 002 River-Boca (Polémica) | Dardo lugar 1, 2.ª tanda (embarazo sin haberla tocado / ruleta rusa) | Embarazo sin haberla tocado | El embarazo | Sí | Lo que calza literal con el dato ("sin haberla tocado" = "sin hacer un gol") y es negro de vida privada, gana. |
 | 2026-12-20 | 002 River-Boca (Polémica) | Remate, 2.ª tanda (chocó borracho y el árbol venía fuerte / cirujano y cicatriz / reserva: tu ex) | Chocó borracho; riesgo de "ninguno" otra vez | El borracho | Sí | Absurdo negro con una excusa que no se ve venir ("el árbol venía fuerte"). Mi miedo al "ninguno" fue exagerado: la segunda tanda, apuntada a su gusto, pegó. |
+| 2026-12-20 | 002 River-Boca (Polémica) | Borrador (2.ª versión, con los 9 arreglos) | Le gusta el estilo; el embarazo es lo mejor; lo que más molesta: la balanza final y "Para mí no" (38,5–39 s) | (pendiente) | (pendiente) | (pendiente) |
 
 ## Racha
 

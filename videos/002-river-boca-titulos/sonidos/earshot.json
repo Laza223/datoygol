@@ -1,0 +1,211 @@
+{
+  "set": "film",
+  "format": "wav",
+  "sounds": [
+    {
+      "name": "cae-pesado",
+      "sound": "land/heavy",
+      "seed": 1
+    },
+    {
+      "name": "boing",
+      "sound": "jump/spring",
+      "seed": 1
+    },
+    {
+      "name": "boing-2",
+      "sound": "jump/spring",
+      "seed": 2
+    },
+    {
+      "name": "metal",
+      "sound": "shield/block",
+      "seed": 1
+    },
+    {
+      "name": "metal-2",
+      "sound": "hit/metal",
+      "seed": 1
+    },
+    {
+      "name": "vuela",
+      "sound": "whoosh/pass",
+      "seed": 1
+    },
+    {
+      "name": "cae-aire",
+      "sound": "fall/air",
+      "seed": 1
+    },
+    {
+      "name": "aplasta",
+      "sound": "hit/crit",
+      "seed": 1
+    },
+    {
+      "name": "pasos",
+      "sound": "step/lawn",
+      "seed": 1
+    },
+    {
+      "name": "frena",
+      "sound": "land/grass",
+      "seed": 1
+    },
+    {
+      "name": "tele",
+      "sound": "switch/electronic",
+      "seed": 1
+    },
+    {
+      "name": "pina",
+      "sound": "impact/slam",
+      "seed": 1
+    },
+    {
+      "name": "brillo",
+      "sound": "gem/sparkle",
+      "seed": 1
+    },
+    {
+      "name": "coro",
+      "sound": "cymbal/reverse",
+      "seed": 1
+    },
+    {
+      "name": "popper",
+      "sound": "party_popper/pop",
+      "seed": 1
+    },
+    {
+      "name": "popper-2",
+      "sound": "party_popper/pop",
+      "seed": 2
+    },
+    {
+      "name": "descorche",
+      "sound": "cork/pop",
+      "seed": 1
+    },
+    {
+      "name": "globo",
+      "sound": "toy/squeak",
+      "seed": 1
+    },
+    {
+      "name": "silbido",
+      "sound": "whistle/person",
+      "seed": 1
+    },
+    {
+      "name": "beso",
+      "sound": "kiss/lips",
+      "seed": 1
+    },
+    {
+      "name": "alambrado",
+      "sound": "chain/rattle",
+      "seed": 1
+    },
+    {
+      "name": "campana",
+      "sound": "bell/desk",
+      "seed": 1
+    },
+    {
+      "name": "caja",
+      "sound": "cash_register/open",
+      "seed": 1
+    },
+    {
+      "name": "papel",
+      "sound": "slide/paper",
+      "seed": 1
+    },
+    {
+      "name": "frenada",
+      "sound": "tyres/screech",
+      "seed": 1
+    },
+    {
+      "name": "choque",
+      "sound": "hit/crit",
+      "seed": 2
+    },
+    {
+      "name": "vidrio",
+      "sound": "glass/break",
+      "seed": 1
+    },
+    {
+      "name": "bocina",
+      "sound": "car_horn/honk",
+      "seed": 1
+    },
+    {
+      "name": "hipo",
+      "sound": "hiccup/person",
+      "seed": 1
+    },
+    {
+      "name": "hipo-2",
+      "sound": "hiccup/person",
+      "seed": 2
+    },
+    {
+      "name": "hojas",
+      "sound": "step/leaves",
+      "seed": 1
+    },
+    {
+      "name": "bonk",
+      "sound": "hit/drop",
+      "seed": 1
+    },
+    {
+      "name": "tierra",
+      "sound": "land/dirt",
+      "seed": 1
+    },
+    {
+      "name": "boom",
+      "sound": "boom/deep",
+      "seed": 1
+    },
+    {
+      "name": "patada",
+      "sound": "ball/kick",
+      "seed": 1
+    },
+    {
+      "name": "red",
+      "sound": "hurt/thud",
+      "seed": 1
+    },
+    {
+      "name": "tablero",
+      "sound": "switch/panel",
+      "seed": 1
+    },
+    {
+      "name": "corte",
+      "sound": "whoosh/airy",
+      "seed": 1
+    },
+    {
+      "name": "corte-2",
+      "sound": "whoosh/airy",
+      "seed": 2
+    },
+    {
+      "name": "silbato",
+      "sound": "whistle/referee",
+      "seed": 1
+    },
+    {
+      "name": "triste",
+      "sound": "brass/low",
+      "seed": 1
+    }
+  ]
+}

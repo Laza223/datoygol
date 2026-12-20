@@ -1,0 +1,31 @@
+{
+  "estilo": 2,
+  "nota": "Cortes de los subtítulos (estilo 2, manual/animacion.md) y palabras clave en amarillo. Lo lee herramientas/armar-video.mjs. Los grupos de cada frase tienen que sumar sus palabras, en orden. En los dardos, el remate va en su propio grupo para que no se lea antes de oírse.",
+  "ganchoHasta": 1.62,
+  "grupos": {
+    "1": ["El presidente de River", "puso el torneo local", "arriba de la Sudamericana", "que ganó Boca.", "Sí, justo el que", "ganó River por penales.", "¿Tiene razón?"],
+    "2": ["Dijo en ESPN:", "\"Es el torneo", "más importante", "después de la", "Copa Libertadores\"."],
+    "3": ["River ganó la final", "sin hacer un gol."],
+    "4": ["Como festejar el embarazo", "de tu mujer", "sin haberla tocado."],
+    "5": ["Boca ganó la suya", "2 a 0."],
+    "6": ["River no jugó", "la Libertadores", "este año", "y esto era", "\"lo más importante", "que teníamos", "para ganar\"."],
+    "7": ["Es el viudo", "jurando que lo mejor", "del matrimonio", "fue el seguro."],
+    "8": ["Pero Boca no gana", "la Libertadores", "desde 2007."],
+    "9": ["Para mí no.", "Una copa internacional", "pesa más."],
+    "10": ["Es el que chocó", "borracho", "explicando que", "el árbol", "venía fuerte."],
+    "11": ["Mandáselo a tu amigo", "de River."]
+  },
+  "claves": {
+    "1": ["River", "local", "Sudamericana", "Boca", "penales", "razón"],
+    "2": ["ESPN", "importante", "Libertadores"],
+    "3": ["final", "gol"],
+    "4": ["embarazo", "tocado"],
+    "5": ["Boca", "2", "0"],
+    "6": ["no", "Libertadores", "año", "importante", "ganar"],
+    "7": ["viudo", "matrimonio", "seguro"],
+    "8": ["Boca", "2007"],
+    "9": ["no", "internacional", "más"],
+    "10": ["chocó", "borracho", "árbol", "fuerte"],
+    "11": ["amigo", "River"]
+  }
+}

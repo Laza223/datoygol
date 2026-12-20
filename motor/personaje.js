@@ -130,6 +130,53 @@ function ojos(x, cx, cy, cara, mirar, sep, temblor, perfil) {
     }
     return;
   }
+  if (cara === "llanto") {
+    // ojos apretados del llanto: dos "v" acostadas que miran hacia la nariz
+    for (const [ox, lado] of lista) {
+      x.lineCap = "round"; x.lineJoin = "round"; x.strokeStyle = LINEA; x.lineWidth = 14;
+      const d = perfil ? 1 : lado;
+      x.beginPath();
+      x.moveTo(ox + d * 30, cy - 18 + temblor(1, 44 + lado));
+      x.lineTo(ox - d * 22, cy + 2);
+      x.lineTo(ox + d * 30, cy + 20 + temblor(2, 44 + lado));
+      x.stroke();
+    }
+    return;
+  }
+  if (cara === "guiño") {
+    // un ojo cerrado (arco) y el otro abierto mirando a cámara
+    lista.forEach(([ox, lado], i) => {
+      if (i === 0 && !perfil) {
+        x.lineCap = "round"; x.strokeStyle = LINEA; x.lineWidth = 14;
+        x.beginPath(); x.moveTo(ox - 32, cy + 4); x.quadraticCurveTo(ox, cy + 26, ox + 32, cy + 4); x.stroke();
+        return;
+      }
+      curva(x, elipse(ox, cy, 36, 46, 14, temblor, 30 + lado));
+      rellenarYContornear(x, "#ffffff", 9);
+      x.fillStyle = LINEA; x.beginPath(); x.arc(ox - 4, cy + 4, 15, 0, Math.PI * 2); x.fill();
+      x.fillStyle = "#ffffff"; x.beginPath(); x.arc(ox - 9, cy - 2, 5, 0, Math.PI * 2); x.fill();
+    });
+    return;
+  }
+  if (cara === "borracho") {
+    // ojos a media asta: párpado pesado que tapa la mitad de arriba, pupilas que no coinciden
+    for (const [ox, lado] of lista) {
+      const rx = 36, ry = 40, oy = cy + 6;
+      curva(x, elipse(ox, oy, rx, ry, 14, temblor, 30 + lado));
+      rellenarYContornear(x, "#fff4ec", 9);
+      x.fillStyle = LINEA;
+      x.beginPath(); x.arc(ox + (lado === -1 ? 10 : -6), oy + 16, 13, 0, Math.PI * 2); x.fill();
+      x.save();
+      curva(x, elipse(ox, oy, rx + 8, ry + 8, 14, () => 0, 0));
+      x.clip();
+      x.fillStyle = oscurecer(x.__piel, 0.88);
+      x.fillRect(ox - rx - 10, oy - ry - 10, rx * 2 + 20, ry + 8 + (lado === -1 ? 4 : -4));
+      x.restore();
+      x.lineWidth = 11; x.strokeStyle = LINEA; x.lineCap = "round";
+      x.beginPath(); x.moveTo(ox - rx, oy - 2 + (lado === -1 ? 4 : -4)); x.lineTo(ox + rx, oy - 2 + (lado === -1 ? 4 : -4)); x.stroke();
+    }
+    return;
+  }
   if (cara === "roja") cara = "furia"; // la cara roja tiene los ojos de la furia (el rojo va en la piel)
   for (const [ox, lado] of lista) {
     let rx = 33, ry = 42, pr = 15;
@@ -201,7 +248,9 @@ function cejas(x, cx, cy, cara, sep, perfil, temblor) {
     if (cara === "furia") { y0 = cy - 44; inc = 24; arco = 2; }
     if (cara === "sudor") { y0 = cy - 66; inc = -18; }
     if (cara === "duda") { if (lado === -1) { y0 = cy - 48; inc = 8; } else { y0 = cy - 92; arco = -12; } }
-    if (cara === "risa") { y0 = cy - 80; arco = -12; }
+    if (cara === "risa" || cara === "guiño") { y0 = cy - 80; arco = -12; }
+    if (cara === "llanto") { y0 = cy - 60; inc = -22; }
+    if (cara === "borracho") { y0 = cy - 70; inc = lado === -1 ? 10 : -14; }
     const l = perfil ? -1 : lado;
     const a = [ox - 34, y0 + inc * (l === -1 ? -1 : 1) * -1 + temblor(1, 50 + lado)];
     const b = [ox + 34, y0 + inc * (l === -1 ? 1 : -1) * -1 + temblor(2, 50 + lado)];
@@ -209,7 +258,7 @@ function cejas(x, cx, cy, cara, sep, perfil, temblor) {
     const inner = lado === -1 ? b : a;
     const outer = lado === -1 ? a : b;
     if (cara === "furia") { inner[1] = y0 + 18; outer[1] = y0 - 12; }
-    if (cara === "sudor") { inner[1] = y0 - 14; outer[1] = y0 + 6; }
+    if (cara === "sudor" || cara === "llanto") { inner[1] = y0 - 14; outer[1] = y0 + 6; }
     x.lineCap = "round";
     x.strokeStyle = LINEA;
     x.lineWidth = 17;
@@ -258,6 +307,30 @@ function boca(x, cx, cy, cara, temblor, perfil) {
     for (const dx of [-23, 0, 23]) { x.moveTo(bx + dx, by - 6); x.lineTo(bx + dx, by + 32); }
     x.moveTo(bx - 46, by + 13); x.lineTo(bx + 46, by + 13);
     x.stroke();
+  } else if (cara === "llanto") {
+    // boca abierta hacia abajo, temblando (berrinche de llanto)
+    const tb = temblor(3, 63) * 1.5;
+    x.beginPath();
+    x.moveTo(bx - 46, by + 40 + tb);
+    x.quadraticCurveTo(bx, by - 20, bx + 46, by + 40 - tb);
+    x.quadraticCurveTo(bx, by + 30, bx - 46, by + 40 + tb);
+    x.closePath();
+    rellenarYContornear(x, "#5a1a22", 9);
+  } else if (cara === "borracho") {
+    // sonrisa torcida y floja, con la lengua asomando de un lado
+    x.lineWidth = 10;
+    x.beginPath();
+    x.moveTo(bx - 44, by + 2);
+    x.bezierCurveTo(bx - 20, by + 30, bx + 20, by + 26, bx + 46, by - 14);
+    x.stroke();
+    x.beginPath(); x.ellipse(bx + 20, by + 26, 15, 12, 0.3, 0, Math.PI); rellenarYContornear(x, "#e8606a", 7);
+  } else if (cara === "guiño") {
+    // sonrisa pícara de costado
+    x.lineWidth = 11;
+    x.beginPath();
+    x.moveTo(bx - 40, by + 4);
+    x.quadraticCurveTo(bx + 4, by + 34, bx + 44, by - 10);
+    x.stroke();
   } else if (cara === "risa") {
     // boca abierta en "D", con dientes arriba y lengua
     x.beginPath();
@@ -281,6 +354,27 @@ function boca(x, cx, cy, cara, temblor, perfil) {
 }
 
 function extrasCara(x, cx, cy, cara, t, perfil) {
+  if (cara === "llanto") {
+    // dos chorros de lágrimas que saltan para los costados (de dibujo animado), a 12 por segundo
+    const f = Math.floor(t * 12);
+    for (const lado of perfil ? [-1] : [-1, 1]) {
+      const ox = cx + lado * 64 * (perfil ? 1.1 : 1);
+      for (let i = 0; i < 4; i++) {
+        const k = ((f + i * 3) % 12) / 12;
+        const gx = ox + lado * (30 + k * 150), gy = cy + 10 - Math.sin(k * Math.PI) * 60 + k * 120;
+        curva(x, elipse(gx, gy, 18 - k * 6, 22 - k * 6, 10, () => 0, 0));
+        rellenarYContornear(x, "#8fd3ff", 6);
+      }
+    }
+  }
+  if (cara === "borracho") {
+    // cachetes y nariz colorados
+    x.fillStyle = "rgba(230,40,60,0.45)";
+    const cl = perfil ? [[cx - 60, cy + 64]] : [[cx - 105, cy + 64], [cx + 105, cy + 64]];
+    for (const [px, py] of cl) { x.beginPath(); x.ellipse(px, py, 40, 26, 0, 0, Math.PI * 2); x.fill(); }
+    x.beginPath(); x.ellipse(perfil ? cx - 150 : cx + 2, cy + 44, 24, 20, 0, 0, Math.PI * 2);
+    rellenarYContornear(x, "#e0505e", 8);
+  }
   if (cara === "sudor") {
     const gotas = [[cx + 150, cy - 90, 1], [cx + 172, cy - 10, 0.8], [cx - 160, cy - 60, 0.7]];
     gotas.forEach(([gx, gy, s], i) => {
@@ -653,6 +747,16 @@ function dibujar(x, o, e, t, temblor) {
     }
     x.fillStyle = "#e9e2cf";
     for (const by of [670, 705]) { x.beginPath(); x.arc(CX + 30, by, 7, 0, Math.PI * 2); x.fill(); }
+    // faja cruzada (camiseta.faja = color): del hombro a la cadera, por encima del saco
+    if (cam.faja) {
+      x.beginPath();
+      x.moveTo(CX - 150, 478); x.lineTo(CX - 96, 452); x.lineTo(CX + 150, 690); x.lineTo(CX + 132, 735); x.lineTo(CX + 96, 735);
+      x.closePath();
+      x.fillStyle = cam.faja; x.fill();
+      x.lineWidth = 7; x.strokeStyle = LINEA; x.stroke();
+      x.strokeStyle = "rgba(255,255,255,0.35)"; x.lineWidth = 6;
+      x.beginPath(); x.moveTo(CX - 118, 470); x.lineTo(CX + 128, 706); x.stroke();
+    }
   }
   // sombra de volumen (de un lado)
   x.fillStyle = "rgba(20,10,40,0.16)";
@@ -664,6 +768,21 @@ function dibujar(x, o, e, t, temblor) {
   // de volumen, y quedaba un rectángulo fino al costado del personaje)
   caminoTorso();
   x.lineWidth = GROSOR; x.strokeStyle = LINEA; x.stroke();
+  // la pelota abajo de la camiseta (el festejo del embarazo): estado `panza: true`
+  if (e.panza && !espalda) {
+    const px = perfil ? CX - 70 : CX, py = 630;
+    x.beginPath(); x.ellipse(px, py, 128, 108, 0, 0, Math.PI * 2);
+    x.fillStyle = cam.base; x.fill();
+    x.save(); x.clip();
+    if (cam.diseno === "banda") { x.fillStyle = cam.detalle; x.beginPath(); x.moveTo(px - 160, py - 160); x.lineTo(px - 90, py - 180); x.lineTo(px + 170, py + 70); x.lineTo(px + 100, py + 110); x.closePath(); x.fill(); }
+    // la pelota se adivina debajo: gajos marcados en la tela
+    x.strokeStyle = "rgba(20,16,20,0.28)"; x.lineWidth = 6;
+    x.beginPath(); for (let i = 0; i < 5; i++) { const a = -Math.PI / 2 + (i / 5) * Math.PI * 2; const qx = px + Math.cos(a) * 40, qy = py + Math.sin(a) * 40; i ? x.lineTo(qx, qy) : x.moveTo(qx, qy); } x.closePath(); x.stroke();
+    x.fillStyle = "rgba(255,255,255,0.3)"; x.beginPath(); x.ellipse(px - 50, py - 44, 34, 22, -0.5, 0, Math.PI * 2); x.fill();
+    x.restore();
+    x.beginPath(); x.ellipse(px, py, 128, 108, 0, 0, Math.PI * 2);
+    x.lineWidth = GROSOR; x.strokeStyle = LINEA; x.stroke();
+  }
   // cuello
   if (!perfil) {
     x.beginPath();
@@ -684,8 +803,10 @@ function dibujar(x, o, e, t, temblor) {
   if (perfil) {
     const pl = e.piernas || {};
     pies.push(dibujaPierna(cadera[0] - 10, cadera[1], pl.cadera1 ?? 0.1, pl.rodilla1 ?? 0.05, false));
-    brazo(CX - 10, hombroY, brazos[0], false, 0.38);
+    x.__manoDer = brazo(CX - 10, hombroY, brazos[0], false, 0.38);
   }
+  // dónde quedaron las manos (unidades del dibujo): para que la utilería las siga (`personaje.manos()`)
+  o.__manos = { izq: manoBandera || x.__manoDer, der: x.__manoDer || manoBandera };
 
   // bandera de hincha
   if (o.bandera && manoBandera) {
@@ -794,6 +915,7 @@ function dibujar(x, o, e, t, temblor) {
     }
     boca(x, hx, hy, cara, temblor, perfil);
     if (o.termometro) termometro(x, hx, hy);
+    if (e.habano) habano(x, hx, hy, t, perfil);
   }
   if (!o.capucha) peloAdelante(x, o, hx, hy, temblor, vista);
   if (!espalda) extrasCara(x, hx, hy, cara, t, perfil);
@@ -842,6 +964,30 @@ function bufanda(x, o, hx, hy, temblor) {
   rellenarYContornear(x, c, 10);
   x.strokeStyle = "rgba(255,255,255,0.75)"; x.lineWidth = 12;
   for (const dx of [-70, 0, 70]) { x.beginPath(); x.moveTo(hx + dx - 8, hy + 166); x.lineTo(hx + dx + 8, hy + 218); x.stroke(); }
+}
+
+// habano en la boca (estado `habano: true`), con la brasa y anillos de humo que suben
+function habano(x, hx, hy, t, perfil) {
+  x.save();
+  const bx = perfil ? hx - 120 : hx + 30;
+  x.translate(bx, hy + 100);
+  x.rotate(perfil ? 0.15 + Math.PI : -0.18);
+  x.beginPath(); x.roundRect(0, -14, 150, 28, 12);
+  rellenarYContornear(x, "#7a4524", 7);
+  x.fillStyle = "#d8b25a"; x.fillRect(22, -13, 18, 26);
+  x.beginPath(); x.ellipse(150, 0, 10, 13, 0, 0, Math.PI * 2);
+  x.fillStyle = "#ff7a2a"; x.fill();
+  x.restore();
+  // humo: tres bolitas que suben desde la punta (12 por segundo, de recorte)
+  const tq = Math.floor(t * 12) / 12;
+  const px = perfil ? hx - 270 : hx + 175, py = hy + 70;
+  for (let i = 0; i < 3; i++) {
+    const f = (tq * 0.9 + i / 3) % 1;
+    x.globalAlpha = 0.9 - f * 0.7;
+    curva(x, elipse(px + Math.sin(f * 6 + i) * 14, py - f * 200, 12 + f * 26, 10 + f * 20, 10, () => 0, 0));
+    rellenarYContornear(x, "#f1eef4", 6);
+    x.globalAlpha = 1;
+  }
 }
 
 function termometro(x, hx, hy) {
@@ -1203,7 +1349,13 @@ export function crearPersonaje(opciones = {}) {
     return carton.localToWorld(destino);
   }
 
-  return { objeto, carton, actualizar, ponerBorde, punto, opciones: o, material: mat };
+  // las manos en el mundo, tal como quedaron en el último dibujo (para que la utilería las siga)
+  function manos() {
+    const m = o.__manos || { izq: [CX - 140, 700], der: [CX + 140, 700] };
+    return { izq: punto(m.izq[0], m.izq[1], new THREE.Vector3()), der: punto(m.der[0], m.der[1], new THREE.Vector3()) };
+  }
+
+  return { objeto, carton, actualizar, ponerBorde, punto, manos, opciones: o, material: mat };
 }
 
 // ---------- hinchada: atlas de muchos hinchas chiquitos ----------

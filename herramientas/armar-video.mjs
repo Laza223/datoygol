@@ -106,10 +106,61 @@ T.frases.forEach((f, fi) => {
   });
 });
 
+// ---------- estilo 2 (manual/animacion.md): subtítulos por frase corta, palabras clave en amarillo ----------
+// Se activa si el video tiene subtitulos.json:
+//   { "estilo": 2,
+//     "grupos": { "4": ["Como festejar el embarazo", "de tu mujer", "sin haberla tocado."] },  // opcional, por frase
+//     "claves": { "1": ["River", "Sudamericana"], ... },     // 1 o 2 por grupo: se ponen amarillas cuando se dicen
+//     "ganchoHasta": 3.4 }                                    // opcional: hasta cuándo queda el texto del gancho
+// Sin "grupos" para una frase, se corta sola: hasta 4 palabras y ~20 letras, en la puntuación.
+const normal = (x) => x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "");
+const rutaSub = join(dir, "subtitulos.json");
+const SUB = existsSync(rutaSub) ? JSON.parse(readFileSync(rutaSub, "utf8")) : null;
+const ESTILO2 = !!SUB && Number(SUB.estilo ?? 2) === 2;
+const subtitulos = [];
+if (ESTILO2) {
+  const cortar = (palabras) => {
+    const salida = [];
+    let actual = [];
+    const largo = (ws) => ws.map((w) => w.texto).join(" ").length;
+    palabras.forEach((w, i) => {
+      const cierra = actual.length && /[,.:;!?…]["”]?$/.test(actual[actual.length - 1].texto);
+      const palabrita = actual.length >= 2 && PALABRITAS.has(minus(w.texto)) && i < palabras.length - 1;
+      if (actual.length && (actual.length >= 4 || largo([...actual, w]) > 20 || cierra || palabrita)) { salida.push(actual); actual = []; }
+      actual.push(w);
+    });
+    if (actual.length) salida.push(actual);
+    return salida;
+  };
+  T.frases.forEach((f, fi) => {
+    let gs;
+    const pedidos = SUB.grupos?.[String(f.n)];
+    if (pedidos) {
+      gs = [];
+      let k = 0;
+      for (const g of pedidos) {
+        const n = g.trim().split(/\s+/).length;
+        gs.push(f.palabras.slice(k, k + n));
+        k += n;
+      }
+      if (k !== f.palabras.length || gs.some((g) => !g.length)) throw new Error(`subtitulos.json: los grupos de la frase ${f.n} no suman sus ${f.palabras.length} palabras (suman ${k})`);
+    } else gs = cortar(f.palabras);
+    const claves = new Set((SUB.claves?.[String(f.n)] || []).map(normal));
+    const proxFrase = T.frases[fi + 1]?.desde ?? T.duracion;
+    gs.forEach((g, gi) => {
+      const desde = g[0].desde;
+      const sig = gs[gi + 1];
+      const hasta = sig ? sig[0].desde : Math.min(g[g.length - 1].hasta + 0.3, proxFrase - 0.02);
+      const spans = g.map((w) => `<span${claves.has(normal(w.texto)) ? ' class="clave"' : ""} data-t="${f2(w.desde)}">${esc(w.texto)}</span>`).join(" ");
+      subtitulos.push(`    <div class="frase" data-frase="${f.n}" data-desde="${f2(desde)}" data-hasta="${f2(hasta)}">${spans}</div>`);
+    });
+  });
+}
+
 const D = +(T.duracion).toFixed(2);
 const f1 = T.frases[0];
 // el texto del gancho queda la primera mitad de la primera frase (entre 2,5 y 5 s): después mandan las letras
-const ganchoHasta = Math.min(f1.hasta, Math.max(2.5, Math.min(5, f1.palabras[Math.floor(f1.palabras.length / 2)]?.desde ?? f1.hasta)));
+const ganchoHasta = SUB?.ganchoHasta ?? Math.min(f1.hasta, Math.max(2.5, Math.min(5, f1.palabras[Math.floor(f1.palabras.length / 2)]?.desde ?? f1.hasta)));
 const cta = T.frases.find((f) => f.cta);
 const ctaDesde = cta ? Math.max(0, cta.desde - 0.1) : null;
 const audio = T.audio ? basename(T.audio) : null;
@@ -119,7 +170,6 @@ if (audio && !existsSync(join(video, "assets", audio))) {
 }
 
 // ---------- sonidos (sonidos.json) ----------
-const normal = (x) => x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "");
 function momento(a, cual) {
   if (!a) return null;
   if (a.t !== undefined) return a.t;
@@ -175,7 +225,7 @@ if (existsSync(rutaS)) {
   }
 }
 
-const html = `<!doctype html>
+const html1 = `<!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -227,8 +277,73 @@ ${cta && ctaLineas.length ? `  <div id="cta" class="clip" data-start="${f2(ctaDe
 </html>
 `;
 
+// estilo 2: el 3D y la historieta van en #plano (el sacudón lo mueve entero); viñeta en CSS; subtítulos por frase
+const html2 = `<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>${esc(basename(dir))}</title>
+<!-- ARCHIVO GENERADO por herramientas/armar-video.mjs (estilo 2) desde tiempos.json (${T.fuente}) y subtitulos.json.
+     No editar a mano: las tomas van en escena.js; los tiempos, en tiempos.json; los cortes de los subtítulos, en subtitulos.json. -->
+<style>
+  html, body { margin: 0; background: #000; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Montserrat", "Archivo Black", sans-serif; }
+  #escena { position: absolute; inset: 0; overflow: hidden; z-index: 1; }
+  #plano { position: absolute; inset: 0; }
+  #gl { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+  #comic { position: absolute; inset: 0; z-index: 2; }
+  #vineta { position: absolute; inset: 0; z-index: 3; pointer-events: none;
+    background: radial-gradient(ellipse 80% 64% at 50% 44%, rgba(0,0,0,0) 62%, rgba(70,14,40,0.18) 84%, rgba(50,8,36,0.38) 100%); }
+  .fuente-carga { position: absolute; left: -9999px; font-family: "Archivo Black"; font-weight: 900; }
+  /* texto del gancho: arriba, dentro de la zona segura (de 120 a 780 px de ancho) */
+  #gancho { position: absolute; left: 90px; width: 720px; top: 240px; text-align: center; z-index: 40; pointer-events: none; text-wrap: balance; }
+  #gancho span { display: inline-block; font-weight: 900; font-size: 104px; line-height: 1.02; color: #ffd21a;
+    -webkit-text-stroke: 20px #0b0a0e; paint-order: stroke fill; text-shadow: 0 12px 0 #0b0a0e; letter-spacing: -0.02em; }
+  /* CTA de seguir: arriba, lejos de los botones de abajo a la derecha */
+  #cta { position: absolute; left: 120px; width: 660px; top: 260px; z-index: 41; pointer-events: none; text-wrap: balance; }
+  #cta .caja { text-align: center; }
+  #cta .l1 { display: inline-block; font-weight: 900; font-size: 84px; line-height: 1.02; color: #ffd21a;
+    -webkit-text-stroke: 16px #0b0a0e; paint-order: stroke fill; text-shadow: 0 9px 0 #0b0a0e; }
+  #cta .l2 { display: inline-block; margin-top: 18px; padding: 10px 20px 12px; border-radius: 14px; background: #0b0a0e; white-space: nowrap;
+    font-weight: 900; font-size: 34px; line-height: 1.1; color: #ffffff; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="video-${num}" data-start="0" data-duration="${D}" data-width="1080" data-height="1920" data-fps="30">
+  <div id="escena" class="clip" data-start="0" data-duration="${D}" data-track-index="1" data-track-kind="graphics" data-layout-allow-overflow>
+    <div id="plano">
+      <canvas id="gl" width="1080" height="1920"></canvas>
+      <div id="comic"></div>
+    </div>
+    <div id="vineta"></div>
+  </div>
+${ganchoTexto ? `  <div id="gancho" class="clip" data-start="0" data-duration="${f2(ganchoHasta)}" data-track-index="3"><span>${esc(ganchoTexto)}</span></div>\n` : ""}  <div id="subtitulos" class="clip" data-start="0" data-duration="${D}" data-track-index="2" data-track-kind="captions">
+${subtitulos.join("\n")}
+  </div>
+${cta && ctaLineas.length ? `  <div id="cta" class="clip" data-start="${f2(ctaDesde)}" data-duration="${f2(D - ctaDesde)}" data-track-index="4"><div class="caja">${ctaLineas.map((l, i) => `<div class="l${i + 1}">${esc(l)}</div>`).join("<br>")}</div></div>\n` : ""}${audio ? `  <audio id="voz" class="clip" data-start="0" data-duration="${D}" data-track-index="5" data-volume="${vol(1)}" src="assets/${audio}"></audio>\n` : ""}${sonidos.length ? sonidos.join("\n") + "\n" : ""}  <div class="fuente-carga" data-layout-ignore>0123 ¿CUÁL PESA MÁS? SEGUÍ</div>
+</div>
+<script src="motor/lib/gsap.min.js"></script>
+<script type="importmap">{ "imports": { "three": "./motor/lib/three.module.js" } }</script>
+<script type="module">
+  import { montarSubtitulos } from "./motor/letras.js";
+  import { iniciar } from "./escena.js";
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  montarSubtitulos(tl, document.getElementById("subtitulos"));
+  const gancho = document.querySelector("#gancho span");
+  if (gancho) tl.fromTo(gancho, { scale: 0.7, rotation: -4 }, { scale: 1, rotation: 0, duration: 0.25, ease: "back.out(2.4)", immediateRender: true }, 0);
+  const cta = document.querySelector("#cta .caja");
+  if (cta) tl.fromTo(cta, { scale: 0.6, y: -20 }, { scale: 1, y: 0, duration: 0.3, ease: "back.out(2)", immediateRender: false }, ${ctaDesde !== null ? f2(ctaDesde) : 0});
+  iniciar(tl);
+  window.__timelines["video-${num}"] = tl;
+</script>
+</body>
+</html>
+`;
+const html = ESTILO2 ? html2 : html1;
+
 // motor y tiempos
 execFileSync(process.execPath, [join(raiz, "motor", "herramientas", "copiar-motor.mjs"), video], { stdio: "inherit" });
 writeFileSync(join(video, "tiempos.js"), `// GENERADO por herramientas/armar-video.mjs desde tiempos.json (${T.fuente}). No editar a mano.\nexport default ${JSON.stringify({ fuente: T.fuente, duracion: T.duracion, frases: T.frases.map(({ n, texto, cta, desde, hasta, palabras }) => ({ n, texto, cta, desde, hasta, palabras })) })};\n`);
 writeFileSync(join(video, "index.html"), html);
-console.log(`Composición armada en ${video}: ${T.frases.length} frases, ${letras.length} grupos de letras, ${D} s${audio ? ", con voz" : ", sin voz"}, ${sonidos.length} sonidos.`);
+console.log(`Composición armada en ${video} (estilo ${ESTILO2 ? 2 : 1}): ${T.frases.length} frases, ${ESTILO2 ? subtitulos.length + " subtítulos" : letras.length + " grupos de letras"}, ${D} s${audio ? ", con voz" : ", sin voz"}, ${sonidos.length} sonidos.`);

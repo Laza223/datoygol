@@ -1,0 +1,4 @@
+{
+  "general": 1.26,
+  "nota": "Medido en video/renders/borrador.mp4: -16,0 LUFS integrados y pico real -3,8 dBTP con todo en 1. 1,26 = +2 dB, para quedar cerca de -14 LUFS en la mezcla de HyperFrames. El export final igual se normaliza a -14 LUFS."
+}
