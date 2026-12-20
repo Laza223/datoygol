@@ -1,0 +1,14 @@
+[
+  { "rotulo": "A - plano medio", "nuestro": { "imagen": "cuadros/final/at-0.5s.png" },
+    "referencia": { "video": "../../../investigacion/descargas/detras-del-balon/reel-sin-audio.mp4", "t": 0.0 }, "referenciaNombre": "Referencia - arranque 0,0 s" },
+  { "rotulo": "A - frente y espaldas", "nuestro": { "imagen": "cuadros/final/at-4.05s.png" },
+    "referencia": { "video": "../../../investigacion/descargas/detras-del-balon/reel-sin-audio.mp4", "t": 10.0 }, "referenciaNombre": "Referencia - la fila 10,0 s" },
+  { "rotulo": "B - plano medio", "nuestro": { "imagen": "cuadros/final/at-6.5s.png" },
+    "referencia": { "video": "../../../investigacion/descargas/detras-del-balon/reel-sin-audio.mp4", "t": 0.0 }, "referenciaNombre": "Referencia - arranque 0,0 s" },
+  { "rotulo": "B - frente y espaldas", "nuestro": { "imagen": "cuadros/final/at-10.05s.png" },
+    "referencia": { "video": "../../../investigacion/descargas/detras-del-balon/reel-sin-audio.mp4", "t": 18.6 }, "referenciaNombre": "Referencia - el trono 18,6 s" },
+  { "rotulo": "C - plano medio", "nuestro": { "imagen": "cuadros/final/at-12.5s.png" },
+    "referencia": { "video": "../../../investigacion/descargas/detras-del-balon/reel-sin-audio.mp4", "t": 0.0 }, "referenciaNombre": "Referencia - arranque 0,0 s" },
+  { "rotulo": "C - frente y espaldas", "nuestro": { "imagen": "cuadros/final/at-16.05s.png" },
+    "referencia": { "video": "../../../investigacion/descargas/detras-del-balon/reel-sin-audio.mp4", "t": 10.0 }, "referenciaNombre": "Referencia - la fila 10,0 s" }
+]

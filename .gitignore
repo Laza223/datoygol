@@ -30,3 +30,6 @@ videos/**/sonidos/manifest.json
 # (la copia del motor de cada video SÍ se versiona: cada video queda con el motor con que se hizo)
 videos/*/video/assets/
 .hyperframes/
+
+# hojas lado a lado con cuadros de otros canales: no se versionan
+**/comparacion-*.png
