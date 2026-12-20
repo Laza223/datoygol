@@ -7,7 +7,9 @@
     "motor:copiar": "node motor/herramientas/copiar-motor.mjs",
     "motor:comparar": "node motor/herramientas/comparar.mjs",
     "voz:tiempos": "node herramientas/tiempos-voz.mjs",
-    "video:armar": "node herramientas/armar-video.mjs"
+    "video:armar": "node herramientas/armar-video.mjs",
+    "video:borrador": "node herramientas/render.mjs borrador",
+    "video:final": "node herramientas/render.mjs final"
   },
   "keywords": [],
   "author": "",

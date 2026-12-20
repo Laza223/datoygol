@@ -228,6 +228,61 @@ export function crearMotor({ canvas, ancho = 1080, alto = 1920, fps = 30, muestr
   return { renderer, escena, camara, dibujar, revelado, ancho, alto, fps };
 }
 
+// ---------- motor liviano (estilo 2, manual/animacion.md) ----------
+// Sin sombras reales, sin revelado (brillo, desenfoques, desenfoque de movimiento) y pensado para
+// materiales planos (MeshBasicMaterial con el color ya pintado). Dibuja directo al canvas.
+// El look (viñeta, grano) va en CSS encima del canvas: no cuesta nada al render 3D.
+
+// Escala de render según el modo: la raíz de la composición dice su tamaño (data-width). En el borrador
+// (herramientas/render.mjs) vale 540 y todo está maquetado en 1080: dibujamos el 3D a la mitad.
+export function escalaDeRender(anchoDiseno = 1080) {
+  const raiz = document.querySelector("[data-composition-id]");
+  const w = Number(raiz?.dataset.width) || anchoDiseno;
+  const pedido = parseFloat(new URLSearchParams(location.search).get("escala"));
+  return Number.isFinite(pedido) ? pedido : Math.min(1, w / anchoDiseno);
+}
+
+export function crearMotorLiviano({ canvas, ancho = 1080, alto = 1920, fps = 30, escala = escalaDeRender(ancho), fondo = "#000000" }) {
+  const renderer = new THREE.WebGLRenderer({
+    canvas, antialias: true, preserveDrawingBuffer: true, powerPreference: "high-performance", alpha: false,
+  });
+  renderer.setPixelRatio(1);
+  // el buffer va a la escala del modo; el canvas sigue ocupando 1080x1920 en el maquetado
+  renderer.setSize(Math.round(ancho * escala), Math.round(alto * escala), false);
+  renderer.shadowMap.enabled = false;
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.NoToneMapping;
+  renderer.setClearColor(fondo);
+
+  const escena = new THREE.Scene();
+  const camara = new THREE.PerspectiveCamera(45, ancho / alto, 0.1, 2000);
+
+  function ponerCamara(cam, e) {
+    cam.position.copy(e.pos);
+    cam.up.set(Math.sin(e.giro || 0), Math.cos(e.giro || 0), 0);
+    cam.lookAt(e.mira);
+    cam.fov = e.fov;
+    cam.updateProjectionMatrix();
+    cam.updateMatrixWorld(true);
+  }
+
+  // Dibuja un cuadro con la cámara en el estado {pos, mira, fov, giro}.
+  function dibujar(t, camaraEn) {
+    ponerCamara(camara, camaraEn(t));
+    renderer.setRenderTarget(null);
+    renderer.render(escena, camara);
+  }
+
+  // De un punto del mundo a píxeles del maquetado (1080x1920), para pegarle efectos 2D encima.
+  const _p = new THREE.Vector3();
+  function aPantalla(v, cam = camara) {
+    _p.copy(v).project(cam);
+    return { x: (_p.x * 0.5 + 0.5) * ancho, y: (0.5 - _p.y * 0.5) * alto, delante: _p.z < 1 };
+  }
+
+  return { renderer, escena, camara, dibujar, ponerCamara, aPantalla, ancho, alto, fps, escala };
+}
+
 // Conecta una escena con HyperFrames. `construir` es async y devuelve `dibujarEn(t)`.
 export function montar(clave, construir) {
   window.__hf = window.__hf || {};

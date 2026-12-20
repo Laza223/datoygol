@@ -7,6 +7,7 @@
 
 import * as THREE from "three";
 import { ruido1 } from "./azar.js";
+import { dosTonos, ovalo } from "./plano.js";
 
 const LINEA = "#121014";
 
@@ -50,20 +51,36 @@ function texturaGajos() {
   return t;
 }
 
-export function crearPelota3D({ radio = 0.22 } = {}) {
+export function crearPelota3D({ radio = 0.22, plana = false } = {}) {
   const objeto = new THREE.Group();
-  const bola = new THREE.Mesh(
-    new THREE.SphereGeometry(radio, 40, 24),
-    new THREE.MeshStandardMaterial({ map: texturaGajos(), roughness: 0.45, metalness: 0 }),
-  );
-  bola.castShadow = true;
+  // plana (estilo 2): color pintado con dos tonos fijos, sin luces de verdad ni sombra real
+  const mat = plana
+    ? dosTonos(new THREE.MeshBasicMaterial({ map: texturaGajos(), fog: true }), { fuerza: 0.5, corte: -0.05, fuerzaBrillo: 0.35 })
+    : new THREE.MeshStandardMaterial({ map: texturaGajos(), roughness: 0.45, metalness: 0 });
+  const bola = new THREE.Mesh(new THREE.SphereGeometry(radio, plana ? 28 : 40, plana ? 18 : 24), mat);
+  bola.castShadow = !plana;
   const contorno = new THREE.Mesh(
     new THREE.SphereGeometry(radio * 1.07, 32, 18),
     new THREE.MeshBasicMaterial({ color: LINEA, side: THREE.BackSide }),
   );
   bola.add(contorno);
   objeto.add(bola);
-  return { objeto, bola, radio };
+  // sombra plana en el piso (va suelta en la escena: queda en el piso aunque la pelota vuele)
+  const sombra = plana ? ovalo({ ancho: radio * 3.2, largo: radio * 2.4 }) : null;
+  // pone la pelota en `pos` (y su sombra abajo, más chica y clara cuanto más alto vuela)
+  function ubicar(pos, giro = 0) {
+    objeto.position.copy(pos);
+    bola.rotation.set(0, 0, giro);
+    if (sombra) {
+      const alto = Math.max(0, pos.y - radio);
+      sombra.position.set(pos.x, 0.02, pos.z);
+      const k = 1 / (1 + alto * 0.9);
+      sombra.scale.setScalar(k);
+      sombra.material.opacity = k;
+      sombra.visible = objeto.visible;
+    }
+  }
+  return { objeto, bola, radio, sombra, ubicar };
 }
 
 // ---------- la narradora ----------

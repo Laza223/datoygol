@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "montserrat",
+        "createdAt": "2026-12-20T01:13:15.008Z",
+        "reason": "Tipografía de subtítulos del canal Dato y Gol, ya usada en Barbados; es letra de video, no de interfaz"
+      }
+    ]
+  }
+}

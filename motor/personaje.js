@@ -8,7 +8,10 @@
 //   p.actualizar(t, { vista: "perfil", cara: "sorpresa", ... }, camara);  // en cada cuadro
 //
 // Vistas: "frente", "perfil" (mira a la izquierda; `espejo: true` lo da vuelta) y "espalda".
-// Caras: "normal", "sorpresa", "sudor", "furia", "duda", "risa".
+// Caras: "normal", "sorpresa", "sudor" (gota), "furia", "duda", "risa", "desorbitados" (ojos que se salen,
+// grito) y "roja" (cara roja que sube como un termómetro, humo por las orejas). Se cambian de golpe.
+// Movimiento: nadie queda quieto (respira, se balancea, da saltitos si `habla`); aplastar/estirar, giro,
+// alzar y desliz se hacen en 3D sin redibujar. Poses listas: poseCorrida, posePatada, poseEstirada.
 // Extras (opciones): capucha (verdugo), camiseta.diseno "traje" (saco, camisa y corbata) con mangaLarga,
 // bufanda, termometro (en la boca) y taza (en la mano derecha, de frente).
 
@@ -127,9 +130,34 @@ function ojos(x, cx, cy, cara, mirar, sep, temblor, perfil) {
     }
     return;
   }
+  if (cara === "roja") cara = "furia"; // la cara roja tiene los ojos de la furia (el rojo va en la piel)
   for (const [ox, lado] of lista) {
     let rx = 33, ry = 42, pr = 15;
     if (cara === "sorpresa") { rx = 40; ry = 52; pr = 9; }
+    if (cara === "desorbitados") {
+      // ojos que se salen de la cara: enormes, pupila mínima y venitas rojas
+      rx = 60; ry = 74; pr = 8;
+      const oy = cy - 14;
+      curva(x, elipse(ox, oy, rx, ry, 16, temblor, 30 + lado));
+      rellenarYContornear(x, "#ffffff", 11);
+      x.save();
+      curva(x, elipse(ox, oy, rx - 4, ry - 4, 16, temblor, 30 + lado));
+      x.clip();
+      x.strokeStyle = "#e0303a"; x.lineWidth = 4; x.lineCap = "round";
+      for (let k = 0; k < 5; k++) {
+        const a = k * 1.25 + lado;
+        const r0 = ry - 2, r1 = ry * 0.45;
+        x.beginPath();
+        x.moveTo(ox + Math.cos(a) * r0, oy + Math.sin(a) * r0);
+        x.quadraticCurveTo(ox + Math.cos(a + 0.2) * (r0 + r1) / 2, oy + Math.sin(a + 0.2) * (r0 + r1) / 2, ox + Math.cos(a) * r1, oy + Math.sin(a) * r1);
+        x.stroke();
+      }
+      x.restore();
+      const mx = clamp(mirar[0], -1, 1) * 10, my = clamp(mirar[1], -1, 1) * 10;
+      x.fillStyle = LINEA;
+      x.beginPath(); x.arc(ox + mx, oy + my, pr, 0, Math.PI * 2); x.fill();
+      continue;
+    }
     if (cara === "furia") { ry = 30; pr = 12; }
     if (cara === "duda") { if (lado === -1) { rx = 28; ry = 32; } else { rx = 38; ry = 48; } pr = 12; }
     const oy = cy + (cara === "furia" ? 8 : 0);
@@ -164,10 +192,12 @@ function ojos(x, cx, cy, cara, mirar, sep, temblor, perfil) {
 }
 
 function cejas(x, cx, cy, cara, sep, perfil, temblor) {
+  if (cara === "roja") cara = "furia";
   const lista = perfil ? [[cx - 70, 0]] : [[cx - sep, -1], [cx + sep, 1]];
   for (const [ox, lado] of lista) {
     let y0 = cy - 62, inc = 0, arco = -6;
     if (cara === "sorpresa") { y0 = cy - 92; arco = -14; }
+    if (cara === "desorbitados") { y0 = cy - 108; arco = -20; }
     if (cara === "furia") { y0 = cy - 44; inc = 24; arco = 2; }
     if (cara === "sudor") { y0 = cy - 66; inc = -18; }
     if (cara === "duda") { if (lado === -1) { y0 = cy - 48; inc = 8; } else { y0 = cy - 92; arco = -12; } }
@@ -212,7 +242,14 @@ function boca(x, cx, cy, cara, temblor, perfil) {
     x.moveTo(bx - 36, by + 6);
     for (let i = 1; i <= 6; i++) x.lineTo(bx - 36 + i * 12, by + 6 + (i % 2 ? -7 : 7));
     x.stroke();
-  } else if (cara === "furia") {
+  } else if (cara === "desorbitados") {
+    // grito mudo: boca muy abierta, alta, con lengua
+    curva(x, elipse(bx, by + 22, 34, 50, 14, temblor, 62));
+    rellenarYContornear(x, "#4a1018", 10);
+    x.fillStyle = "#e8606a";
+    x.beginPath(); x.ellipse(bx, by + 52, 22, 14, 0, 0, Math.PI * 2); x.fill();
+    x.fillStyle = "#ffffff"; x.fillRect(bx - 22, by - 22, 44, 9);
+  } else if (cara === "furia" || cara === "roja") {
     x.beginPath();
     x.roundRect(bx - 46, by - 6, 92, 38, 10);
     rellenarYContornear(x, "#ffffff", 9);
@@ -263,7 +300,36 @@ function extrasCara(x, cx, cy, cara, t, perfil) {
       x.restore();
     });
   }
-  if (cara === "furia") {
+  if (cara === "desorbitados") {
+    // rayitas de susto alrededor de la cabeza
+    x.save();
+    x.strokeStyle = LINEA; x.lineWidth = 10; x.lineCap = "round";
+    const vib = Math.floor(t * 12) % 2 ? 6 : 0;
+    for (const [a, r0] of [[-2.5, 205], [-2.1, 215], [-1.0, 215], [-0.6, 205]]) {
+      if (perfil && a < -1.5) continue;
+      x.beginPath();
+      x.moveTo(cx + Math.cos(a) * (r0 + vib), cy + Math.sin(a) * (r0 + vib));
+      x.lineTo(cx + Math.cos(a) * (r0 + 50 + vib), cy + Math.sin(a) * (r0 + 50 + vib));
+      x.stroke();
+    }
+    x.restore();
+  }
+  if (cara === "roja") {
+    // humo por las orejas: bolitas blancas que suben y crecen
+    x.save();
+    for (const lado of perfil ? [1] : [-1, 1]) {
+      for (let i = 0; i < 3; i++) {
+        const f = (t * 1.6 + i / 3) % 1;
+        const ox = cx + lado * (perfil ? 60 : 178) + lado * f * 70, oy = cy + 10 - f * 150;
+        const r = 16 + f * 30;
+        x.globalAlpha = 1 - f * 0.7;
+        curva(x, elipse(ox, oy, r, r * 0.85, 10, () => 0, 0));
+        rellenarYContornear(x, "#f4f1f6", 7);
+      }
+    }
+    x.restore();
+  }
+  if (cara === "furia" || cara === "roja") {
     // vena
     x.save();
     x.translate(cx + 105, cy - 120);
@@ -422,17 +488,13 @@ function dibujar(x, o, e, t, temblor) {
   const espalda = vista === "espalda";
   const cara = e.cara || "normal";
   const piel = o.piel;
-  x.__piel = cara === "furia" ? "#c9505a" : piel;
+  x.__piel = cara === "furia" ? "#c9505a" : cara === "roja" ? "#e0382c" : piel;
   const pielCara = x.__piel;
   const cam = o.camiseta;
-  const salto = e.salto || 0;
 
   x.save();
-  // estirar y aplastar desde los pies
-  const sq = e.squash || 0;
-  x.translate(CX, PIE);
-  x.scale(1 + sq * 0.6, 1 - sq);
-  x.translate(-CX, -PIE - salto);
+  // aplastar/estirar (squash) y saltito (salto) ya no se dibujan acá: los hace el cartón en 3D
+  // (crearPersonaje), así no hay que redibujar el canvas en cada cuadro.
   if (e.inclinar) {
     x.translate(CX, PIE);
     x.rotate(e.inclinar);
@@ -674,6 +736,15 @@ function dibujar(x, o, e, t, temblor) {
   x.beginPath();
   x.ellipse(hx + 150, hy + 60, 120, 200, 0.2, 0, Math.PI * 2);
   x.fill();
+  if (cara === "roja") {
+    // el rojo sube desde el cuello como un termómetro
+    const g = x.createLinearGradient(0, hy + ry, 0, hy - ry);
+    g.addColorStop(0, "rgba(120,0,10,0.55)");
+    g.addColorStop(0.6, "rgba(180,10,20,0.15)");
+    g.addColorStop(1, "rgba(255,120,60,0.0)");
+    x.fillStyle = g;
+    x.fillRect(hx - 200, hy - ry - 10, 400, ry * 2 + 20);
+  }
   if (cara === "sudor") {
     const g = x.createLinearGradient(0, hy - ry, 0, hy - 40);
     g.addColorStop(0, "rgba(90,110,255,0.45)");
@@ -701,7 +772,7 @@ function dibujar(x, o, e, t, temblor) {
     ojos(x, hx, hy - 4, cara, e.mirar || [0, 0], 64, temblor, false);
   } else if (!espalda) {
     // cachetes
-    if (cara !== "furia") {
+    if (cara !== "furia" && cara !== "roja") {
       x.fillStyle = "rgba(255,90,90,0.22)";
       const cl = perfil ? [[hx - 60, hy + 70]] : [[hx - 105, hy + 68], [hx + 105, hy + 68]];
       for (const [px, py] of cl) { x.beginPath(); x.ellipse(px, py, 32, 20, 0, 0, Math.PI * 2); x.fill(); }
@@ -825,7 +896,160 @@ export function estadoEn(t, claves) {
   return e;
 }
 
+// ---------- poses (estado listo para `actualizar`) ----------
+// Todas son funciones puras del tiempo: el mismo t da la misma pose. Siguen los principios de
+// manual/animacion.md: amague antes de actuar, aplastar y estirar, rebote al frenar.
+
+const curvaSale = (k) => 1 - Math.pow(1 - k, 3); // power3.out
+const curvaEntra = (k) => k * k * k; // power3.in
+const tramoK = (a, b, x) => clamp((x - a) / (b - a));
+const mezclar = (a, b, k) => a + (b - a) * k;
+// rebote amortiguado (vale 1 en d = 0 y se apaga oscilando)
+export const resorte = (d, frec = 18, amort = 7) => (d < 0 ? 0 : Math.exp(-d * amort) * Math.cos(d * frec));
+
+// Corrida de perfil (mira a la izquierda). `pasos` por segundo; cada apoyo aplasta y cada vuelo estira.
+// Va "en dos" (15 dibujos por segundo), como la animación de recorte.
+export function poseCorrida(t, { pasos = 2.8, fase = 0, fuerza = 1 } = {}) {
+  const tq = Math.floor(t * 15) / 15;
+  const w = (tq * pasos + fase) * Math.PI;
+  const s = Math.sin(w);
+  const a = Math.abs(s);
+  return {
+    vista: "perfil",
+    piernas: {
+      cadera1: s * 0.75 * fuerza, cadera2: -s * 0.75 * fuerza,
+      rodilla1: 0.35 + Math.max(0, -s) * 1.35, rodilla2: 0.35 + Math.max(0, s) * 1.35,
+    },
+    brazos: [s * 0.9 * fuerza, s * 0.9 * fuerza],
+    codo: 0.8,
+    inclinar: -0.13,
+    salto: a * 26 * fuerza,
+    squash: (1 - a) * (1 - a) * 0.07 - a * 0.035,
+  };
+}
+
+// Patada de perfil: corrida → amague (pierna atrás, brazos abiertos, se agacha) → zapatazo (3 cuadros,
+// estira) → seguimiento (la pierna sigue de más y vuelve con rebote, saltito). `tGolpe` = el pie toca la pelota.
+export function posePatada(t, tGolpe, { amague = 0.36, corrida = {} } = {}) {
+  const d = t - tGolpe;
+  if (d < -amague) return poseCorrida(t, corrida);
+  const b = poseCorrida(tGolpe - amague, corrida);
+  const ATRAS = { cadera1: -1.15, rodilla1: 1.9, cadera2: 0.14, rodilla2: 0.3, brazos: [-2.0, -1.35], inclinar: 0.13, squash: 0.11 };
+  if (d < -0.07) {
+    const k = curvaSale(tramoK(-amague, -0.1, d));
+    return {
+      vista: "perfil", codo: mezclar(b.codo, 0.2, k),
+      piernas: {
+        cadera1: mezclar(b.piernas.cadera1, ATRAS.cadera1, k), rodilla1: mezclar(b.piernas.rodilla1, ATRAS.rodilla1, k),
+        cadera2: mezclar(b.piernas.cadera2, ATRAS.cadera2, k), rodilla2: mezclar(b.piernas.rodilla2, ATRAS.rodilla2, k),
+      },
+      brazos: [mezclar(b.brazos[0], ATRAS.brazos[0], k), mezclar(b.brazos[1], ATRAS.brazos[1], k)],
+      inclinar: mezclar(b.inclinar, ATRAS.inclinar, k),
+      salto: mezclar(b.salto, 0, k),
+      squash: mezclar(b.squash, ATRAS.squash, k),
+      vida: 0,
+    };
+  }
+  if (d < 0.02) {
+    const k = curvaEntra(tramoK(-0.07, 0.02, d));
+    return {
+      vista: "perfil", codo: 0.2,
+      piernas: { cadera1: mezclar(ATRAS.cadera1, 1.3, k), rodilla1: mezclar(ATRAS.rodilla1, 0.05, k), cadera2: 0.14, rodilla2: mezclar(0.3, 0.1, k) },
+      brazos: [mezclar(ATRAS.brazos[0], 0.9, k), mezclar(ATRAS.brazos[1], 1.3, k)],
+      inclinar: mezclar(ATRAS.inclinar, -0.09, k),
+      squash: mezclar(ATRAS.squash, -0.15, k),
+      vida: 0,
+    };
+  }
+  const k = d - 0.02;
+  // la pierna sube de más (1.3 → 1.6) y baja con rebote hasta apoyar
+  const sube = k < 0.08 ? mezclar(1.3, 1.6, curvaSale(k / 0.08)) : mezclar(0.25, 1.6, Math.exp(-(k - 0.08) * 3.4));
+  const e = Math.exp(-k * 3);
+  return {
+    vista: "perfil", codo: mezclar(0.5, 0.2, e),
+    piernas: { cadera1: sube, rodilla1: mezclar(0.3, 0.05, e), cadera2: mezclar(0.05, 0.14, e), rodilla2: mezclar(0.15, 0.1, e) },
+    brazos: [mezclar(0.25, 0.9, e) + 0.12 * resorte(k, 14, 5), mezclar(0.2, 1.3, e)],
+    inclinar: mezclar(-0.03, -0.09, e),
+    salto: k < 0.34 ? Math.sin((k / 0.34) * Math.PI) * 34 : 0,
+    squash: -0.15 * resorte(k, 22, 7) + (k > 0.32 && k < 0.5 ? 0.06 * Math.sin(((k - 0.32) / 0.18) * Math.PI) : 0),
+    vida: clamp((k - 0.5) * 2),
+  };
+}
+
+// El arquero que se tira, de frente a cámara. `lado` -1: a la izquierda de la pantalla, 1: a la derecha.
+// Atento → se agacha (amague) → vuela estirado → cae, aplasta y rebota → queda tirado.
+// `piso` = altura de la cadera cuando queda acostado (m, relativa a la cadera parado).
+export function poseEstirada(t, tSalto, { lado = -1, vuelo = 0.42, largo = 1.9, alto = 0.55, piso = -0.66 } = {}) {
+  const d = t - tSalto;
+  const g = -lado; // giro positivo = la cabeza va a la izquierda
+  const ATENTO = { vista: "frente", brazos: [0.55, 0.55], abrir: 0.12, codo: 0.55 };
+  if (d < -0.2) return { ...ATENTO, habla: true };
+  if (d < 0) {
+    const k = curvaSale(tramoK(-0.2, 0, d));
+    return { ...ATENTO, brazos: [mezclar(0.55, 0.2, k), mezclar(0.55, 0.2, k)], abrir: 0.12 + 0.08 * k, squash: 0.17 * k, giro: -g * 0.06 * k, vida: 0 };
+  }
+  // brazos estirados hacia donde se tira (en el dibujo, "arriba")
+  const BRAZOS = [2.75, 3.0];
+  if (d < vuelo) {
+    const k = tramoK(0, vuelo, d);
+    const kg = curvaSale(Math.min(1, k * 1.5));
+    return {
+      vista: "frente", brazos: [mezclar(0.2, BRAZOS[0], kg), mezclar(0.2, BRAZOS[1], kg)], codo: 0, abrir: -0.02,
+      piernas: { cadera1: -0.02, rodilla1: 0, cadera2: 0.1, rodilla2: mezclar(0, 0.7, kg) },
+      giro: g * mezclar(0.06, 1.42, kg),
+      alzar: Math.sin(k * Math.PI) * alto + piso * Math.pow(k, 1.8),
+      desliz: lado * largo * curvaSale(k),
+      squash: mezclar(0.17, -0.13, Math.min(1, k * 3)),
+      vida: 0,
+    };
+  }
+  const k = d - vuelo;
+  const pique = k < 0.3 ? Math.sin((k / 0.3) * Math.PI) * 0.16 : 0;
+  return {
+    vista: "frente", brazos: [BRAZOS[0] + 0.15 * resorte(k, 15, 6), BRAZOS[1]], codo: 0.1 * (1 - Math.exp(-k * 4)), abrir: -0.02,
+    // ya en el piso, la pierna patalea de a ratos (a 12 por segundo, de recorte): nunca queda muerto
+    piernas: { cadera1: -0.02, rodilla1: 0, cadera2: 0.1 + 0.2 * resorte(k, 12, 5) + (k > 0.5 ? 0.22 * Math.max(0, Math.sin(Math.floor(t * 12) / 12 * 9)) : 0), rodilla2: 0.7 },
+    giro: g * (1.42 + 0.07 * resorte(k, 16, 6)),
+    alzar: piso + pique,
+    desliz: lado * (largo + 0.3 * curvaSale(Math.min(1, k / 0.45))),
+    squash: -0.17 * resorte(k, 20, 7),
+    vida: k > 0.6 ? 0.6 : 0,
+  };
+}
+
 // ---------- el personaje en el mundo ----------
+//
+// El cartón cuelga de dos grupos: `frente` (gira en vertical para mirar a cámara) y `pivote` (a la altura
+// de la cadera: inclina el cartón en su plano y lo corre de costado; así se tira el arquero).
+// Estos campos del estado se resuelven en 3D, sin redibujar el canvas (no cuestan nada):
+//   squash  (+ aplasta, − estira; desde los pies)     salto  (unidades del dibujo: 960 = el alto)
+//   giro    (radianes, en el plano del cartón, alrededor de la cadera; + = la cabeza a la izquierda)
+//   alzar   (metros, sube o baja la cadera)            desliz (metros, de costado en el plano del cartón)
+//   vida    (0 a 1.5, por defecto 1): respiración, balanceo y saltito de recorte, siempre andando.
+//   habla   (true): el saltito se marca (cuando dice algo o reacciona).
+//   espejo, sinSombra (como antes)
+// Lo demás (vista, cara, brazos, piernas, inclinar...) se dibuja en el canvas, 12 veces por segundo o
+// cuando cambia.
+
+const CAMPOS_3D = new Set(["squash", "salto", "giro", "alzar", "desliz", "vida", "habla", "espejo", "sinSombra"]);
+
+// Nadie queda congelado: respira, se balancea y (si habla o reacciona) da saltitos. A 12 por segundo.
+function vidaEn(t, e, sal) {
+  const k = e.vida ?? 1;
+  if (k <= 0) return { sq: 0, giro: 0, alzar: 0 };
+  const tq = Math.floor(t * 12) / 12;
+  const f = hash(sal, 7) * 6.28;
+  let sq = Math.sin(tq * 2 * Math.PI * 0.9 + f) * 0.016 * k;
+  const giro = Math.sin(tq * 2 * Math.PI * 0.55 + f * 1.3) * 0.028 * k;
+  let alzar = 0;
+  if (e.habla) {
+    const u = (tq * 2.4 + f) % 1;
+    const b = Math.sin(u * Math.PI);
+    alzar += b * 0.045 * k;
+    sq += (u < 0.15 ? 0.035 : -0.015 * b) * k;
+  }
+  return { sq, giro, alzar };
+}
 
 export function crearPersonaje(opciones = {}) {
   const o = {
@@ -840,6 +1064,8 @@ export function crearPersonaje(opciones = {}) {
     alto: 1.8,
     res: 1024,
     sal: 1,
+    // borde de luz cálida (como el sol de atardecer de costado): lado de la luz en pantalla, fuerza y color
+    borde: { lado: [-0.75, 0.66], fuerza: 0.7, color: "#ffc480" },
     ...opciones,
   };
   const pxAlto = o.res;
@@ -861,59 +1087,123 @@ export function crearPersonaje(opciones = {}) {
   const mat = new THREE.MeshBasicMaterial({
     map: tex, transparent: true, alphaTest: 0.04, side: THREE.DoubleSide, fog: true,
   });
+  // borde de luz cálida: un pixel del dibujo se ilumina si, yendo hacia la luz, el contorno negro está
+  // a entre 13 y 23 unidades (o sea: justo adentro del contorno, del lado de la luz). Dos lecturas de
+  // textura por pixel; nada de luces de verdad.
+  const borde = {
+    uBordeA: { value: new THREE.Vector2() }, uBordeB: { value: new THREE.Vector2() },
+    uBordeColor: { value: new THREE.Color(o.borde?.color || "#ffc480") }, uBordeFuerza: { value: o.borde ? o.borde.fuerza ?? 0.7 : 0 },
+  };
+  mat.onBeforeCompile = (sh) => {
+    Object.assign(sh.uniforms, borde);
+    sh.fragmentShader = sh.fragmentShader
+      .replace("#include <common>", "#include <common>\nuniform vec2 uBordeA; uniform vec2 uBordeB; uniform vec3 uBordeColor; uniform float uBordeFuerza;")
+      .replace("#include <opaque_fragment>", `#ifdef USE_MAP
+        {
+          float aA = texture2D(map, vMapUv + uBordeA).a;
+          float aB = texture2D(map, vMapUv + uBordeB).a;
+          float b = step(0.5, aA) * (1.0 - smoothstep(0.2, 0.8, aB)) * uBordeFuerza;
+          vec3 pantalla = 1.0 - (1.0 - outgoingLight) * (1.0 - uBordeColor);
+          outgoingLight = mix(outgoingLight, pantalla, b);
+        }
+        #endif
+        #include <opaque_fragment>`);
+  };
   const carton = new THREE.Mesh(geo, mat);
-  carton.castShadow = true;
-  carton.customDepthMaterial = new THREE.MeshDepthMaterial({
-    depthPacking: THREE.RGBADepthPacking, map: tex, alphaTest: 0.5,
-  });
+  const caderaM = o.alto * 0.5;
+  const frente = new THREE.Group(); // mira a cámara
+  const pivote = new THREE.Group(); // cadera: giro y desliz
+  pivote.position.y = caderaM;
+  carton.position.y = -caderaM;
+  pivote.add(carton);
+  frente.add(pivote);
   const objeto = new THREE.Group();
-  objeto.add(carton);
+  objeto.add(frente);
 
-  // sombra de contacto: una mancha suave en el piso
+  // sombra: un óvalo oscuro y plano en el piso (violeta oscuro, no negro: va con el atardecer)
   const cs = document.createElement("canvas");
-  cs.width = cs.height = 64;
+  cs.width = 128; cs.height = 64;
   const xs = cs.getContext("2d");
-  const g = xs.createRadialGradient(32, 32, 2, 32, 32, 30);
-  g.addColorStop(0, "rgba(0,0,0,0.55)");
-  g.addColorStop(1, "rgba(0,0,0,0)");
+  const g = xs.createRadialGradient(64, 32, 4, 64, 32, 31);
+  g.addColorStop(0, "rgba(34,10,46,0.62)");
+  g.addColorStop(0.7, "rgba(34,10,46,0.5)");
+  g.addColorStop(1, "rgba(34,10,46,0)");
   xs.fillStyle = g;
+  xs.setTransform(2, 0, 0, 1, 0, 0);
   xs.fillRect(0, 0, 64, 64);
-  const sombra = new THREE.Mesh(
-    new THREE.PlaneGeometry(o.alto * 0.62, o.alto * 0.3),
-    new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(cs), transparent: true, depthWrite: false }),
-  );
+  const sombraMat = new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(cs), transparent: true, depthWrite: false });
+  const sombra = new THREE.Mesh(new THREE.PlaneGeometry(o.alto * 0.62, o.alto * 0.24), sombraMat);
   sombra.rotation.x = -Math.PI / 2;
   sombra.position.y = 0.02;
   sombra.renderOrder = 1;
-  objeto.add(sombra);
+  frente.add(sombra);
 
   let ultimaClave = "";
   const _v = new THREE.Vector3();
+  const metro = o.alto / 960; // metros por unidad del dibujo
 
   function actualizar(t, e, camara, tinte) {
     const boil = Math.floor(t * 12);
     const temblor = (i, s) => ruido1(i * 0.37 + boil * 1.71, s * 13 + o.sal * 101) * 2.4;
-    const clave = JSON.stringify([e, boil]);
+    const dibujo = {};
+    for (const k in e) if (!CAMPOS_3D.has(k)) dibujo[k] = e[k];
+    const clave = JSON.stringify([dibujo, boil]);
     if (clave !== ultimaClave) {
       ultimaClave = clave;
       x.setTransform(1, 0, 0, 1, 0, 0);
       x.clearRect(0, 0, pxAncho, pxAlto);
       x.setTransform(pxAlto / H, 0, 0, pxAlto / H, 0, 0);
-      dibujar(x, o, e, t, temblor);
+      dibujar(x, o, dibujo, t, temblor);
       tex.needsUpdate = true;
     }
     // mira a cámara girando solo en vertical (recorte de cartón)
     if (camara) {
       objeto.getWorldPosition(_v);
       const ang = Math.atan2(camara.position.x - _v.x, camara.position.z - _v.z);
-      carton.rotation.y = ang - (objeto.rotation.y || 0);
+      frente.rotation.y = ang - (objeto.rotation.y || 0);
     }
-    carton.scale.x = e.espejo ? -1 : 1;
+    const v = vidaEn(t, e, o.sal);
+    const sq = (e.squash || 0) + v.sq;
+    const giro = e.giro || 0;
+    const alzar = (e.alzar || 0) + v.alzar + (e.salto || 0) * metro;
+    pivote.rotation.z = giro;
+    pivote.position.set(e.desliz || 0, caderaM + alzar, 0);
+    carton.rotation.z = v.giro; // el balanceo es sobre los pies
+    const espejo = e.espejo ? -1 : 1;
+    carton.scale.set(espejo * (1 + sq * 0.6), 1 - sq, 1);
+    // borde de luz: la dirección de la luz pasada al dibujo (contando el espejo y el giro del cartón)
+    const [lx, ly] = o.borde?.lado || [-0.75, 0.66];
+    const gg = -(giro + v.giro);
+    const dx = (lx * Math.cos(gg) - ly * Math.sin(gg)) * espejo, dy = lx * Math.sin(gg) + ly * Math.cos(gg);
+    borde.uBordeA.value.set((dx * 13) / W, (dy * 13) / H);
+    borde.uBordeB.value.set((dx * 23) / W, (dy * 23) / H);
+    // sombra: debajo del cuerpo, más larga si está acostado y más chica y clara si está en el aire
+    const aire = Math.max(0, alzar);
+    sombra.position.x = e.desliz || 0;
+    const acostado = Math.abs(Math.sin(giro));
+    const achica = 1 / (1 + aire * 1.3);
+    sombra.scale.set((1 + acostado * 1.5) * achica, achica, 1);
+    sombraMat.opacity = achica;
     if (tinte) mat.color.copy(tinte);
     sombra.visible = !e.sinSombra;
   }
 
-  return { objeto, carton, actualizar, opciones: o, material: mat };
+  // cambiar el borde de luz para una toma (lado de la luz en pantalla, fuerza, color)
+  function ponerBorde({ lado, fuerza, color } = {}) {
+    o.borde = { ...(o.borde || {}), ...(lado ? { lado } : {}), ...(fuerza != null ? { fuerza } : {}), ...(color ? { color } : {}) };
+    if (fuerza != null) borde.uBordeFuerza.value = fuerza;
+    if (color) borde.uBordeColor.value.set(color);
+  }
+
+  // un punto del dibujo (unidades 760x1100, pies en y = 1080; la cara está en (380, 300)) en el mundo,
+  // tal como quedó en el último `actualizar` (sirve para pegarle efectos 2D o tirarle la pelota a la cabeza)
+  function punto(ux = CX, uy = 300, destino = new THREE.Vector3()) {
+    objeto.updateMatrixWorld(true);
+    destino.set(((ux - CX) / W) * anchoCarton, ((PIE - uy) / H) * altoCarton, 0);
+    return carton.localToWorld(destino);
+  }
+
+  return { objeto, carton, actualizar, ponerBorde, punto, opciones: o, material: mat };
 }
 
 // ---------- hinchada: atlas de muchos hinchas chiquitos ----------

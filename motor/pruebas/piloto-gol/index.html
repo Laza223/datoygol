@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>piloto-gol</title>
+<!-- Piloto del estilo 2 (manual/animacion.md). La escena va en escena.js; el motor es una copia de motor/
+     (node motor/herramientas/copiar-motor.mjs motor/pruebas/piloto-gol). Audio: node preparar.mjs -->
+<style>
+  html, body { margin: 0; background: #000; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Montserrat", "Archivo Black", sans-serif; }
+  #escena { position: absolute; inset: 0; overflow: hidden; z-index: 1; }
+  #plano { position: absolute; inset: 0; }
+  #gl { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+  #comic { position: absolute; inset: 0; z-index: 2; }
+  /* look: viñeta violeta cálida en CSS encima del 3D (no toca el render 3D). El grano se probó y se sacó:
+     sumaba ~13 % de tiempo al final y duplicaba el peso del mp4 (53 MB contra 23 MB en 5 s). */
+  #vineta { position: absolute; inset: 0; z-index: 3; pointer-events: none;
+    background: radial-gradient(ellipse 80% 64% at 50% 44%, rgba(0,0,0,0) 62%, rgba(70,14,40,0.18) 84%, rgba(50,8,36,0.38) 100%); }
+  .fuente-carga { position: absolute; left: -9999px; font-family: "Archivo Black"; font-weight: 900; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="piloto-gol" data-start="0" data-duration="5.28" data-width="1080" data-height="1920" data-fps="30">
+  <div id="escena" class="clip" data-start="0" data-duration="5.28" data-track-index="1" data-track-kind="graphics" data-layout-allow-overflow>
+    <div id="plano">
+      <canvas id="gl" width="1080" height="1920"></canvas>
+      <div id="comic"></div>
+    </div>
+    <div id="vineta"></div>
+  </div>
+  <div id="subtitulos" class="clip" data-start="0" data-duration="5.28" data-track-index="2" data-track-kind="captions">
+    <div class="frase" data-desde="0.00" data-hasta="0.73"><span data-t="0.00">Su</span> <span class="clave" data-t="0.18">defensor</span></div>
+    <div class="frase" data-desde="0.73" data-hasta="1.83"><span data-t="0.73">le</span> <span class="clave" data-t="0.91">rompe</span> <span data-t="1.28">el</span> <span data-t="1.46">arco</span></div>
+    <div class="frase" data-desde="1.83" data-hasta="3.40"><span data-t="1.83">a</span> <span data-t="2.01">su</span> <span class="clave" data-t="2.19">propio</span> <span class="clave" data-t="2.56">arquero.</span></div>
+    <div class="frase" data-desde="3.50" data-hasta="4.12"><span data-t="3.50">Sí,</span></div>
+    <div class="frase" data-desde="4.12" data-hasta="5.28"><span class="clave" data-t="4.12">gol</span> <span data-t="4.38">en</span> <span class="clave" data-t="4.64">contra.</span></div>
+  </div>
+  <audio id="voz" class="clip" data-start="0" data-duration="5.28" data-track-index="5" data-volume="0.77" src="assets/voz.mp3"></audio>
+  <audio id="sfx-estadio" class="clip" data-start="0" data-duration="5.28" data-track-index="10" data-volume="0.27" data-fade-out="0.2" src="assets/sonidos/estadio-ambiente.mp3"></audio>
+  <audio id="sfx-patada" class="clip" data-start="0.96" data-duration="0.42" data-track-index="14" data-volume="0.75" src="assets/sonidos/patada.wav"></audio>
+  <audio id="sfx-vuela" class="clip" data-start="0.99" data-duration="0.44" data-track-index="15" data-volume="0.40" src="assets/sonidos/corte.wav"></audio>
+  <audio id="sfx-red" class="clip" data-start="1.65" data-duration="0.40" data-track-index="14" data-volume="0.65" src="assets/sonidos/red.wav"></audio>
+  <audio id="sfx-gol" class="clip" data-start="1.67" data-duration="1.80" data-track-index="11" data-volume="0.12" data-fade-out="0.4" src="assets/sonidos/estadio-gol.mp3"></audio>
+  <audio id="sfx-cae" class="clip" data-start="2.40" data-duration="0.40" data-track-index="14" data-volume="0.60" src="assets/sonidos/red-2.wav"></audio>
+  <audio id="sfx-puno" class="clip" data-start="2.62" data-duration="0.18" data-track-index="16" data-volume="0.5" src="assets/sonidos/red-2.wav"></audio>
+  <audio id="sfx-puno-2" class="clip" data-start="2.80" data-duration="0.18" data-track-index="18" data-volume="0.45" src="assets/sonidos/patada.wav"></audio>
+  <audio id="sfx-puno-3" class="clip" data-start="2.98" data-duration="0.30" data-track-index="16" data-volume="0.5" src="assets/sonidos/red-2.wav"></audio>
+  <audio id="sfx-corte" class="clip" data-start="3.40" data-duration="0.44" data-track-index="15" data-volume="0.30" src="assets/sonidos/corte-2.wav"></audio>
+  <audio id="sfx-bonk" class="clip" data-start="3.70" data-duration="0.29" data-track-index="14" data-volume="0.70" src="assets/sonidos/golpe-baul.wav"></audio>
+  <audio id="sfx-susto" class="clip" data-start="3.74" data-duration="0.85" data-track-index="16" data-volume="0.35" src="assets/sonidos/grito-sorpresa.wav"></audio>
+  <audio id="sfx-susto-2" class="clip" data-start="4.66" data-duration="0.62" data-track-index="17" data-volume="0.35" data-fade-out="0.2" src="assets/sonidos/grito-sorpresa.wav"></audio>
+  <div class="fuente-carga" data-layout-ignore>SÍ GOL EN CONTRA</div>
+</div>
+<script src="motor/lib/gsap.min.js"></script>
+<script type="importmap">{ "imports": { "three": "./motor/lib/three.module.js" } }</script>
+<script type="module">
+  import { montarSubtitulos } from "./motor/letras.js";
+  import { iniciar } from "./escena.js";
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  montarSubtitulos(tl, document.getElementById("subtitulos"));
+  iniciar(tl);
+  window.__timelines["piloto-gol"] = tl;
+</script>
+</body>
+</html>

@@ -45,7 +45,7 @@
 
 ## Subtítulos
 
-- **Lugar:** franja inferior segura, con el centro del texto entre los 1.380 y 1.520 px de alto (en 1080×1920). A los costados, dentro de 120 a 780 px de ancho, lejos de los botones de la derecha. Nunca sobre una cara: si la toma lo exige, se corre el encuadre, no el subtítulo.
+- **Lugar:** franja inferior segura. Una línea va centrada en ~1.340 px de alto (en 1080×1920); dos líneas, en ~1.300 y ~1.400. **Tope duro: la última línea no baja de 1.450**, porque desde ~1.500 Instagram pone el texto de la publicación y el nombre. Los personajes se encuadran con los pies por encima de ~1.250. A los costados, dentro de 120 a 780 px de ancho, lejos de los botones de la derecha. Nunca sobre una cara: si la toma lo exige, se corre el encuadre, no el subtítulo.
 - **Corte y estilo:** por frase corta (2 a 5 palabras), no palabra por palabra gigante. Letra blanca, gruesa, con borde negro.
 - **Palabras clave:** 1 o 2 por frase en amarillo (`#ffd21a`), algo más grandes, con un pequeño rebote al entrar.
 

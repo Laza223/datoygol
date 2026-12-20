@@ -374,7 +374,8 @@ export function cementoGastado(sal = 0) {
 }
 
 // Nube de dibujo: bolas superpuestas con base plana, clara arriba y violeta abajo.
-export function nube(sal = 0) {
+// `colores` = [arriba, medio, abajo] (por defecto la nube rosa-violeta de siempre).
+export function nube(sal = 0, colores = ["#fff6ee", "#f3d6e6", "#a17ac4"]) {
   const W = 512, H = 256;
   const { c, x } = lienzo(W, H);
   const r = semilla(170 + sal);
@@ -394,9 +395,9 @@ export function nube(sal = 0) {
   forma();
   x.clip();
   const g = x.createLinearGradient(0, 30, 0, H - 38);
-  g.addColorStop(0, "#fff6ee");
-  g.addColorStop(0.55, "#f3d6e6");
-  g.addColorStop(1, "#a17ac4");
+  g.addColorStop(0, colores[0]);
+  g.addColorStop(0.55, colores[1]);
+  g.addColorStop(1, colores[2]);
   x.fillStyle = g;
   x.fillRect(0, 0, W, H);
   // sombra suave abajo de cada bola

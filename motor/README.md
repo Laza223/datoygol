@@ -6,6 +6,22 @@ Cada video usa las mismas piezas; solo cambian la historia, el lugar y el elenco
 Todo se mueve con el reloj de HyperFrames (el segundo `t` que pide cada cuadro). No hay animaciones
 sueltas ni azar sin semilla: el mismo cuadro sale siempre igual, aunque se dibuje fuera de orden.
 
+## Estilo 2 (liviano y expresivo) — desde 2026-12-19
+
+Manda `manual/animacion.md`. Las piezas nuevas (el piloto completo está en `pruebas/piloto-gol/`):
+
+| Archivo | Qué hace | Cómo se usa |
+|---|---|---|
+| `nucleo.js` → `crearMotorLiviano` | Render directo al canvas, sin sombras reales ni revelado. Dibuja el 3D a la escala del modo (540x960 en borrador). `aPantalla(punto)` pasa un punto 3D a píxeles 1080x1920 para pegarle efectos 2D. | `crearMotorLiviano({ canvas })` → `escena`, `camara`, `ponerCamara`, `dibujar(t, camaraEn)`, `aPantalla` |
+| `plano.js` | Materiales planos: `plano()` (MeshBasic con niebla), `dosTonos()` (luz/sombra fija tipo dibujo animado), `contorno()` (borde negro), `ovalo()` (sombra plana en el piso), `SOL` y `bordeDesdeSol(camara)`. | Ver el archivo. |
+| `lugar/cancha.js` | Escenario base liviano: cielo en degradé de atardecer, niebla de color, sol, nubes, cerros y palmeras recortados, pasto pintado con líneas, arco con red que se infla, carteles y tribunas con hinchada que salta. | `crearCanchaLiviana(escena)` → `arco.golpe(k, z, y)`, `actualizar(t, camara)`. Arco en x = 0, cancha hacia +x. |
+| `personaje.js` (agregado) | Nadie quieto (respira, se balancea, saltito si `habla`), aplastar/estirar, `giro`/`alzar`/`desliz` en 3D sin redibujar, borde de luz cálida, caras `desorbitados` y `roja`. Poses: `poseCorrida`, `posePatada` (amague → zapatazo → seguimiento), `poseEstirada` (el arquero que se tira). `punto(x, y)` da un punto del dibujo en el mundo. | `p.ponerBorde(bordeDesdeSol(camara))` en cada cuadro. |
+| `pelota.js` | `crearPelota3D({ plana: true })`: dos tonos y sombra plana; `ubicar(pos, giro)`. | |
+| `2d/comic.js` | Historieta encima del 3D, en la línea de tiempo: `destello`, `impacto`, `sacudon`, `lineasVelocidad`, `lineasFoco`, `polvo`. | Ver el encabezado del archivo. |
+| `letras.js` → `montarSubtitulos` | Subtítulos por frase en la franja de abajo (centro 1.380–1.520 px, ancho 120–780), palabras clave en amarillo con rebote. | Frases en el HTML con `data-desde/data-hasta` y `data-t` por palabra. |
+
+Render: `pnpm run video:borrador <carpeta>` (540x960, 30 fps) y `pnpm run video:final <carpeta>` (1080x1920, 30 fps). Aceptan `--start/--end`, `--browser-gpu`, `--workers`, `-o`. Ver `herramientas/render.mjs`.
+
 ## Las piezas
 
 | Archivo | Qué hace | Cómo se usa |
