@@ -6,6 +6,8 @@
 // Uso:
 //   node herramientas/exportar.cjs --escena <carpeta> -o salida.mp4 [--inicio s] [--fin s]
 //        [--voz voz.mp3] [--sfx sonidos.json] [--lufs -14]
+//   Sin --voz ni --sfx, el audio se arma con los <audio class="clip"> de la escena (inicio, duración, volumen,
+//   data-media-start y fundidos), igual que HyperFrames.
 //   node herramientas/exportar.cjs --inspeccionar sonidos.json   (solo muestra cómo quedan los sonidos, no renderiza)
 // --sfx acepta el sonidos.json de los videos (anclado a palabras de tiempos.json, con fundidos; ver
 // herramientas/lib/sonidos-export.cjs) o el simple [{ "archivo", "inicioSeg", "volumen" }]. Rutas relativas al json.
@@ -45,8 +47,10 @@ function buscarChrome() {
   throw new Error('No encontré el Chrome de HyperFrames. Corré una vez: pnpm exec hyperframes render ...');
 }
 
-function mezclaAudio(a, inicio, dur) {
+function mezclaAudio(a, inicio, dur, audiosHtml = []) {
   const cues = [];
+  // sin --voz ni --sfx: el audio sale de las etiquetas <audio class="clip"> de la escena, como en HyperFrames
+  if (!a.voz && !a.sfx) cues.push(...audiosHtml);
   let general = 1;
   if (a.sfx) {
     const r = resolverSonidos(a.sfx);
@@ -118,7 +122,13 @@ function mezclaAudio(a, inicio, dur) {
     });
     await p.addScriptTag({ content: fs.readFileSync(path.join(__dirname, 'lib', 'capas-dom.js'), 'utf8') });
     const inicio = parseFloat(a.inicio ?? 0), fin = parseFloat(a.fin ?? durEscena);
-    const nCuadros = Math.round((fin - inicio) * FPS);
+    const nCuadros = Math.ceil((fin - inicio) * FPS - 1e-6); // como HyperFrames: 5,28 s = 159 cuadros
+    const audiosHtml = (await p.evaluate(() => [...document.querySelectorAll('audio.clip[src]')].map((e) => ({
+      id: e.id, src: e.getAttribute('src'), desde: parseFloat(e.dataset.start) || 0, dura: parseFloat(e.dataset.duration),
+      vol: e.dataset.volume !== undefined ? parseFloat(e.dataset.volume) : 1, media: parseFloat(e.dataset.mediaStart) || 0,
+      fadeIn: parseFloat(e.dataset.fadeIn) || 0, fadeOut: parseFloat(e.dataset.fadeOut) || 0,
+    })))).map((c) => ({ ...c, archivo: path.resolve(a.escena, decodeURIComponent(c.src)), dura: Number.isFinite(c.dura) ? c.dura : null }))
+      .filter((c) => fs.existsSync(c.archivo) || (console.warn(`audio que falta: ${c.src}`), false));
     console.log(`Exportando ${a.escena} · ${inicio}-${fin} s · ${nCuadros} cuadros`);
 
     await p.evaluate(async ({ inicio, nCuadros, FPS, W, H }) => {
@@ -139,7 +149,7 @@ function mezclaAudio(a, inicio, dur) {
         const t = inicio + i / FPS;
         tl.seek(t, false);
         window.dispatchEvent(new CustomEvent('hf-seek', { detail: { time: t } }));
-        window.__dibujarCapas(ctx, t);
+        await window.__dibujarCapas(ctx, t);
         const vf = new VideoFrame(lienzo, { timestamp: Math.round(i * 1e6 / FPS), duration: Math.round(1e6 / FPS) });
         enc.encode(vf, { keyFrame: i % FPS === 0 }); vf.close();
         while (enc.encodeQueueSize > 4) await new Promise(r => setTimeout(r, 0));
@@ -152,7 +162,7 @@ function mezclaAudio(a, inicio, dur) {
     if (avisos.length) console.warn('Avisos de la página:', avisos.slice(0, 5));
 
     const dur = nCuadros / FPS;
-    const mezcla = mezclaAudio(a, inicio, dur);
+    const mezcla = mezclaAudio(a, inicio, dur, audiosHtml);
     fs.mkdirSync(path.dirname(a.o), { recursive: true });
     // objetivo de sonoridad: --lufs o "lufs" en el mezcla.json junto al sonidos.json
     let lufs = a.lufs !== undefined ? parseFloat(a.lufs) : null;
