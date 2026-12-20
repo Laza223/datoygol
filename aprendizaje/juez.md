@@ -14,6 +14,7 @@ Cada vez que hay opciones (ganchos, dardos, versiones), el juez dice antes cuál
 | 2026-12-19 | 001 Barbados | Ácido 2.ª tanda: giro (verdugo que te cura la gripe) | verdugo que te cura la gripe | El verdugo con gripe | Sí | La comparación negra con vuelta funciona. |
 | 2026-12-19 | 001 Barbados | Ácido 2.ª tanda: remate ("el que la caga con una lapicera, zafa" / manicomio ofendido) | "la caga con una lapicera" | El manicomio ofendido | No | Entre dos que pasan, eligió la más negra (salud mental) y la que usa una cita real. |
 | 2026-12-19 | 001 Barbados | CTA en voz ("Y tiene un Duna" / "Capaz era el plan" / "nunca perdonó") | "Mandáselo al que putea al defensor. Y tiene un Duna." | Lo aprobó con el guion (no lo cambió) | Sí | El CTA con vuelta a su chiste favorito funcionó. |
+| 2026-12-19 | Piloto estilo 2 | Qué le iba a molestar del piloto (ronda 2) | Lo más flojo: 2,5–3,4 s (el arquero tirado, casi quieto) y el impacto en el pecho; le iba a gustar la energía y el final rojo | Aprobó el estilo y el tramo 0–2,4 s; lo flojo fue 2,6–5,2 s: reacción que va y vuelve, pose en T en el salto final, rectángulo gris en el piso, pelota tapada | A medias | Acerté que la segunda mitad era lo débil, pero leí "quieto" donde el problema era la **actuación**: caras que se resetean, poses en T y rotación en bloque. Revisar que la reacción escale en una dirección, que el cuerpo haga poses asimétricas, y buscar manchas en el piso y continuidad de la pelota cuadro por cuadro. El remate que yo marqué como "gag fuerte" tenía la pose en T. |
 
 ## Racha
 

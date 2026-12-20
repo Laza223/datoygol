@@ -39,6 +39,10 @@ No editás nada. Devolvés un veredicto.
 - remates sobre un plano vacío o un paneo lento, sin gag visual;
 - subtítulos fuera de la franja de abajo o sobre una cara;
 - paleta lavada o barata (sin el contraste cálido de Barbados);
+- reacciones que van y vuelven dentro de un beat (furia → normal → furia) en vez de escalar en una dirección;
+- poses en T, cuerpos que rotan en bloque al levantarse o saltar, piernas pegadas flotando, personajes que aparecen de golpe;
+- rectángulos grises o sombras rotas en el piso; pelota que desaparece detrás de alguien antes de golpearlo;
+- subtítulos cuyo borde inferior pasa de y = 1.380;
 - cualquier cosa que "parezca hecha con Paint".
 
 ## Polémicas
