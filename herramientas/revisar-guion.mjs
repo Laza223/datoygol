@@ -14,8 +14,8 @@ const LISTA_NEGRA = [
   "no vas a creer",
 ];
 const PPS_PROVISORIO = 2.8; // palabras por segundo si todavía no hay voz elegida
-const MIN_SEG = 45;
-const MAX_SEG = 65;
+// Largo según el formato (manual/formatos.md). El guion lo declara en su cabecera: "- Formato: Polémica".
+const LARGOS = { dato: [45, 65], polemica: [30, 45] };
 
 const args = process.argv.slice(2);
 const limpio = args.includes("--limpio");
@@ -180,9 +180,11 @@ if (existsSync(rutaVoz)) {
     avisos.push("motor/voz.json no se pudo leer.");
   }
 }
+const esPolemica = /^\s*-?\s*Formato:\s*Pol[eé]mica/im.test(texto);
+const [MIN_SEG, MAX_SEG] = esPolemica ? LARGOS.polemica : LARGOS.dato;
 const total = lineas.reduce((a, l) => a + palabras(l), 0);
 const seg = total / pps;
-const nota = provisorio ? " (ritmo provisorio: todavía no hay voz medida)" : "";
+const nota = (provisorio ? " (ritmo provisorio: todavía no hay voz medida)" : "") + (esPolemica ? ", formato Polémica" : "");
 // El CTA tiene hasta 3 segundos de tolerancia (manual/cta.md).
 const maxSeg = MAX_SEG + (ctas.length ? 3 : 0);
 if (seg < MIN_SEG || seg > maxSeg) {
