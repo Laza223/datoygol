@@ -2,14 +2,15 @@
 
 Desarme cuadro por cuadro del reel que Lazar eligió el 2026-12-20 como **la vara del estilo 3** ("es el contenido con el que quiero salir"). Las reglas que salen de acá están en `manual/animacion.md`; este archivo guarda **lo medido**, para poder volver a mirarlo sin el video.
 
-- **Fuente:** grabación de pantalla que mandó Lazar (720×1280, 30 cuadros por segundo, 67,3 s). Copia local, sin versionar: `investigacion/descargas/detras-del-balon/reel-sin-audio.mp4`.
+- **Fuentes:** dos archivos que mandó Lazar, sin versionar, en `investigacion/descargas/detras-del-balon/`:
+  - `reel-sin-audio.mp4`: el reel descargado (720×1280, 30 cuadros por segundo, 67,3 s), **sin sonido**. De acá sale todo lo visual. Los tiempos de este archivo (A) son los que usa todo el desarme.
+  - `reel-con-audio-iphone.mp4`: grabación de pantalla del iPhone dentro de Instagram (1170×2532, 60 cuadros por segundo, 64,5 s), **con sonido**. Va **0,667 s adelantada** respecto de A (medido en los 11 cortes). De acá sale el sonido.
+- **El reel dura 63,3 s y vuelve a empezar solo.** La placa final de 4 s con el logo de Instagram y el usuario, y la marca de agua que se mueve arriba a la derecha (con el nombre de la canción), **las agrega Instagram al descargar**: no son del video.
 - **Cuenta:** @detrasdel_balon (Instagram). Español neutro ("¿Sabías…?", "tú", "mira").
 - **Cómo se hizo (REA):** 100 % animación 2D: ilustración vectorial con sombreado suave, personajes de marioneta (partes que giran sobre bisagras) y escenarios en capas con una cámara que empuja y tira. Encima van subtítulos y gráficos compuestos aparte. Sin 3D, sin IA de video y sin filmación.
 - **Herramienta:** `rea-video` (comandos al final). Sin modelo de visión externo: el "ojo" lo puso Claude con `review` / `apply-review`. El paquete corregido está en `rea-video/` (VIDEO.md y `video/*.md`).
 
-> ⚠ **El archivo no tiene sonido.** Es silencio digital (−91 dB) hasta el segundo 63,4; solo hay 2 s de ruido al final. Voz, música y efectos **no se pudieron medir**. El ritmo de la voz se sacó de los subtítulos, que van palabra por palabra con la voz. Para cerrar la parte de sonido hace falta el reel con audio.
-
-## 1. Guion (reconstruido desde los subtítulos)
+## 1. Guion (de los subtítulos; lo que dice la voz va aparte)
 
 | Desde | Frase | Palabras | Palabras/s |
 |---|---|---|---|
@@ -28,8 +29,10 @@ Desarme cuadro por cuadro del reel que Lazar eligió el 2026-12-20 como **la var
 | 57,5 | ¿Quién sigue? ¿O Kaká otra vez? | 6 | 2,0 |
 | 60,5 | Si te gustó este video, like. | 6 | 2,2 |
 
-- **168 palabras en 63,2 s = 2,7 palabras por segundo.** En el cuerpo va a ~3; el gancho va lento (1,6), con pausas dramáticas ("…").
-- Los "…" del subtítulo marcan pausas dichas. La palabra que cierra cada frase suele ser la clave ("zapatos", "minuto", "lata", "copa", "Kaká").
+- **La voz dice un poco más que el subtítulo.** Transcripta con `faster-whisper`: "Ronaldo, **el** Fenómeno", "mira bien **y** aprende", "**Y los** dos de la final", "**Y** si te gustó este video, **dale** like". El subtítulo saca muletillas y conectores para quedar corto.
+- **Ritmo medido en la voz:** 172 palabras en 61,7 s = **2,8 palabras por segundo** (3,1 sin contar las pausas; ~5 sílabas por segundo). La voz arranca en el cuadro 0 y termina en 62,05; a los 63,27 el reel vuelve a empezar con "¿Sabías…".
+- **Pausas:** 16 de más de 0,25 s, con una mediana de 0,36 s. Van entre frases y casi nunca adentro. La más larga (1,06 s) es después de "Era 1994.", con la foto en pantalla. Siguen "minuto." → "Era" (0,52 s), "¿Quién sigue?" → "¿O…" (0,56 s) y las de cambio de bloque (0,44–0,46 s).
+- Los "…" del subtítulo marcan esas pausas. La palabra que cierra cada frase suele ser la clave ("zapatos", "minuto", "lata", "copa", "Kaká").
 
 ## 2. Estructura
 
@@ -45,14 +48,13 @@ Desarme cuadro por cuadro del reel que Lazar eligió el 2026-12-20 como **la var
 | 44,9–50 | **Espejo**: "¿Y sabés quién casi no jugó…? Kaká". | Jugador de espaldas con "?" → Kaká. |
 | 50–55 | **Mensaje al que mira**: "si hoy te toca la banca… ya viene tu turno". | Asiento vacío con flechas; cartel "¡ENTRA! TÚ". |
 | 55–60,2 | **Preguntas para comentar**: SÍ / NO; "¿Quién sigue?". | Botones SÍ/NO; burbujas de comentarios falsas. |
-| 60,2–63,3 | **Vuelta al principio + like**. | La toma del arranque, otra vez; botón de corazón. |
-| 63,3–67,3 | **Placa final** (4 s quietos). | Último cuadro oscurecido, logo de Instagram y usuario. |
+| 60,2–63,3 | **Vuelta al principio + like**. | La toma del arranque, otra vez; botón de corazón. A los 63,27 el reel arranca de nuevo, sin costura. |
 
 Es el molde de Ricks Clips (burla → giro → premio) con dos premios y una moraleja. No tiene chistes: el gancho emocional es la revancha.
 
 ## 3. Tomas y cámara (medido)
 
-**12 cortes secos en 63 s** (7,63 · 18,23 · 24,2 · 33,67 · 35,53 · 38,47 · 41,1 · 44,87 · 55,1 · 57,47 · 60,23 · 63,27). Además, unos **10 reencuadres hechos con la cámara** (golpes de zoom) dentro de una misma toma. Resultado: **algo cambia de encuadre cada 2,5 a 3 s**.
+**11 cortes secos en 63 s** (7,63 · 18,23 · 24,2 · 33,67 · 35,53 · 38,47 · 41,1 · 44,87 · 55,1 · 57,47 · 60,23), más el salto al principio en 63,27. Además, unos **10 reencuadres hechos con la cámara** (golpes de zoom) dentro de una misma toma. Resultado: **algo cambia de encuadre cada 2,5 a 3 s**.
 
 Medido con seguimiento de puntos (OpenCV), separando la hinchada del frente:
 
@@ -77,6 +79,8 @@ Medido con seguimiento de puntos (OpenCV), separando la hinchada del frente:
 - **Maquetado fijo:** cada palabra aparece en su lugar final; la línea nunca se re-centra mientras se escribe.
 - **Salida:** todo el bloque se desvanece en ~4 cuadros cuando arranca la frase siguiente (a veces se pisa 2 cuadros con la primera letra nueva).
 - **Bloques por puntuación:** cambian en ".", "?", "!", ":" y "…".
+- **Contra la voz:** cada palabra del subtítulo y cada gráfico llegan **0,2–0,4 s después de que la palabra empieza a decirse**: caen en la sílaba fuerte o al final de la palabra, nunca antes. Ejemplos: "17" se dice a los 10,49 y la insignia salta a los 10,79; "lata" va de 17,19 a 17,41 y la lata cae justo en ese tramo; "levantó" va de 36,63 a 37,39 y la copa aparece a los 37,05; "like" termina a los 62,05 y el corazón se pone rojo a los 62,03.
+- **El subtítulo resume la voz:** saca "el", "y", "dale" y otros conectores.
 
 ## 5. Gráficos de dato (medido)
 
@@ -124,15 +128,46 @@ Todo número que se dice **aparece en pantalla**. Cada gráfico entra con rebote
 3. **Flash blanco + polaroid** (7,63): 1 cuadro blanco que se apaga en ~0,3 s sobre una foto inclinada −3° en un fondo de rayas verdes; la foto deriva apenas; después la cámara **entra a través de la foto** (8,95–9,45) y la foto se vuelve la escena viva.
 4. **Paso del tiempo** (38,47): contador de años, cielo de día a noche, el personaje cambia.
 5. **Revelación desde el cielo** (57,47): corte al cielo azul y la cámara baja hasta los jugadores.
-6. **Negro de 1 cuadro** (63,27) antes de la placa final.
+6. **Vuelta al principio** (60,23): la última toma es la primera. La placa negra de 63,27 en adelante es de Instagram, no del video.
 
-## 9. Lo que no se pudo medir
+## 9. Sonido (medido en la grabación con audio)
 
-- **Voz:** tono, velocidad real, pausas y cómo suena (solo el ritmo de los subtítulos).
-- **Música:** si hay, cuál, a qué volumen y dónde entra o sale. El texto "Rock The World (Slow…)" que se ve a los 6,5 s es el sticker de música de Instagram: suena una canción de la biblioteca de IG.
-- **Efectos:** si cada rebote, pelota o corazón tiene su sonido.
+Separado en voz, música y efectos con `rea-video stems`. Tiempos pasados al archivo A.
 
-Se completa cuando Lazar mande el reel con sonido (el link o una grabación de pantalla con audio).
+**Mezcla**
+- Todo el reel a **−14,1 LUFS** (lo que pide Instagram), con picos de +0,2 dB y muy comprimido (rango de 3 LU): suena parejo de punta a punta.
+- **La voz manda:** sola mide −14,3 LUFS, casi lo mismo que la mezcla.
+- **Música:** −28,6 LUFS, unos **14 dB por debajo de la voz**, pareja todo el video (sin subidas en los premios). Ritmo de ~112 por minuto. Baja un poco en los últimos 2 s y está baja al arrancar, así la vuelta al principio no se nota. El nombre que aparece en la marca de agua de la descarga es "Rock The World (Slow…)", de la biblioteca de Instagram.
+- **Efectos:** −32,9 LUFS en total. Suenan solo el 10 % del tiempo, pocos y puntuales. No se separa una hinchada de fondo; si la hay, va metida en la música.
+
+**Voz**
+- Masculina, tono medio (mediana 152 Hz), con mucha melodía: se mueve en un rango de 12 semitonos (cuenta, no lee).
+- Español neutro. Ritmo y pausas: sección 1.
+
+**Qué suena y cuándo**
+
+| Momento (s) | Qué se ve | Cómo suena |
+|---|---|---|
+| 3,22 | Brillo dorado del botín limpio | Tic agudo y cortito (chispa) |
+| 5,27 | Golpe de zoom de la cara a la banca | *Whoosh* grave de 0,8 s |
+| 5,96 / 6,51 / 6,74 | Sube el panel "MINUTOS JUGADOS" y se prende el 0 | *Whoosh* agudo que sube, y un golpe agudo cuando se prende el número |
+| 7,81 / 9,11 | Flash de la foto / entrar a la foto | Muy suaves (casi no se oyen) |
+| 14,25–14,8 | Empuje rápido a la cara con frenos | *Whoosh* agudo |
+| 20,41 | Golpe de zoom del trono al plano abierto | *Whoosh* medio |
+| 23,78 | Antes del corte al tablero | Golpe grave con cola |
+| 24,62 → 26,03 | Las 7 pelotas entran a los casilleros | Un *swish* agudo por pelota, cada ~0,23 s |
+| 30,33 | Golpe de zoom | Golpe grave corto |
+| 31,31 / 31,95 | Romario toca la pelota | Toque medio con cola |
+| 35,00 | El penal | Chasquido agudo |
+| 36,49 | Medio segundo antes de la copa | **Golpe grave que sube** (el más fuerte del video): anticipa el premio |
+| 41,57 → 43,12 | Cada gol de Ronaldo (contador) | Un *swish* agudo por gol, cada ~0,31 s |
+| 52,34 | La pelota que rueda por la banca | Golpe seco |
+| 55,71–56,77 | Botones SÍ y NO | *Swish* agudo en cada uno, cuando quedan de tamaño completo |
+| 58,23–58,94 | Burbujas de comentario | *Pop* medio-grave en cada una |
+| 61,03–62,04 | Botón de corazón y like | Dos golpes suaves y un brillo agudo cuando se pone rojo |
+| 62,68 / 63,14 | Antes de volver al principio | Dos golpes secos graves |
+
+**Lo que dice esto:** no todo lleva sonido. Suenan los movimientos de cámara (*whoosh*), las cosas que vuelan o se cuentan (un *swish* por objeto, al ritmo de la cuenta), los botones y burbujas (*pop*) y un golpe grave antes del premio. Los parpadeos, la lata, la chispa de Romario y la foto casi no suenan.
 
 ## 10. Cómo repetir el REA
 
@@ -147,5 +182,6 @@ rea-video --lang en clean-paths <carpeta> --apply   # antes de copiar texto al r
 
 - Sin `PYTHONUTF8=1`, la ayuda de `rea-video` se cae en la consola de Windows.
 - El reconocimiento de voz de `rea-video` no hace castellano: la voz se transcribe aparte con `faster-whisper` (modelo `large-v3` ya bajado).
-- La separación de voz y música de `rea-video` falló en este archivo porque no había audio.
-- El paquete completo (cuadros, hojas, tiras, informe HTML y medición de cámara) quedó en `investigacion/descargas/detras-del-balon/`, sin versionar.
+- Para separar voz, música y efectos: `rea-video --lang en stems <video> -o <carpeta>` (en el archivo sin audio no sirve, obvio).
+- Para alinear dos copias del mismo reel, compará los cortes (`ffmpeg … select='gt(scene,0.15)',showinfo`).
+- El paquete completo (cuadros, hojas, tiras, informe HTML, medición de cámara, las pistas separadas y la transcripción) quedó en `investigacion/descargas/detras-del-balon/`, sin versionar.

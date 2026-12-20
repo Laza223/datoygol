@@ -45,11 +45,11 @@ Pendiente antes de escribir el guion de Barbados: el minuto del gol en contra (8
 
 - **Reemplaza al estilo 2.** Después de ver el borrador del reel #2, Lazar dijo que no era el estilo que quería. Eligió como vara un reel de @detrasdel_balon (Ronaldo limpiando los zapatos de Romario): "es el contenido con el que quiero salir con Dato y Gol… es fácil y rápido de hacer… no más vueltas".
 - **Qué es:** ilustración vectorial con sombreado suave, personajes de marioneta, escenarios por capas con paralaje (2.5D), subtítulos arriba letra por letra con karaoke, gráficos con rebote para cada número y la vuelta al principio al final. Todo 2D (SVG/HTML + GSAP en HyperFrames), **sin Three.js**. Reglas en `manual/animacion.md`; desarme medido en `investigacion/rea/detras-del-balon-ronaldo/desarme.md`.
-- **Muy parecido, pero nuestro:** voz rioplatense y humor ácido, personajes propios (cachetes, ojos con brillo, contorno fino), colores propios en los subtítulos, sello "DATO" y cierre en bucle sin placa muerta.
+- **Muy parecido, pero nuestro:** voz rioplatense y humor ácido, personajes propios (cachetes, ojos con brillo, contorno fino), colores propios en los subtítulos y el sello "DATO". Como la referencia, la última toma es la primera y el reel vuelve a empezar solo.
 - **Duración: de 1 a 2 minutos** para los dos formatos. Reemplaza los 45–65 s (Dato) y 30–45 s (Polémica).
 - **Zonas seguras:** siguen los topes de Instagram. Los subtítulos pasan **arriba** (y 320–500), como en la referencia. Nada que haya que leer debajo de y = 1.380 ni sobre los botones de la derecha. *Lo decidió Claude; si Lazar los quiere abajo, se vuelve a la franja de abajo.*
 - **Se mantiene de los estilos anteriores:** sin narrador en pantalla, humor fuerte, reglas de actuación (nadie congelado, reacciones que escalan, sin poses en T), cámara con peso, un gag por remate, render en dos modos y todo determinista.
-- **Pendiente:** el reel de referencia llegó sin sonido (grabación de pantalla). Voz, música y efectos se miden cuando llegue con audio.
+- **Sonido medido** con una segunda grabación con audio (2026-12-20): mezcla a −14 LUFS, música 14 dB debajo de la voz y pareja, efectos pocos y con motivo. Reglas en `manual/animacion.md`, sección 11. La placa final de 4 s y la marca de agua de la descarga son de Instagram, no del video: el reel dura 63,3 s y vuelve a empezar solo.
 - El motor 3D (`motor/`, estilo 2) queda archivado. Hay que armar el motor del estilo 3: es el paso 2 (`/personaje-y-motor`) otra vez.
 
 ## Formatos y actualidad (Lazar, 2026-12-19)

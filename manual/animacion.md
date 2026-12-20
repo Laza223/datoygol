@@ -31,7 +31,7 @@ Ilustración vectorial plana con sombreado suave. Personajes de marioneta (cada 
 
 ## 2. Qué copiamos y qué es nuestro
 
-**Copiamos la forma de hacerlo:** marionetas, capas, cámara, subtítulos, gráficos con rebote, micro-interacciones, el ritmo y la vuelta al principio.
+**Copiamos la forma de hacerlo:** marionetas, capas, cámara, subtítulos, gráficos con rebote, micro-interacciones, el ritmo, el sonido y la vuelta al principio (la última toma es la primera y el reel arranca de nuevo sin costura).
 
 **Es nuestro (para no ser una copia de esa cuenta):**
 
@@ -39,7 +39,7 @@ Ilustración vectorial plana con sombreado suave. Personajes de marioneta (cada 
 2. **Los personajes** (propuesta): la misma idea de marioneta, con nuestra cara: cachetes, ojos grandes con brillo y un **contorno fino oscuro** (3 px, del color de la pieza oscurecido, no negro puro). Es el toque de recorte que Lazar aprobó en los estilos anteriores. La referencia no tiene contorno.
 3. **Los subtítulos:** la misma mecánica, con nuestros colores (crema y el amarillo Dato y Gol `#FFD21A`) y nuestra letra (ver 7).
 4. **El sello "DATO"** (propuesta): cuando la voz dice el dato duro de la historia (el que tiene 2 fuentes), un sello chico "DATO ✓" se estampa al lado del gráfico, con un golpe. Es la firma de la cuenta y recuerda que lo que contamos es verdad.
-5. **El cierre:** la última toma es la primera (el reel se repite solo), y no hay placa muerta de 4 s. El "seguinos" va escrito durante el CTA (`manual/cta.md`).
+5. **El "seguinos":** va escrito en pantalla durante el CTA (`manual/cta.md`), no en una placa al final. La placa de 4 s con el logo que se ve en las descargas la agrega Instagram; no se hace.
 6. **Carteles con nombres inventados**, nunca marcas ni escudos reales. El cartel de publicidad del fondo dice el lugar y el año ("MUNDIAL 94", "APERTURA 2003").
 
 ## 3. El mundo: escenarios por capas
@@ -108,13 +108,15 @@ Tres movimientos y el corte. Nada más.
 - **Entrada letra por letra, con la voz:** cada palabra entra cuando se dice (sale de `tiempos.json`). Cada letra sube ~25 px desde abajo, entra girada ±12°, al 60 % de su tamaño y transparente, y se acomoda en 4 cuadros con un rebote chico (`back.out`). Entre letra y letra, 1 cuadro: se ve una ola.
 - **Karaoke:** la palabra que se está diciendo va **amarilla** `#FFD21A` y un 8 % más grande. Cuando arranca la siguiente, vuelve a crema y a su tamaño en 3 cuadros. **La última palabra de la frase queda amarilla durante la pausa.** Por eso, en el guion, la palabra clave va al final de la frase.
 - **Maquetado fijo:** cada palabra aparece en su lugar final. La línea nunca se re-centra mientras se escribe.
+- **Contra la voz:** la palabra empieza a entrar cuando se empieza a decir y queda completa en su sílaba fuerte. En la referencia llega 0,2–0,4 s después del arranque de la palabra; nunca antes.
+- **Puede resumir la voz:** el subtítulo saca muletillas y conectores ("el", "y", "dale") para quedar corto. Los datos y los nombres van siempre tal cual.
 - **Salida:** todo el bloque se apaga en 4 cuadros cuando arranca el siguiente.
 - **Bloques:** se cortan en ".", "?", "!", ":" y "…". Los "…" del guion son pausas dichas y se ven en el subtítulo.
 - **Nunca sobre una cara.** Si una toma lo exige, se corre el encuadre, no el subtítulo.
 
 ## 8. Gráficos de dato (el kit)
 
-**Todo número que dice la voz aparece en pantalla.** Cada gráfico entra con rebote (pasa su tamaño y vuelve) en 6 a 8 cuadros, con la palabra que lo nombra. **Nunca entran dos cosas en el mismo cuadro:** entre una y otra van de 4 a 8 cuadros.
+**Todo número que dice la voz aparece en pantalla.** Cada gráfico entra con rebote (pasa su tamaño y vuelve) en 6 a 8 cuadros, con la palabra que lo nombra: **cae en la sílaba fuerte o al final de la palabra** (0,2–0,4 s después de que empieza), nunca antes. Si la palabra es un objeto que cae ("lata"), cae mientras se dice y toca el piso al terminarla. **Nunca entran dos cosas en el mismo cuadro:** entre una y otra van de 4 a 8 cuadros.
 
 | Pieza | Para qué | Cómo entra |
 |---|---|---|
@@ -139,7 +141,7 @@ Esto es lo que Lazar ama de la referencia. Un borrador sin la mayoría de esto n
 
 - [ ] Voz, subtítulo y acción desde el cuadro 0.
 - [ ] Cada frase tiene **su imagen literal**: lo que dice la voz, se ve.
-- [ ] Cada número dicho aparece, con rebote, en la palabra justa.
+- [ ] Cada número dicho aparece, con rebote, en la sílaba fuerte de su palabra (nunca antes).
 - [ ] Cada apodo o comparación tiene su objeto literal.
 - [ ] Entradas escalonadas: nunca dos cosas en el mismo cuadro.
 - [ ] Todo lo que cae rebota y se asienta; nada aparece o desaparece de golpe sin un pop, un flash o un corte.
@@ -151,22 +153,31 @@ Esto es lo que Lazar ama de la referencia. Un borrador sin la mayoría de esto n
 - [ ] El cartel del fondo dice dónde y cuándo.
 - [ ] Algo cambia de encuadre cada 2,5–3 s.
 - [ ] Festejo (flash, rayos, confeti) solo en premios y remates.
+- [ ] Un *whoosh* en cada golpe de zoom y un *swish* por cada objeto que se cuenta; lo demás, casi en silencio.
 - [ ] La última toma es la primera.
 
 ## 10. Ritmo y guion visual
 
 - **Una idea por frase, una imagen por frase.** Antes de animar se arma la **escaleta**: una fila por frase con escena, cámara, acción, gráfico y gag. El constructor arma el video desde la escaleta y el kit, no desde cero.
-- **Voz:** la referencia va a **2,7 palabras por segundo** en promedio (~3 en el cuerpo y 1,6 en el gancho, con pausas dramáticas). De 1 a 2 minutos son unas 160 a 320 palabras.
+- **Voz:** la referencia va a **2,8 palabras por segundo** (3,1 sin contar pausas). De 1 a 2 minutos son unas 170 a 330 palabras. Nuestra voz (`motor/voz.json`) ya va a 2,86: el mismo ritmo.
+- **Pausas:** cortas y entre frases (0,3–0,5 s), nunca adentro de una frase. Una sola pausa larga (~1 s) en el momento de mirar algo: en la referencia, después de "Era 1994." con la foto en pantalla.
 - **Un gráfico o un golpe visual cada 3 a 5 s.** En cada remate, un gag o un golpe (corte seco, cara nueva, objeto que cae, sello).
 
-## 11. Sonido (provisorio)
+## 11. Sonido
 
-La referencia que mandó Lazar no tiene audio, así que esto es una hipótesis hasta escuchar el original:
-- un sonido corto por cada pop (rebote, sello, botón, burbuja), un *whoosh* corto en cada golpe de zoom y una campanita en la chispa;
-- la hinchada de fondo, bajita y continua;
-- música suave debajo de la voz, que crece en los premios;
-- la voz manda: mezcla final a −14 LUFS, como el reel #2.
-- Fuentes: Earshot y Openverse CC0, nunca Epidemic, con permiso de Lazar antes de bajar (`.claude/skills/video/SKILL.md`).
+Medido en la referencia (`desarme.md`, sección 9):
+
+- **Mezcla a −14 LUFS**, comprimida y pareja. **La voz manda.**
+- **Música:** una sola pista de fondo, unos **14 dB debajo de la voz**, pareja todo el video (sin subidas). Baja un poco en los últimos 2 s y arranca baja, así la vuelta al principio no se nota.
+- **Efectos: pocos y con motivo.** Suenan solo en:
+  - **movimientos de cámara:** un *whoosh* en cada golpe de zoom (grave al alejarse, agudo al acercarse);
+  - **cosas que vuelan o se cuentan:** un *swish* por objeto, al ritmo de la cuenta (las 7 pelotas, cada gol);
+  - **botones y burbujas:** un *pop* cuando quedan de tamaño completo;
+  - **el número que se prende** en un panel: un golpe agudo;
+  - **antes del premio:** un golpe grave que sube medio segundo antes (el más fuerte del video);
+  - el corazón del like: un brillo agudo cuando se pone rojo.
+- **Sin sonido:** parpadeos, respiración, la mayoría de las caídas chicas y los brillos de fondo. Si todo suena, nada se destaca.
+- **Fuentes:** Earshot y Openverse solo CC0, nunca Epidemic, con permiso de Lazar antes de bajar (`.claude/skills/video/SKILL.md`). La música de la referencia es de la biblioteca de Instagram: no se usa.
 
 ## 12. Lo que no puede pasar
 
