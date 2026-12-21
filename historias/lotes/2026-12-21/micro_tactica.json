@@ -1,0 +1,189 @@
+[
+  {
+    "id": "CAND_011",
+    "pilar": "micro_tactica",
+    "titulo_interno": "Grobbelaar y las piernas de espagueti: la final de 1984 en Roma",
+    "gancho_bruto": "En 1984 Liverpool jugó la final de la Copa de Europa en la cancha de Roma, empató 1 a 1 y la ganó porque su arquero se puso a morder la red y a bailar con las piernas flojas mientras los italianos pateaban penales.",
+    "contexto_verificado": {
+      "anio": 1984,
+      "competencia_o_entidad": "Final de la Copa de Europa, Stadio Olimpico de Roma, Roma vs Liverpool",
+      "protagonistas": ["Bruce Grobbelaar", "Joe Fagan", "Bruno Conti", "Francesco Graziani", "Alan Kennedy"]
+    },
+    "escalada_narrativa": [
+      "Giro 1: La final se juega en el Olímpico de Roma, o sea en la casa de Roma, y termina 1 a 1 después del alargue, así que se define por penales.",
+      "Giro 2: Liverpool arranca la tanda mal: Nicol la manda por arriba del travesaño y Roma se pone adelante. El técnico Joe Fagan solo le había dicho a su arquero que intentara ponerlos nerviosos.",
+      "Giro 3: Grobbelaar se mete en el arco, muerde la red, la compara con el espagueti y hace piernas flojas sobre la línea. Bruno Conti la manda por arriba.",
+      "Giro 4: Con Graziani por patear, Grobbelaar repite el show de las piernas, Graziani falla y Alan Kennedy define: Liverpool gana 4 a 2 en la cancha de Roma. Lo que parecía una improvisación terminó siendo el show que ganó la final."
+    ],
+    "detalles_cinematograficos": [
+      "El arquero mordiendo la red del arco como si fuera una pasta",
+      "Las piernas flojas, como fideos, moviéndose sobre la línea de gol",
+      "El pateador italiano que cruza el travesaño con la pelota por arriba"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "El pateador profesional que fallaba a 12 pasos contra un tipo que movía las piernas como fideos en la ciudad de la pasta, y la preparación táctica de Liverpool, que fue un 'poneles nerviosos' del técnico. Pegarle al show del arquero y a los pateadores sin tocar a nadie en lo personal.",
+    "viabilidad_animacion": "Estilo 3: arco 2D con red como capa, el arquero marioneta con piernas de goma que se mueven con rebote, la red mordida con un hilo de espagueti que se estira, gráfico con rebote para el 1-1 y el 4-2, pelota que pasa por arriba del travesaño en cámara lenta con micro-rebote.",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+      "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984",
+      "https://uefa.com/uefachampionsleague/news/01d9-0e7237cbaf2d-34db83247035-1000--grobbelaar-reflects-on-1984-shoot-out"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "La final de la Copa de Europa se jugó el 30 de mayo de 1984 en el Stadio Olimpico de Roma, la cancha de Roma, que era uno de los dos finalistas.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+          "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984"
+        ]
+      },
+      {
+        "dato": "Terminó 1 a 1 tras 90 minutos y alargue (Neal para Liverpool, Pruzzo para Roma).",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+          "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984"
+        ]
+      },
+      {
+        "dato": "Joe Fagan le dijo a Grobbelaar que intentara ponerlos nerviosos antes de la tanda.",
+        "fuentes": [
+          "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984",
+          "https://uefa.com/uefachampionsleague/news/01d9-0e7237cbaf2d-34db83247035-1000--grobbelaar-reflects-on-1984-shoot-out"
+        ]
+      },
+      {
+        "dato": "Grobbelaar mordió la red y la comparó con espagueti, y usó las piernas flojas ('spaghetti legs') durante la tanda; lo describe como idea del momento.",
+        "fuentes": [
+          "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984",
+          "https://uefa.com/uefachampionsleague/news/01d9-0e7237cbaf2d-34db83247035-1000--grobbelaar-reflects-on-1984-shoot-out"
+        ]
+      },
+      {
+        "dato": "Steve Nicol, que pateó primero por Liverpool, mandó su penal por arriba del travesaño.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+          "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984"
+        ]
+      },
+      {
+        "dato": "Bruno Conti falló su penal, por arriba del travesaño.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+          "https://uefa.com/uefachampionsleague/news/01d9-0e7237cbaf2d-34db83247035-1000--grobbelaar-reflects-on-1984-shoot-out"
+        ]
+      },
+      {
+        "dato": "Francesco Graziani también falló su penal (las fuentes difieren: una dice por arriba, otras que pegó en el travesaño).",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+          "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984"
+        ]
+      },
+      {
+        "dato": "Alan Kennedy convirtió el quinto penal de Liverpool y definió la tanda; Liverpool ganó 4 a 2.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+          "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "bajo. Diferencia entre fuentes: el penal de Graziani, Wikipedia dice por arriba del travesaño y Liverpool FC y UEFA dicen que pegó en el travesaño; en el guion alcanza con decir que falló. No afirmar que el show causó los fallos: el propio texto de Liverpool FC solo dice que Conti pudo estar 'spooked'. El momento exacto en que inventó la mordida (antes o durante) varía según el relato, y Grobbelaar lo cuenta él mismo."
+  },
+  {
+    "id": "CAND_012",
+    "pilar": "micro_tactica",
+    "titulo_interno": "Obdulio Varela y el gol de Brasil que no fue nada: Maracanazo 1950",
+    "gancho_bruto": "Brasil metió el 1 a 0 en la final del Mundial 1950, con 173.850 personas en el estadio y solo necesitaba un empate, y el capitán de Uruguay se dedicó a discutir un offside con un árbitro que no hablaba su idioma.",
+    "contexto_verificado": {
+      "anio": 1950,
+      "competencia_o_entidad": "Partido decisivo del Mundial de 1950, Maracaná, Uruguay vs Brasil",
+      "protagonistas": ["Obdulio Varela", "George Reader", "Friaça", "Juan Alberto Schiaffino", "Alcides Ghiggia"]
+    },
+    "escalada_narrativa": [
+      "Giro 1: Brasil necesita solo un empate para ser campeón, hay 173.850 personas en el Maracaná y a los dos minutos del segundo tiempo Friaça pone el 1 a 0.",
+      "Giro 2: Obdulio Varela, el capitán de Uruguay, agarra la pelota, la lleva bajo el brazo y le reclama un offside al árbitro inglés George Reader, que no habla español. Según su propio relato, se hizo el que no lo entendía y así demoró la reanudación.",
+      "Giro 3: Mientras Varela camina hacia el medio con la pelota, el estadio se enfría. Uruguay empata a los 66 minutos con Schiaffino.",
+      "Giro 4: A los 79 minutos Ghiggia amaga un centro y define. Uruguay gana 2 a 1 un campeonato que Brasil tenía en el bolsillo."
+    ],
+    "detalles_cinematograficos": [
+      "El capitán caminando lento con la pelota bajo el brazo mientras la tribuna ruge",
+      "Un árbitro inglés y un capitán uruguayo discutiendo sin entenderse, con un intérprete de por medio",
+      "El cartel de 173.850 personas y el marcador que pasa de 1-0 a 1-1 y a 1-2 con rebote"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "Brasil que solo necesitaba un empate y no lo sostuvo, el reglamento que no tenía ningún artículo contra el 'me hago el boludo' del capitán, y la tribuna de 173.850 que gritaba por un título que ni siquiera estaba ganado. Sin tocar a ninguna víctima: no se menciona nada posterior a la derrota.",
+    "viabilidad_animacion": "Estilo 3: estadio lleno como capa con paralaje, marionetas de Varela y árbitro con globos de diálogo que no se entienden (símbolos), pelota bajo el brazo con rebote, gráfico con rebote para 173.850 y para el marcador 1-0 -> 1-1 -> 1-2, cartel de 'solo necesita un empate'.",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Maracanazo",
+      "https://www.minutouno.com/el-futbolista-que-le-gano-los-200-mil-rivales-del-maracana-n137611",
+      "https://espndeportes.espn.com/futbol/mundial/nota/_/id/15428340/mundial-1950-brasil-maracana-uruguay-pequeno-pais-dueno-de-historia-mas-increible-del-futbol",
+      "https://www.elobservador.com.uy/referi/maracana-1950-el-origen-del-mito-del-maracanazo-y-que-tan-imposible-fue-la-hazana-la-seleccion-uruguaya-n6008151"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "El 16 de julio de 1950 en el Maracaná, a Brasil le bastaba un empate para salir campeón y Uruguay necesitaba ganar.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://www.elobservador.com.uy/referi/maracana-1950-el-origen-del-mito-del-maracanazo-y-que-tan-imposible-fue-la-hazana-la-seleccion-uruguaya-n6008151"
+        ]
+      },
+      {
+        "dato": "Asistencia oficial: 173.850 personas.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://www.elobservador.com.uy/referi/maracana-1950-el-origen-del-mito-del-maracanazo-y-que-tan-imposible-fue-la-hazana-la-seleccion-uruguaya-n6008151"
+        ]
+      },
+      {
+        "dato": "Friaça puso el 1 a 0 para Brasil a los dos minutos del segundo tiempo (minuto 47).",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://espndeportes.espn.com/futbol/mundial/nota/_/id/15428340/mundial-1950-brasil-maracana-uruguay-pequeno-pais-dueno-de-historia-mas-increible-del-futbol"
+        ]
+      },
+      {
+        "dato": "Obdulio Varela reclamó un offside de Friaça, se llevó la pelota al círculo central y demoró la reanudación; el relato viene del propio Varela.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://www.minutouno.com/el-futbolista-que-le-gano-los-200-mil-rivales-del-maracana-n137611"
+        ]
+      },
+      {
+        "dato": "El árbitro era el inglés George Reader.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://www.elobservador.com.uy/referi/maracana-1950-el-origen-del-mito-del-maracanazo-y-que-tan-imposible-fue-la-hazana-la-seleccion-uruguaya-n6008151"
+        ]
+      },
+      {
+        "dato": "Varela se apoyó en la barrera del idioma: pidió un intérprete (Wikipedia) y dice que se hizo el que no entendía al árbitro (MinutoUno, relato suyo).",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://www.minutouno.com/el-futbolista-que-le-gano-los-200-mil-rivales-del-maracana-n137611"
+        ]
+      },
+      {
+        "dato": "Schiaffino empató para Uruguay en el minuto 66.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://www.elobservador.com.uy/referi/maracana-1950-el-origen-del-mito-del-maracanazo-y-que-tan-imposible-fue-la-hazana-la-seleccion-uruguaya-n6008151"
+        ]
+      },
+      {
+        "dato": "Ghiggia marcó el 2 a 1 de Uruguay en el minuto 79 y ese fue el resultado final.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://www.elobservador.com.uy/referi/maracana-1950-el-origen-del-mito-del-maracanazo-y-que-tan-imposible-fue-la-hazana-la-seleccion-uruguaya-n6008151"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "medio. Lo más flojo es la maniobra de Varela: el detalle de 'hacerse el que no entendía' y demorar viene de su propio relato publicado en MinutoUno, y ESPN la presenta como leyenda y no como hecho comprobado. En el guion decir 'según su propio relato' y no afirmar que la demora causó la remontada. Schiaffino: ESPN dice minuto 65, Wikipedia y El Observador dicen 66; usar 66. No inventar el diálogo."
+  }
+]

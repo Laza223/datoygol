@@ -14,7 +14,7 @@ Ilustración vectorial plana con sombreado suave. Personajes de marioneta (cada 
 
 ## 1. Formato y zonas seguras
 
-- **1080×1920, 30 cuadros por segundo, de 1 a 2 minutos** (Lazar, 2026-12-20). La referencia dura 63 s de historia; arriba de 90 s, cada tramo tiene que ganarse su lugar.
+- **1080×1920, 30 cuadros por segundo, de 45 a 80 segundos** (Lazar, 2026-12-21; hasta 90 s solo con 4 o más giros reales). La referencia dura 63 s de historia.
 - **La voz y la acción arrancan en el cuadro 0.** No hay intro ni logo.
 - **Zonas** (en 1080×1920; los topes de Instagram que ya usábamos siguen):
 
@@ -159,7 +159,7 @@ Esto es lo que Lazar ama de la referencia. Un borrador sin la mayoría de esto n
 ## 10. Ritmo y guion visual
 
 - **Una idea por frase, una imagen por frase.** Antes de animar se arma la **escaleta**: una fila por frase con escena, cámara, acción, gráfico y gag. El constructor arma el video desde la escaleta y el kit, no desde cero.
-- **Voz:** la referencia va a **2,8 palabras por segundo** (3,1 sin contar pausas). De 1 a 2 minutos son unas 170 a 330 palabras. Nuestra voz (`motor/voz.json`) ya va a 2,86: el mismo ritmo.
+- **Voz:** la referencia va a **2,8 palabras por segundo** (3,1 sin contar pausas). De 45 a 80 segundos son unas 130 a 230 palabras. Nuestra voz (`motor/voz.json`) ya va a 2,86: el mismo ritmo.
 - **Pausas:** cortas y entre frases (0,3–0,5 s), nunca adentro de una frase. Una sola pausa larga (~1 s) en el momento de mirar algo: en la referencia, después de "Era 1994." con la foto en pantalla.
 - **Un gráfico o un golpe visual cada 3 a 5 s.** En cada remate, un gag o un golpe (corte seco, cara nueva, objeto que cae, sello).
 

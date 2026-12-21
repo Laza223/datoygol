@@ -1,0 +1,511 @@
+{
+  "_como_se_usa": "Índice de todos los temas ya tocados, para no repetir. Lo lee el Investigador antes de buscar (Paso 0 del modo lote) y lo chequea pnpm run revisar-lote. Estados: publicado | en_produccion | elegido | aprobado | en_banco | propuesto | descartado | archivado. Los briefs del modo lote usan su id CAND_NNN; los temas viejos usan BANCO_N, VIDEO_NNN, POLEMICA_N o DESC_N. Las métricas por pilar las anota /aprender en metricas_por_pilar.",
+  "ultimo_cand": 12,
+  "metricas_por_pilar": {},
+  "temas": [
+    {
+      "id": "VIDEO_001",
+      "titulo": "Barbados se hizo un gol en contra a propósito (Barbados–Granada)",
+      "evento": "Copa del Caribe 1994, Barbados 4-2 Granada",
+      "pilar": "reglas_raras",
+      "estado": "archivado",
+      "motivo": "Prueba de laboratorio (Lazar, 2026-12-19): no se publica ni se rehace con el guion viejo.",
+      "donde": "videos/001-barbados"
+    },
+    {
+      "id": "VIDEO_002",
+      "titulo": "Polémica River–Boca: el Clausura de River o la Sudamericana de Boca",
+      "evento": "Di Carlo, diciembre 2026",
+      "pilar": null,
+      "estado": "en_produccion",
+      "motivo": "Borrador en estilo 2, rechazado por el estilo; falta rehacerlo en estilo 3.",
+      "donde": "videos/002-river-boca-titulos"
+    },
+    {
+      "id": "BANCO_1",
+      "titulo": "Los dos querían hacerse el gol en contra (Barbados–Granada)",
+      "evento": "Copa del Caribe 1994, gol de oro doble",
+      "pilar": "reglas_raras",
+      "estado": "archivado",
+      "motivo": "Es el video 001.",
+      "donde": "historias/banco.md#1"
+    },
+    {
+      "id": "BANCO_2",
+      "titulo": "La vergüenza de Gijón (Alemania–Austria)",
+      "evento": "Mundial 1982, Alemania 1-0 Austria, Argelia eliminada",
+      "pilar": null,
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/banco.md#2"
+    },
+    {
+      "id": "BANCO_3",
+      "titulo": "Tailandia–Indonesia: perder para no jugar con el local",
+      "evento": "Tiger Cup 1998, gol en contra de Mursyid Effendi",
+      "pilar": null,
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/banco.md#3"
+    },
+    {
+      "id": "BANCO_4",
+      "titulo": "El Cóndor Rojas y la navaja",
+      "evento": "Maracaná 1989, Brasil–Chile, bengala",
+      "pilar": null,
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/banco.md#4"
+    },
+    {
+      "id": "BANCO_5",
+      "titulo": "Marsella ganó la Champions y le sacaron la Liga",
+      "evento": "1993, OM–Valenciennes, soborno, Tapie",
+      "pilar": null,
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/banco.md#5"
+    },
+    {
+      "id": "BANCO_6",
+      "titulo": "El penal que no se patea (Cruyff–Olsen, Messi–Suárez)",
+      "evento": "Ajax 1982 y Barcelona 2016, penal indirecto",
+      "pilar": "reglas_raras",
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/banco.md#6"
+    },
+    {
+      "id": "BANCO_7",
+      "titulo": "149 a 0, todos en contra (Adema–SOE)",
+      "evento": "Madagascar 2002",
+      "pilar": "futbol_bizarro",
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/banco.md#7"
+    },
+    {
+      "id": "BANCO_8",
+      "titulo": "Kaiser, el futbolista que no jugaba",
+      "evento": "Carlos Henrique Raposo, Brasil años 80",
+      "pilar": "futbol_bizarro",
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/banco.md#8"
+    },
+    {
+      "id": "BANCO_9",
+      "titulo": "Ali Dia, el primo de Weah en la Premier",
+      "evento": "Southampton 1996",
+      "pilar": "futbol_bizarro",
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/banco.md#9"
+    },
+    {
+      "id": "BANCO_10",
+      "titulo": "La elección de la AFA que terminó 38 a 38 con 75 votantes",
+      "evento": "AFA 2015, Segura–Tinelli",
+      "pilar": "futbol_bizarro",
+      "estado": "en_banco",
+      "motivo": "Elegida por Lazar el 2026-12-18 como segunda historia.",
+      "donde": "historias/banco.md#10"
+    },
+    {
+      "id": "BANCO_11",
+      "titulo": "Empataban y pateaban penales por un punto",
+      "evento": "Campeonato argentino 1988/89, Argentinos–Racing 44 penales",
+      "pilar": "reglas_raras",
+      "estado": "en_banco",
+      "motivo": "Elegida por Lazar el 2026-12-18 como cuarta historia.",
+      "donde": "historias/banco.md#11"
+    },
+    {
+      "id": "BANCO_12",
+      "titulo": "Rubino y las 36 rojas",
+      "evento": "Claypole–Victoriano Arenas 2011",
+      "pilar": "futbol_bizarro",
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/banco.md#12"
+    },
+    {
+      "id": "BANCO_13",
+      "titulo": "Rosario Central campeón de liga de una liga que no existió",
+      "evento": "AFA 2025, tabla anual",
+      "pilar": "futbol_bizarro",
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/banco.md#13"
+    },
+    {
+      "id": "BANCO_14",
+      "titulo": "La final de la Libertadores se jugó en Madrid",
+      "evento": "Boca–River 2018, Bernabéu",
+      "pilar": "futbol_bizarro",
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/banco.md#14"
+    },
+    {
+      "id": "POLEMICA_1",
+      "titulo": "Clausura de River o Sudamericana de Boca",
+      "evento": "diciembre 2026",
+      "pilar": null,
+      "estado": "en_produccion",
+      "motivo": "Es el video 002.",
+      "donde": "historias/polemicas.md#1"
+    },
+    {
+      "id": "POLEMICA_2",
+      "titulo": "River campeón perdiendo sus primeros cuatro partidos",
+      "evento": "Clausura 2026",
+      "pilar": null,
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/polemicas.md#2"
+    },
+    {
+      "id": "POLEMICA_3",
+      "titulo": "Los Galácticos que le ganó Boca",
+      "evento": "Intercontinental 2000, Boca–Real Madrid",
+      "pilar": null,
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/polemicas.md#3"
+    },
+    {
+      "id": "POLEMICA_4",
+      "titulo": "Quién es más grande: Racing o Estudiantes",
+      "evento": "comparación histórica",
+      "pilar": null,
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/polemicas.md#4"
+    },
+    {
+      "id": "POLEMICA_5",
+      "titulo": "Arsenal: de la Sudamericana a la tercera división",
+      "evento": "Sudamericana 2007, Grondona",
+      "pilar": null,
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/polemicas.md#5"
+    },
+    {
+      "id": "POLEMICA_6",
+      "titulo": "Ocho títulos por año: la AFA fabrica campeones",
+      "evento": "estructura 2027",
+      "pilar": null,
+      "estado": "en_banco",
+      "motivo": null,
+      "donde": "historias/polemicas.md#6"
+    },
+    {
+      "id": "DESC_1",
+      "titulo": "Promedios del descenso (origen)",
+      "evento": "1957 o 1961, vuelta en 1983",
+      "pilar": null,
+      "estado": "descartado",
+      "motivo": "Fuentes contradictorias sobre el origen.",
+      "donde": "historias/banco.md (descartadas)"
+    },
+    {
+      "id": "DESC_2",
+      "titulo": "Torneo de 30 equipos",
+      "evento": "AFA 2015",
+      "pilar": null,
+      "estado": "descartado",
+      "motivo": "Verificada pero sin contradicción concreta (puerta 1). Puede volver con un ángulo.",
+      "donde": "historias/banco.md (descartadas)"
+    },
+    {
+      "id": "DESC_3",
+      "titulo": "Suárez mano contra Ghana",
+      "evento": "Mundial 2010",
+      "pilar": null,
+      "estado": "descartado",
+      "motivo": "Muy conocida (anti-cliché). No investigada.",
+      "donde": "historias/banco.md (descartadas)"
+    },
+    {
+      "id": "DESC_4",
+      "titulo": "Rivaldo se tira contra Turquía",
+      "evento": "Mundial 2002",
+      "pilar": null,
+      "estado": "descartado",
+      "motivo": "Muy conocida (anti-cliché). No investigada.",
+      "donde": "historias/banco.md (descartadas)"
+    },
+    {
+      "id": "DESC_5",
+      "titulo": "Bidón de Branco",
+      "evento": "Mundial 1990, Argentina–Brasil",
+      "pilar": null,
+      "estado": "descartado",
+      "motivo": "Muy conocida (anti-cliché). No investigada; nunca probado del todo.",
+      "donde": "historias/banco.md (descartadas)"
+    },
+    {
+      "id": "DESC_6",
+      "titulo": "La Mano de Dios",
+      "evento": "Mundial 1986, Argentina–Inglaterra",
+      "pilar": null,
+      "estado": "descartado",
+      "motivo": "Cliché: no proponer salvo pedido expreso.",
+      "donde": "historias/banco.md (descartadas)"
+    },
+    {
+      "id": "DESC_7",
+      "titulo": "Ataque al micro de Boca",
+      "evento": "Final Libertadores 2018",
+      "pilar": null,
+      "estado": "descartado",
+      "motivo": "Violencia: fuera del foco.",
+      "donde": "historias/banco.md (descartadas)"
+    },
+    {
+      "id": "DESC_8",
+      "titulo": "Alfileres de Estudiantes de los 60",
+      "evento": "Estudiantes de Zubeldía",
+      "pilar": null,
+      "estado": "descartado",
+      "motivo": "No investigada; podía ser solo anécdota.",
+      "donde": "historias/banco.md (descartadas)"
+    },
+    {
+      "id": "DESC_9",
+      "titulo": "Argentina–Perú 1978",
+      "evento": "Mundial 1978, 6-0",
+      "pilar": null,
+      "estado": "descartado",
+      "motivo": "Nunca probado. Solo con hecho y versión separados.",
+      "donde": "historias/banco.md (descartadas)"
+    },
+    {
+      "id": "CAND_001",
+      "titulo": "West Ham jugó con jugadores de dueño oculto, no perdió puntos y bajó Sheffield United (Tevez 2007)",
+      "evento": "Premier League 2006-07 (West Ham United, Sheffield United, Wigan) 2007",
+      "pilar": "reglas_raras",
+      "estado": "elegido",
+      "motivo": null,
+      "donde": "videos/003-west-ham-tevez"
+    },
+    {
+      "id": "CAND_002",
+      "titulo": "El club sueco que le encontró un agujero al offside e hizo cambiar la regla (Torns IF)",
+      "evento": "IFAB, Ley 11 (Fuera de juego), 2025/26 2025",
+      "pilar": "reglas_raras",
+      "estado": "descartado",
+      "motivo": "Vetado por el juez: el gancho afirma la causalidad IFAB-Torns, que no tiene 2 fuentes.",
+      "donde": "historias/lotes/2026-12-21.json"
+    },
+    {
+      "id": "CAND_003",
+      "titulo": "Mundial 1982: el príncipe de Kuwait baja a la cancha y le anulan un gol a Francia",
+      "evento": "Mundial de España 1982, fase de grupos, Francia–Kuwait, Valladolid 1982",
+      "pilar": "futbol_bizarro",
+      "estado": "aprobado",
+      "motivo": null,
+      "donde": "historias/lotes/2026-12-21.json"
+    },
+    {
+      "id": "CAND_004",
+      "titulo": "La selección de Togo que jugó contra Bahrain sin ser Togo",
+      "evento": "Amistoso Bahrain–'Togo' en el Estadio Nacional de Riffa, 7 de septiembre de 2010 2010",
+      "pilar": "futbol_bizarro",
+      "estado": "aprobado",
+      "motivo": null,
+      "donde": "historias/lotes/2026-12-21.json"
+    },
+    {
+      "id": "CAND_005",
+      "titulo": "El gol de la pelota de playa: Sunderland 1-0 Liverpool (2009)",
+      "evento": "Premier League 2009/10, Sunderland vs Liverpool, Stadium of Light 2009",
+      "pilar": "polemicas_reglamentarias",
+      "estado": "aprobado",
+      "motivo": null,
+      "donde": "historias/lotes/2026-12-21.json"
+    },
+    {
+      "id": "CAND_006",
+      "titulo": "El gol fantasma de Helmer: el tribunal que repitió un partido (Bayern–Nürnberg, 1994)",
+      "evento": "Bundesliga 1993/94, Bayern Múnich vs 1. FC Nürnberg, Olympiastadion 1994",
+      "pilar": "polemicas_reglamentarias",
+      "estado": "aprobado",
+      "motivo": null,
+      "donde": "historias/lotes/2026-12-21.json"
+    },
+    {
+      "id": "CAND_007",
+      "titulo": "Middlesbrough 1996/97: se bajó de un partido, le sacaron 3 puntos y descendió por 2",
+      "evento": "Premier League 1996/97 (Inglaterra) 1996",
+      "pilar": "datos_contraintuitivos",
+      "estado": "descartado",
+      "motivo": "Vetado por el juez: el giro 2 está contradicho entre fuentes; ADN flojo (descuento aplicado como corresponde).",
+      "donde": "historias/lotes/2026-12-21.json"
+    },
+    {
+      "id": "CAND_008",
+      "titulo": "Mundial 2018: Japón pasó perdiendo y Senegal quedó afuera por las amarillas",
+      "evento": "Mundial de Rusia 2018, Grupo H 2018",
+      "pilar": "datos_contraintuitivos",
+      "estado": "descartado",
+      "motivo": "Juez 7/10: viral en 2018, demasiado conocida.",
+      "donde": "historias/lotes/2026-12-21.json"
+    },
+    {
+      "id": "CAND_009",
+      "titulo": "Rattín expulsado sin entender por qué: de ahí salieron las tarjetas amarilla y roja",
+      "evento": "Mundial 1966, cuartos de final Inglaterra-Argentina, Wembley 1966",
+      "pilar": "efecto_mariposa",
+      "estado": "descartado",
+      "motivo": "Juez 7/10: Rattín es mito de manual para el público argentino.",
+      "donde": "historias/lotes/2026-12-21.json"
+    },
+    {
+      "id": "CAND_010",
+      "titulo": "El Mundial más aburrido: Irlanda y Egipto se pasaban la pelota al arquero hasta que cambiaron la regla",
+      "evento": "Mundial Italia 1990 y la IFAB (regla del pase atrás, 1992) 1990",
+      "pilar": "efecto_mariposa",
+      "estado": "aprobado",
+      "motivo": null,
+      "donde": "historias/lotes/2026-12-21.json"
+    },
+    {
+      "id": "CAND_011",
+      "titulo": "Grobbelaar y las piernas de espagueti: la final de 1984 en Roma",
+      "evento": "Final de la Copa de Europa, Stadio Olimpico de Roma, Roma vs Liverpool 1984",
+      "pilar": "micro_tactica",
+      "estado": "descartado",
+      "motivo": "Vetado por el juez: el gancho afirma que el show causó los fallos (no se puede); mismo truco que Dudek, cliché.",
+      "donde": "historias/lotes/2026-12-21.json"
+    },
+    {
+      "id": "CAND_012",
+      "titulo": "Obdulio Varela y el gol de Brasil que no fue nada: Maracanazo 1950",
+      "evento": "Partido decisivo del Mundial de 1950, Maracaná, Uruguay vs Brasil 1950",
+      "pilar": "micro_tactica",
+      "estado": "descartado",
+      "motivo": "Juez 6/10: Maracanazo, cliché máximo.",
+      "donde": "historias/lotes/2026-12-21.json"
+    },
+    {
+      "id": "DESC_10",
+      "titulo": "Krul cambiado en el minuto 120 (Países Bajos–Costa Rica)",
+      "evento": "Mundial 2014",
+      "pilar": "micro_tactica",
+      "estado": "descartado",
+      "motivo": "Conocida y sin 2 fuentes abiertas. Puede volver.",
+      "donde": "lote 2026-12-21 (pista del investigador)"
+    },
+    {
+      "id": "DESC_11",
+      "titulo": "Dibu Martínez vs Colombia, penales",
+      "evento": "Copa América 2021",
+      "pilar": "micro_tactica",
+      "estado": "descartado",
+      "motivo": "No se confirmó una provocación concreta.",
+      "donde": "lote 2026-12-21 (pista del investigador)"
+    },
+    {
+      "id": "DESC_12",
+      "titulo": "Dudek 2005 / Panenka de Alexis 2015",
+      "evento": "Champions 2005, Copa América 2015",
+      "pilar": "micro_tactica",
+      "estado": "descartado",
+      "motivo": "Cliché.",
+      "donde": "lote 2026-12-21 (pista del investigador)"
+    },
+    {
+      "id": "DESC_13",
+      "titulo": "Racing vs Sporting Cristal, tiro libre ensayado",
+      "evento": "Libertadores 2015",
+      "pilar": "micro_tactica",
+      "estado": "descartado",
+      "motivo": "No definió nada (Racing perdió).",
+      "donde": "lote 2026-12-21 (pista del investigador)"
+    },
+    {
+      "id": "DESC_14",
+      "titulo": "Di Stéfano: Barcelona y Real Madrid compran el mismo jugador",
+      "evento": "1953",
+      "pilar": "efecto_mariposa",
+      "estado": "descartado",
+      "motivo": "Fuentes contradictorias sobre cómo se resolvió.",
+      "donde": "lote 2026-12-21 (pista del investigador)"
+    },
+    {
+      "id": "DESC_15",
+      "titulo": "Gol fantasma de Lampard y tecnología de línea",
+      "evento": "Mundial 2010",
+      "pilar": "efecto_mariposa",
+      "estado": "descartado",
+      "motivo": "Cliché.",
+      "donde": "lote 2026-12-21 (pista del investigador)"
+    },
+    {
+      "id": "DESC_16",
+      "titulo": "Šimunić, tres amarillas de Graham Poll",
+      "evento": "Mundial 2006",
+      "pilar": "polemicas_reglamentarias",
+      "estado": "descartado",
+      "motivo": "Error de árbitro sin zona gris; muy conocida.",
+      "donde": "lote 2026-12-21 (pista del investigador)"
+    },
+    {
+      "id": "DESC_17",
+      "titulo": "Arsenal–Sheffield United repetido por fair play (Kanu)",
+      "evento": "FA Cup 1999",
+      "pilar": "polemicas_reglamentarias",
+      "estado": "descartado",
+      "motivo": "Muy conocida; más ética que reglamento.",
+      "donde": "lote 2026-12-21 (pista del investigador)"
+    },
+    {
+      "id": "DESC_18",
+      "titulo": "Origen del penal (McCrum, Stoke–Notts County)",
+      "evento": "1891",
+      "pilar": "reglas_raras",
+      "estado": "descartado",
+      "motivo": "Fuentes contradictorias.",
+      "donde": "lote 2026-12-21 (pista del investigador)"
+    },
+    {
+      "id": "DESC_19",
+      "titulo": "Pelotas distintas en cada tiempo de la final",
+      "evento": "Mundial 1930",
+      "pilar": "reglas_raras",
+      "estado": "descartado",
+      "motivo": "No investigada por tiempo. Puede volver.",
+      "donde": "lote 2026-12-21 (pista del investigador)"
+    },
+    {
+      "id": "DESC_20",
+      "titulo": "Irlanda pasó a cuartos sin ganar un partido",
+      "evento": "Mundial 1990",
+      "pilar": "datos_contraintuitivos",
+      "estado": "descartado",
+      "motivo": "No investigada (conocida). Puede volver.",
+      "donde": "lote 2026-12-21 (pista del investigador)"
+    },
+    {
+      "id": "DESC_21",
+      "titulo": "Brasil 1987, dos campeones (Copa União)",
+      "evento": "1987",
+      "pilar": "datos_contraintuitivos",
+      "estado": "descartado",
+      "motivo": "No investigada: pesada de verificar. Puede volver.",
+      "donde": "lote 2026-12-21 (pista del investigador)"
+    },
+    {
+      "id": "DESC_22",
+      "titulo": "Wilson Perumal y amistosos arreglados",
+      "evento": "Sudáfrica 2010",
+      "pilar": "futbol_bizarro",
+      "estado": "descartado",
+      "motivo": "Atribuye un delito; fuera.",
+      "donde": "lote 2026-12-21 (pista del investigador)"
+    }
+  ]
+}

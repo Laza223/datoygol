@@ -23,7 +23,7 @@ Vos dirigís (Sonnet). Lo que se construye lo hace el agente `constructor` (Opus
 
 - Sin narrador en pantalla: voz en off.
 - Estilo 3: marionetas 2D por capas, todo SVG/HTML + GSAP, sin Three.js.
-- Videos de 1 a 2 minutos, 1080×1920 a 30 cuadros por segundo.
+- Videos de 45 a 80 segundos (hasta 90 con 4 o más giros reales), 1080×1920 a 30 cuadros por segundo.
 
 ## Pasos
 

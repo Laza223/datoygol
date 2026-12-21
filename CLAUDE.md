@@ -1,6 +1,6 @@
 # Dato y Gol (datoygol.ar)
 
-Videos verticales de 1 a 2 minutos (Reels, Shorts, TikTok) sobre **las trampas del fútbol y el fútbol argentino absurdo**, con humor ácido, narrados en rioplatense. Personajes 2D de marioneta en escenarios por capas (2.5D), hechos por código.
+Videos verticales de 45 a 80 segundos (Reels, Shorts, TikTok) sobre **las trampas del fútbol y el fútbol absurdo** (de todo el mundo, con mucho de Argentina y Sudamérica), con humor ácido, narrados en rioplatense. Personajes 2D de marioneta en escenarios por capas (2.5D), hechos por código.
 
 Lazar no es perfil técnico: su trabajo es elegir y decir qué le gusta. Todo se le explica en criollo.
 
