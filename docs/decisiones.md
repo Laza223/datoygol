@@ -41,6 +41,7 @@ Pendiente antes de escribir el guion de Barbados: el minuto del gol en contra (8
 - **El absurdo se abre a todo el mundo**, con buena cuota argentina y sudamericana. La promesa del canal no cambia.
 - **Duración: de 45 a 80 segundos** para los dos formatos; reemplaza 1 a 2 minutos. Hasta 90 s solo en un Dato con 4 o más giros reales sin relleno. El motivo: retención y velocidad de producción en lote. Las reglas visuales y de animación del estilo 3 no cambian. *Que la Polémica también vaya a 45–80 s lo asumió Claude, porque Lazar pidió cambiar "el rango" de `revisar-guion`.*
 - **Historial de temas:** `historias/historial_temas.json` lista todo lo que ya se tocó (publicado, en producción, en banco, aprobado, descartado) para no repetir. `/aprender` le suma las métricas de cada pilar, y con eso los lotes siguientes reparten la cuota.
+- **Primer lote (2026-12-21):** 12 briefs, 6 aprobados por el juez. Lazar eligió **West Ham y Tevez** (CAND_001) para el video 003 (`videos/003-west-ham-tevez/brief.json`). Quedan aprobados en espera: pelota de playa (005), el Togo falso (004), el gol fantasma de Helmer (006), el príncipe de Kuwait (003) y el pase atrás (010).
 - **Validador:** `pnpm run revisar-lote <archivo>` chequea el esquema, los 6 pilares, los 3 giros, los 2 detalles, las 2 fuentes por dato y los repetidos.
 
 ## Look (elegido por Lazar, 2026-12-19)
