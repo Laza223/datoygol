@@ -19,7 +19,8 @@ Esta carpeta es la bola de nieve del sistema: lo que se anota acá lo leen `/gui
    - ¿Qué te gustó del video?
    - ¿Qué no, y en qué segundo?
    - ¿El arranque te frenó el dedo?
-   - De los tres dardos, ¿cuál te hizo reír y cuál no?
+   - ¿Se entendió a la primera? ¿En qué parte te perdiste o te aburriste?
+   - Del golpe ácido (si hubo), ¿te hizo reír o sobró?
    - Si ya lo publicaste: retención a los 3 segundos, tiempo medio de reproducción, envíos y seguidores nuevos cada 1.000 cuentas alcanzadas, y los comentarios que más se repiten.
 3. Escribí `aprendizaje/NNN-nombre.md`:
 

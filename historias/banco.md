@@ -1,34 +1,41 @@
-# Banco de historias verificadas (versión inicial)
+# Banco de historias verificadas
 
 Reglas de lectura:
-- Cada dato lleva las URLs que **se abrieron y leyeron** en esta sesión. Donde dice "1 fuente" el dato **no cumple las 2 fuentes** y no se puede usar en un guion hasta confirmarlo.
-- Los resúmenes de "Qué pasó" usan solo datos con 2 fuentes abiertas. Todo lo demás está en "Sin verificar / dudas".
-- Nada de lo que está acá fue verificado de memoria. Wikipedia cuenta como una de las dos, nunca como las dos.
+- Cada dato lleva las URLs que **se abrieron y leyeron** en la sesión en que se investigó. Nada de lo que está acá fue verificado de memoria. Wikipedia cuenta como una de las dos fuentes, nunca como las dos.
+- **Tres clases de dato desde el 2026-12-20** (`manual/storytelling.md`): el **hecho duro** pide 2 fuentes, el **color** alcanza con 1 y la **dramatización** no va en el banco (la escribe el guionista).
+- **Cómo leer las fichas de abajo, que son anteriores a ese cambio:** donde dice "1 fuente", mirá qué clase de dato es. Si es color (el minuto de una jugada, un lugar, un detalle de ambiente, o una frase dicha en una entrevista que la fuente trae textual y no acusa a nadie), **ya se puede usar**, citando esa fuente. Si es hecho duro (un resultado, una cantidad, una sanción, algo que hizo o decidió una persona real, o cualquier cosa que vaya a ir en el gancho o en el porqué), sigue sin poder usarse hasta conseguir la segunda. La prueba: si resultara falso, ¿cambia la historia o alguien queda mal? Si sí, es hecho duro. Donde dice "contradicción", no se usa.
+- Estas fichas tienen los hechos pero les falta lo que pide el formato nuevo (la secuencia escena por escena, los detalles para contar, las frases dichas, el después). Se completan cuando la historia se elige: skill `historia`.
 
-## Tabla resumen
+## Tabla resumen, ordenada por fuerza
 
-| N | Título de trabajo | Carril | Contradicción | Solidez |
-|---|---|---|---|---|
-| 1 | Los dos querían hacerse el gol en contra (Barbados–Granada) | trampa / vacío legal | Iban ganando 2 a 1 y se hicieron un gol en contra a propósito. | alta |
-| 2 | La vergüenza de Gijón | mecanismo | Alemania y Austria jugaron sabiendo el resultado que les servía a los dos. | alta |
-| 3 | Tailandia–Indonesia: perder para no jugar con el local | trampa | En el último minuto, un defensor se la metió en su propio arco. | alta |
-| 4 | El Cóndor Rojas y la navaja | trampa | Se cortó la cara para ganar en la mesa. Perdió el Mundial y la carrera. | alta |
-| 5 | Marsella ganó la Champions y le sacaron la Liga | trampa (probada en la Justicia) | Campeón de Europa y descendido el mismo año. | alta |
-| 6 | El penal que no se patea (Cruyff–Olsen, Messi–Suárez) | vacío legal / mecanismo | Un penal puede ser un pase, no un tiro. | alta |
-| 7 | 149 a 0, todos en contra | trampa (protesta) | Protestaron un arbitraje metiéndose 149 goles en contra. | media-alta |
-| 8 | Kaiser, el futbolista que no jugaba | trampa | Pasó por clubes grandes sin jugar un partido oficial (según su relato). | media |
-| 9 | Ali Dia: el "primo de Weah" en la Premier | trampa / versión vs. leyenda | Lo metieron en la Premier por un llamado falso. O no: según Souness, no. | media |
-| 10 | La elección de la AFA que terminó 38 a 38 con 75 votantes | argentino absurdo | 75 votantes, 38 votos para cada uno. | alta |
-| 11 | 1988/89: empataban y pateaban penales por un punto | argentino absurdo | Empataron 2 a 2 y patearon 44 penales por un punto. | alta |
-| 12 | Rubino y las 36 rojas | argentino absurdo | Sacó 36 rojas. El tribunal sancionó a cuatro jugadores. | media (1 fuente en lo mejor) |
-| 13 | Rosario Central, "campeón de liga" de una liga que no existió | argentino absurdo | Campeón de Liga 2025 de un torneo sin liga. | media (actualidad) |
-| 14 | La final de la Libertadores se jugó en Madrid | argentino absurdo | La Copa de América se definió en Europa. | media-alta (tema sensible) |
+La **fuerza** va de 0 a 5, un punto por cada sí: ¿hay alguien con cara?, ¿pierde o arriesga algo?, ¿hay giro o revelación?, ¿se cuenta sola en un asado?, ¿le toca al hincha argentino? (`manual/foco.md`). A igual fuerza, va primero la más sólida. **Los puntajes los puso Claude el 2026-12-20, leyendo solo lo que dice cada ficha; los corrige Lazar.**
 
-Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absurdo" (10 a 14). No llegué a 15 ni a la mitad exacta por carril: ver "Pistas descartadas" al final. Las historias 8, 9, 12, 13 y 14 tienen reparos importantes escritos en cada ficha.
+| Orden | N | Título de trabajo | En una frase | Fuerza | Solidez | El puente argentino |
+|---|---|---|---|---|---|---|
+| 1 | 10 | La elección de la AFA que terminó 38 a 38 con 75 votantes | 75 votantes, 38 votos para cada uno. | 5 | alta | Es la AFA: no hace falta puente. |
+| 2 | 4 | El Cóndor Rojas y la navaja | Se cortó la cara para ganar en la mesa. Perdió el Mundial y la carrera. | 5 | alta | Eliminatorias sudamericanas en el Maracaná: el "se tiró" llevado al extremo. |
+| 3 | 5 | Marsella ganó la Champions y le sacaron la Liga | Campeón de Europa y descendido. | 5 | alta | Burruchaga está adentro de la historia (falta verificar su parte antes de usarla). |
+| 4 | 6 | El penal que no se patea (Cruyff–Olsen, Messi–Suárez) | Un penal puede ser un pase, no un tiro. | 4 | alta | Messi lo hizo. |
+| 5 | 2 | La vergüenza de Gijón | Alemania y Austria jugaron sabiendo el resultado que les servía a los dos. | 4 | alta | Después de este partido, la última fecha de cada grupo pasó a jugarse a la misma hora. |
+| 6 | 1 | Los dos querían hacerse el gol en contra (Barbados–Granada) | Iban ganando 2 a 1 y se hicieron un gol en contra a propósito. | 4 | alta | Sin argentinos: la comparación con una cancha de acá. **Ya se hizo (archivada como prueba).** |
+| 7 | 3 | Tailandia–Indonesia: perder para no jugar con el local | En el último minuto, un defensor se la metió en su propio arco. | 3 (4 si se confirma el final) | alta | El "conviene salir segundo" de cada Mundial, hecho de verdad. |
+| 8 | 12 | Rubino y las 36 rojas | Sacó 36 rojas. El tribunal sancionó a cuatro jugadores. | 3 (4 si se confirma lo del tribunal) | media | Primera D de la AFA. |
+| 9 | 13 | Rosario Central, "campeón de liga" de una liga que no existió | Campeón de Liga 2025 de un torneo sin liga. | 3 | media (actualidad) | Central, Estudiantes y la AFA: divide hinchadas. |
+| 10 | 8 | Kaiser, el futbolista que no jugaba | Pasó por clubes grandes sin jugar un partido oficial (según su relato). | 3 | media | Sin puente firme: lo de Independiente se contradice y no se usa. |
+| 11 | 9 | Ali Dia: el "primo de Weah" en la Premier | Lo metieron en la Premier por un llamado falso. O no: según Souness, no. | 3 | media | Sin puente firme. |
+| 12 | 11 | 1988/89: empataban y pateaban penales por un punto | Empataron 2 a 2 y patearon 44 penales por un punto. | 2 | alta | Argentinos–Racing, en cancha de Ferro. |
+| 13 | 7 | 149 a 0, todos en contra | Protestaron un arbitraje metiéndose 149 goles en contra. | 2 | media-alta | Sin argentinos. |
+| 14 | 14 | La final de la Libertadores se jugó en Madrid | La Copa de América se definió en Europa. | 1 | media-alta | Boca–River: la conoce todo el mundo, por eso no tiene revelación. |
+
+Lo que muestra el orden: las tres primeras tienen todo y dos son de acá o de Sudamérica. **La n.º 11 (los 44 penales), que estaba entre las cuatro elegidas el 2026-12-18, quedó con 2:** no tiene a nadie con cara ni giro; es un dato curioso más que una historia. Vale revisarla antes de producirla.
+
+Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absurdo" (10 a 14). Las historias 8, 9, 12, 13 y 14 tienen reparos importantes escritos en cada ficha. Faltan historias de clubes e ídolos argentinos: es lo primero que hay que salir a buscar.
 
 ---
 
 ## 1. Los dos querían hacerse el gol en contra (Barbados–Granada, 1994)
+- **Fuerza:** 4/5 (cara sí: el defensor · pierde algo sí: la clasificación · giro sí: Granada quiere lo mismo y Barbados cuida los dos arcos · asado sí · hincha argentino no)
+- **El puente argentino:** no hay argentinos adentro. El puente es la comparación: qué pasa si un defensor hace esto en una cancha de acá (de ahí salió el dardo del Duna, que eligió Lazar).
 - **Carril:** trampa / vacío legal
 - **La contradicción (≤12 palabras):** Iban ganando 2 a 1 y se hicieron un gol en contra a propósito.
 - **Qué pasó (solo hechos verificados):**
@@ -69,6 +76,8 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 - **Solidez:** alta en el núcleo (regla, 2-0, gol en contra deliberado, 4 a 2). Cuidar los detalles de arriba.
 
 ## 2. La vergüenza de Gijón (Alemania–Austria, 1982)
+- **Fuerza:** 4/5 (cara no: son dos selecciones, y la víctima es otra, Argelia · pierde algo sí: Argelia queda afuera · giro sí: la FIFA cambió el sistema · asado sí · hincha argentino sí)
+- **El puente argentino:** después de este partido la FIFA cambió el sistema y los dos últimos partidos de cada grupo se juegan a la misma hora. Todo hincha lo vivió. (Que fue *por* este partido es lo que cuentan las fuentes; en el guion se dice "después de", salvo que la FIFA lo haya dicho así y haya 2 fuentes.)
 - **Carril:** mecanismo
 - **La contradicción (≤12 palabras):** El último partido del grupo se jugó sabiendo cuánto les servía.
 - **Qué pasó (solo hechos verificados):**
@@ -95,6 +104,8 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 - **Solidez:** alta.
 
 ## 3. Tailandia–Indonesia: perder para no jugar con el local (Tiger Cup, 1998)
+- **Fuerza:** 3/5, y 4/5 si se confirma el final (cara sí: Mursyid Effendi · pierde algo sí: la suspensión de por vida · giro pendiente: que los dos perdieron igual en semis tiene una sola fuente, y un resultado es hecho duro · asado sí · hincha argentino no)
+- **El puente argentino:** el "conviene salir segundo" que se discute en cada Mundial: acá alguien lo hizo de verdad, a los 90 minutos.
 - **Carril:** trampa
 - **La contradicción (≤12 palabras):** En el último minuto, un defensor se la metió en su propio arco.
 - **Qué pasó (solo hechos verificados):**
@@ -123,6 +134,8 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 - **Solidez:** alta en lo del partido y la sanción; media en motivo (inferencia).
 
 ## 4. El Cóndor Rojas y la navaja (Maracaná, 1989)
+- **Fuerza:** 5/5 (cara sí: Roberto Rojas · pierde algo sí: la carrera, y Chile un Mundial · giro sí: la bengala no lo tocó · asado sí · hincha argentino sí)
+- **El puente argentino:** eliminatorias sudamericanas en el Maracaná. Es el "se tiró" de cualquier discusión de cancha, llevado hasta una hoja de afeitar.
 - **Carril:** trampa
 - **La contradicción (≤12 palabras):** Se cortó la cara para ganar en la mesa y perdió todo.
 - **Qué pasó (solo hechos verificados):**
@@ -150,6 +163,8 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 - **Solidez:** alta.
 
 ## 5. Marsella ganó la Champions y le sacaron la Liga (OM–Valenciennes, 1993)
+- **Fuerza:** 5/5 (cara sí: Tapie, Glassmann, Eydelie · pierde algo sí: el título y la categoría · giro sí: campeón de Europa y descendido · asado sí · hincha argentino sí)
+- **El puente argentino:** Jorge Burruchaga está adentro: según las dos fuentes de esta ficha, fue uno de los dos jugadores de Valenciennes que aceptaron. **Antes de abrir el video por ahí, verificar su parte** (qué dijo él y qué resolvió la Justicia francesa sobre él no está en la ficha) y cualquier dato de su carrera que se quiera decir: no se afirma nada de él más allá de lo documentado.
 - **Carril:** trampa (probada en la Justicia)
 - **La contradicción (≤12 palabras):** Campeón de Europa y descendido el mismo año.
 - **Qué pasó (solo hechos verificados):**
@@ -178,6 +193,8 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 - **Solidez:** alta.
 
 ## 6. El penal que no se patea (Cruyff–Olsen 1982, Messi–Suárez 2016)
+- **Fuerza:** 4/5 (cara sí: Messi y Suárez, Cruyff · pierde algo no · giro sí: es legal · asado sí · hincha argentino sí)
+- **El puente argentino:** Messi lo hizo: se la tocó a Suárez en vez de patear, y valió.
 - **Carril:** vacío legal / mecanismo
 - **La contradicción (≤12 palabras):** Un penal puede ser un pase, no un tiro.
 - **Qué pasó (solo hechos verificados):**
@@ -205,6 +222,8 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 - **Solidez:** alta (regla y partidos); el "relato" de por qué es legal descansa en el texto de la regla que sí leí.
 
 ## 7. 149 a 0, todos en contra (Adema–SOE, Madagascar 2002)
+- **Fuerza:** 2/5 (cara sí: el entrenador · pierde algo no: las sanciones tienen una sola fuente y nombran personas · giro no: es una sola nota · asado sí · hincha argentino no)
+- **El puente argentino:** no hay argentinos. Queda la comparación con el hincha que siempre dice que el árbitro lo perjudicó: estos protestaron de verdad.
 - **Carril:** trampa (protesta)
 - **La contradicción (≤12 palabras):** Protestaron un arbitraje metiéndose 149 goles en contra.
 - **Qué pasó (solo hechos verificados):**
@@ -229,6 +248,8 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 - **Solidez:** media-alta (núcleo 149-0 y motivo: sólido; detalles y sanciones: no).
 
 ## 8. Kaiser, el futbolista que no jugaba
+- **Fuerza:** 3/5 (cara sí: Kaiser · pierde algo no · giro sí: lo único que se pudo chequear, Ajaccio, lo desmiente · asado sí · hincha argentino no)
+- **El puente argentino:** sin puente firme. Lo de Independiente se contradice entre las fuentes y no se usa. Queda la comparación con el que miente el currículum.
 - **Carril:** trampa
 - **La contradicción (≤12 palabras):** Pasó por clubes grandes sin jugar un partido oficial (según su relato).
 - **Qué pasó (hechos con 2 fuentes; el resto es su versión):**
@@ -255,6 +276,8 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 - **Solidez:** media. Entra solo con "según su relato" y los dos o tres hechos corroborados; el guion no puede decir "nunca jugó" en seco.
 
 ## 9. Ali Dia: el "primo de Weah" en la Premier (1996)
+- **Fuerza:** 3/5 (cara sí: Ali Dia y Souness · pierde algo no · giro sí: Souness dice que nadie lo engañó · asado sí · hincha argentino no)
+- **El puente argentino:** sin puente firme. Queda la comparación con el "amigo de" que entra a un club por un llamado.
 - **Carril:** trampa / versión vs. leyenda
 - **La contradicción (≤12 palabras):** Lo metieron en la Premier por un llamado falso. O no.
 - **Qué pasó (solo hechos con 2 fuentes):**
@@ -281,6 +304,10 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 ---
 
 ## 10. La elección de la AFA que terminó 38 a 38 con 75 votantes (2015)
+
+> **Completada el 2026-12-21** (final, citas reales, contradicciones y "cuidado", con sus links): `videos/003-afa-38-38/ficha.md`. Donde difiera de lo de abajo, manda esa. Ojo: Tapia no fue elegido "por unanimidad" (40 votos de 43) y lo de la FIFA fue un comité de normalización, no una intervención.
+- **Fuerza:** 5/5 (cara sí: Segura y Tinelli · pierde algo sí: la presidencia de la AFA · giro sí: no se pudo repetir porque dos ya se habían ido · asado sí · hincha argentino sí)
+- **El puente argentino:** es la AFA: no hace falta puente.
 - **Carril:** argentino absurdo
 - **La contradicción (≤12 palabras):** 75 votantes, 38 votos para cada uno.
 - **Qué pasó (solo hechos verificados):**
@@ -308,6 +335,8 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 - **Solidez:** alta.
 
 ## 11. 1988/89: empataban y pateaban penales por un punto
+- **Fuerza:** 2/5 (cara no · pierde algo no: se jugaba un punto · giro no · asado sí · hincha argentino sí)
+- **El puente argentino:** fútbol argentino: Argentinos–Racing en cancha de Ferro. Le falta una persona y un giro; hoy es un dato curioso más que una historia.
 - **Carril:** argentino absurdo
 - **La contradicción (≤12 palabras):** Empataron 2 a 2 y patearon 44 penales por un punto.
 - **Qué pasó (solo hechos verificados):**
@@ -334,6 +363,8 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 - **Solidez:** alta.
 
 ## 12. Rubino y las 36 rojas (Claypole–Victoriano Arenas, 2011)
+- **Fuerza:** 3/5, y 4/5 si se confirma lo del tribunal (cara sí: el árbitro Rubino · pierde algo no · giro pendiente: "el tribunal sancionó a cuatro" es una sanción con una sola fuente, o sea hecho duro sin confirmar · asado sí · hincha argentino sí)
+- **El puente argentino:** Primera D de la AFA: el potrero con planilla.
 - **Carril:** argentino absurdo
 - **La contradicción (≤12 palabras):** Sacó 36 rojas. El tribunal sancionó a cuatro jugadores.
 - **Qué pasó (con los reparos de abajo):**
@@ -343,7 +374,7 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 - **El mecanismo que la animación puede mostrar:** la planilla de informe del árbitro: 36 nombres en una columna, y la resolución del tribunal con 4. La cuenta que no cierra entre lo que informa el árbitro y lo que se sanciona.
 - **Segundo gancho posible:** la pregunta del árbitro años después: "no sé si lo volvería a hacer".
 - **A qué amigo se lo mandan:** el arquero del grupo; el que "arbitró un partido de amigos".
-- **Blancos posibles para el humor:** el sistema de expulsiones y el tribunal, no los jugadores. **Atención:** Primera D es amateur; el manual de humor prohíbe pegarle a jugadores amateurs. Además es una pelea: el foco excluye violencia. Solo entra si el tema es el papeleo (36 informadas, 4 sancionadas) y la pelea queda en una frase seca. **NO** nombrar jugadores.
+- **Blancos posibles para el humor:** el sistema de expulsiones y el tribunal, no los jugadores. **Atención:** Primera D es amateur; el manual de humor prohíbe pegarle a jugadores amateurs. Además es una pelea: desde el 2026-12-20 la violencia ya no deja la historia afuera (`manual/foco.md`, "Lo sensible sí entra"), pero se cuenta en serio y solo con hecho duro, y el chiste no va a nadie que haya salido lastimado. El tema sigue siendo el papeleo (36 informadas, 4 sancionadas). **NO** nombrar jugadores.
 - **Puertas:** 1 sí (solo si se confirma lo del tribunal) · 2 sí · 3 sí
 - **Datos y fuentes:**
   - Claypole vs Victoriano Arenas, Primera D, árbitro Damián Rubino, 36 rojas, a todos los involucrados → https://www.teletica.com/187546_36-tarjetas-rojas-asi-vivio-el-arbitro-argentino-el-futbol-con-mas-expulsados-de-la-historia (nota de BBC Mundo), https://www.alairelibre.cl/futbol/se-cumplen-10-anos-del-dia-en-que-un-arbitro-saco-36-tarjetas-rojas-en-un-partido/
@@ -357,6 +388,8 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 - **Solidez:** media. El núcleo (36 rojas, Rubino, equipos) está en dos fuentes; la contradicción buena, no.
 
 ## 13. Rosario Central, "campeón de liga" de una liga que no existió (2025)
+- **Fuerza:** 3/5 (cara sí: Verón y Toviggino · pierde algo no · giro no · asado sí · hincha argentino sí: divide)
+- **El puente argentino:** Rosario Central, Estudiantes y la AFA. Divide hinchadas; ojo que es actualidad vieja y puede haber cambiado.
 - **Carril:** argentino absurdo
 - **La contradicción (≤12 palabras):** Campeón de Liga 2025 de un torneo sin liga.
 - **Qué pasó (solo hechos verificados):**
@@ -379,10 +412,12 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
   - 66 puntos, 18 victorias, 12 empates, 2 derrotas: 1 fuente (El Economista).
   - Si lo decidió el Comité Ejecutivo de la AFA o el de la Liga: **contradicción** (La Nación y El Observador dicen AFA; El Economista dice Liga Profesional).
   - Triangular "Supercampeón": 1 fuente (El Observador).
-  - **Actualidad:** pasó hace poco más de un año y puede haber cambiado (reglamento 2026, nuevo reconocimiento). Chequear el estado actual antes de producir; el foco excluye polémicas de la semana y esta está en el borde.
+  - **Actualidad:** pasó hace poco más de un año y puede haber cambiado (reglamento 2026, nuevo reconocimiento). Chequear el estado actual antes de producir; si sigue viva, va por el carril rápido de actualidad de `manual/formatos.md`.
 - **Solidez:** media.
 
 ## 14. La final de la Libertadores se jugó en Madrid (2018)
+- **Fuerza:** 1/5 (cara no · pierde algo no · giro no · asado no: ya la sabe todo el mundo · hincha argentino sí)
+- **El puente argentino:** Boca–River. La conoce todo el mundo, y por eso no tiene revelación: haría falta un ángulo que no se sepa.
 - **Carril:** argentino absurdo
 - **La contradicción (≤12 palabras):** La Copa de América se definió en Europa.
 - **Qué pasó (solo hechos verificados):**
@@ -393,7 +428,7 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 - **El mecanismo que la animación puede mostrar:** un mapa con la distancia entre Buenos Aires y Madrid, y la línea de fechas con las dos postergaciones.
 - **Segundo gancho posible:** "Fue una excepción. La Conmebol lo dijo." Y la final siguiente, otra vez en Sudamérica.
 - **A qué amigo se lo mandan:** el hincha de Boca o de River que se pelea (y el amigo que dice "la Libertadores es de América").
-- **Blancos posibles para el humor:** la Conmebol (decisión documentada). **NO** el ataque al micro, ni "las hinchadas" en general, ni quién lo hizo (la violencia está fuera del foco incluso como contexto de un chiste). El Real Madrid ofreció el estadio gratis (Wikipedia); el motivo que se le atribuye (apoyar la candidatura al Mundial 2030) es "reportado" y no se debe afirmar.
+- **Blancos posibles para el humor:** la Conmebol (decisión documentada). **NO** el ataque al micro, ni "las hinchadas" en general, ni quién lo hizo (desde el 2026-12-20 el ataque se puede **contar**, en serio y con hecho duro; lo que sigue sin poder ser es el blanco o el contexto de un chiste). El Real Madrid ofreció el estadio gratis (Wikipedia); el motivo que se le atribuye (apoyar la candidatura al Mundial 2030) es "reportado" y no se debe afirmar.
 - **Puertas:** 1 sí · 2 sí · 3 sí
 - **Datos y fuentes:**
   - Ida 2-2 el 11-nov-2018; vuelta 24-nov postergada; final 9-dic en el Bernabéu; River 3-1 en el alargue, 5-3 global → https://en.wikipedia.org/wiki/2018_Copa_Libertadores_Finals, https://www.fourfourtwo.com/us/news/river-plate-3-boca-juniors-1-aet-5-3-agg-quintero-and-martinez-clinch-libertadores-title-extra
@@ -418,7 +453,7 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 | Suárez-Ghana 2010, Rivaldo-Turquía 2002, bidón de Branco 1990, mano de Dios 1986 | **No investigadas**: muy conocidas, y no llegué a abrir fuentes para ninguna. No son "descartadas por mito": quedan pendientes. |
 | Reglas raras de IFAB (gol directo de lateral, saque de arco al propio arco, etc.) | No investigadas por tiempo. |
 | Árbitro Rubino como historia "directa" | Entra con reparos (12). |
-| Copa Libertadores / Boca–River: ataque al micro | Fuera del foco (violencia). |
+| Copa Libertadores / Boca–River: ataque al micro | Era "fuera del foco (violencia)". Desde el 2026-12-20 se puede contar en serio; ningún chiste con el ataque. |
 | Alfileres de Estudiantes de los 60 | No investigada (la pista misma advertía que podía ser solo anécdota). |
 | Argentina–Perú 1978 | No investigada. Nunca probado: si se abre, entra solo si el guion deja clarísimo qué es hecho y qué es versión. |
 | Descensos suspendidos / reglas cambiadas con el torneo empezado | No investigadas. Hay material posible en 2014 (La Gaceta cita el cambio de formato con el torneo ya en marcha) pero no alcanzó a verificar 2 fuentes por caso. |

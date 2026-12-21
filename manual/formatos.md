@@ -4,22 +4,24 @@ Lo decidió Lazar el 2026-12-19: dos formatos. Lo que busca es "llenar de polém
 
 ## 1. Dato (como Barbados)
 
-- **Qué es:** una historia loca y verdadera, contada con humor negro.
-- **Molde:** gancho → historia → mecanismo → remate. Es el de `manual/storytelling.md`.
-- **Duración:** de 1 a 2 minutos (desde el estilo 3, 2026-12-20; antes 45 a 65 s).
-- **CTA:** en voz, que lo manden; en pantalla, que nos sigan (`manual/cta.md`).
+- **Qué es:** una historia loca y verdadera, contada con humor ácido y seco (`manual/humor.md`).
+- **Molde:** gancho de choque → qué se jugaba → segundo gancho → la regla rara → el caos → cómo terminó → cierre seco. Cómo se escribe está en `manual/storytelling.md`; la vara es `manual/guion-vara.md`.
+- **Duración:** la que pida la historia; lo habitual, de 45 a 80 segundos (Lazar, 2026-12-21; antes de 1 a 2 minutos). Más de 80 solo si cada bloque de 10 a 15 segundos escala.
+- **Cierre:** una sentencia seca, sin pedido; en pantalla, que nos sigan (`manual/cta.md`).
 
 ## 2. Polémica
 
 - **Qué es:** una pregunta que divide. Puede ser una comparación ("¿qué pesa más: descender o perder la final contra tu rival?"), un "¿quién es más grande?" (Racing o Estudiantes, Racing o San Lorenzo, Vélez…), un mito para bajar ("¿los Galácticos que le ganó Boca eran tan buenos como dicen los bosteros?") o un contraste con mala leche (Arsenal: de ganar la Sudamericana con el presidente de la AFA de hincha a descender a la C).
-- **Molde:**
-  1. **Pregunta picante** en la primera frase.
-  2. **Datos firmes de los dos lados**: títulos, resultados, fechas, cada uno con 2 fuentes.
-  3. **Opinión venenosa del narrador** al final, que toma partido sin guardarse nada.
-  4. **CTA para comentar.**
-- **Duración:** de 1 a 2 minutos (desde el estilo 3, 2026-12-20; antes 30 a 45 s). Con más tiempo entran más datos de cada lado, siempre con 2 fuentes.
+- **Molde** (desde el 2026-12-20 la Polémica también es una historia; la primera salió como una planilla: dato, dato, chiste, tres veces):
+  1. **Alguien dijo o hizo algo**, y de ahí sale la pregunta picante. Una persona y una escena, no un tema.
+  2. **Se complica:** el dato del otro lado, el que le duele al primero. Cada dato entra porque mueve la pelea y se engancha con el anterior ("pero ojo", "el tema es que"); una lista de números no es una pelea.
+  3. **La vuelta que se guardó:** el motivo, la contradicción o el detalle que cambia cómo se lee la pregunta.
+  4. **Opinión venenosa del narrador**, que toma partido sin guardarse nada.
+  5. **Cierre con pólvora:** la postura picante es la última frase. Sin pregunta de encuesta ni pedido.
+- **Humor:** igual que en el Dato: cara de piedra, como mucho un golpe ácido (dos si el segundo es el cierre) y sin comparaciones traídas de otro mundo (`manual/humor.md`). La cargada a una hinchada vale.
+- **Duración:** la que pida la historia; lo habitual, de 45 a 80 segundos (Lazar, 2026-12-21; antes de 1 a 2 minutos). Con más tiempo entran más datos de cada lado, siempre con 2 fuentes.
 - **Imagen:** escenas simples y reutilizables (tribuna, dos hinchas discutiendo, marcador, comparación lado a lado), para producir rápido.
-- **CTA:** en voz, que comenten ("¿Quién pesa más? Te leo") o que se lo manden al hincha del otro equipo; en pantalla, que nos sigan.
+- **Cierre:** en voz, la postura del narrador; en pantalla, que nos sigan; la pregunta va escrita en el comentario fijado.
 
 ### La regla de oro de la polémica: el veneno va en la opinión, nunca en el dato
 
@@ -33,8 +35,8 @@ Lo decidió Lazar el 2026-12-19: dos formatos. Lo que busca es "llenar de polém
 Lo que está pasando esa semana es el centro de la polémica, y a veces la puerta de un Dato.
 
 - **Entran:** récords, números, resultados, reglas raras y declaraciones públicas.
-- **No entran:** rumores, "se dice que", acusaciones sin fallo.
-- **Fuentes:** 2 por dato igual, pero valen medios grandes del día (Olé, TyC Sports, ESPN, La Nación, Clarín) y las cuentas oficiales de clubes, la AFA o la Conmebol. Dos notas que se copian entre sí cuentan como una.
+- **No entran:** rumores y "se dice que". Una acusación entra solo si está documentada (quién acusó y dónde) y se cuenta como acusación, nunca como hecho (`manual/foco.md`).
+- **Fuentes:** 2 por hecho duro igual (el color alcanza con 1: `manual/storytelling.md`), pero valen medios grandes del día (Olé, TyC Sports, ESPN, La Nación, Clarín) y las cuentas oficiales de clubes, la AFA o la Conmebol. Dos notas que se copian entre sí cuentan como una.
 - **Vencimiento:** el día que se publica se chequea que el tema siga vigente y que ningún dato haya cambiado.
 - **Objetivo:** que salga en 24 a 48 horas desde que el tema explota.
 

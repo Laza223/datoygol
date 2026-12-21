@@ -14,7 +14,7 @@ Ilustración vectorial plana con sombreado suave. Personajes de marioneta (cada 
 
 ## 1. Formato y zonas seguras
 
-- **1080×1920, 30 cuadros por segundo, de 1 a 2 minutos** (Lazar, 2026-12-20). La referencia dura 63 s de historia; arriba de 90 s, cada tramo tiene que ganarse su lugar.
+- **1080×1920, 30 cuadros por segundo, de 45 a 80 segundos lo habitual** (Lazar, 2026-12-21; antes de 1 a 2 minutos). La referencia dura 63 s de historia; arriba de 90 s, cada tramo tiene que ganarse su lugar.
 - **La voz y la acción arrancan en el cuadro 0.** No hay intro ni logo.
 - **Zonas** (en 1080×1920; los topes de Instagram que ya usábamos siguen):
 

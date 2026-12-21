@@ -29,7 +29,8 @@ Canal extra pedido por Lazar (puede venir vacío): $ARGUMENTS
 7. **Comparar.** Qué tienen los de muchas vistas que les falta a los otros. Separá lo que se repite en casi todos de lo que viste una sola vez.
 8. **Hoja de reglas.** Actualizá `investigacion/hoja-de-reglas.md`: una página, fecha nueva, y conservá la sección "De qué estoy menos seguro" puesta al día. Mostrásela a Lazar con un resumen de qué cambió respecto de la anterior.
 9. **Si una regla nueva contradice `manual/storytelling.md`**, no lo edites: proponé el cambio y esperá que Lazar lo apruebe.
-10. Commit (conventional commits en español).
+10. **Hoja de guion** (`investigacion/hoja-de-guion.md`). Es de este paso y es aparte de la hoja de reglas: sale de **reels contados en rioplatense que eligió Lazar**, no de Ricks Clips. Buscá candidatos (fútbol primero; también casos contados), mostrale una lista corta con link y vistas, y de los que elija: bajá solo el audio (`yt-dlp -x --audio-format mp3`, funciona con TikTok), transcribilo con `faster-whisper` y medí los primeros 8 segundos, cómo dan el contexto, qué pregunta queda abierta en cada tramo, el largo de las frases, los conectores, cuánto humor hay y de qué tipo, y cómo cierran. Una página. Se estudia cómo suenan; no se copia ninguna frase. Se actualiza cada vez que Lazar suma un reel de referencia.
+11. Commit (conventional commits en español).
 
 ## Comandos que ya funcionaron (18/12/2026)
 

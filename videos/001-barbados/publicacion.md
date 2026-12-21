@@ -4,13 +4,11 @@
 
 - **Activar la etiqueta de IA de Instagram.** La voz es de ElevenLabs: sin la etiqueta no se publica (regla dura n.º 5).
 
-## CTA en voz (ya está en `guion.md`, última línea)
+## CTA en voz
 
-> Mandáselo al que putea al defensor. Y tiene un Duna.
+Ninguno desde el 2026-12-21 (regla de Lazar: la voz no pide nada). El guion cierra con "Y el gol doble no se volvió a usar." El pedido de seguir va escrito en pantalla; el de mandar, en el texto del post.
 
-Va después del remate del manicomio, con medio segundo de aire.
-
-## Texto en pantalla (últimos 2 o 3 segundos, mientras suena el CTA)
+## Texto en pantalla (últimos 2 o 3 segundos, sobre el cierre)
 
 ```
 SEGUÍ A DATO Y GOL
@@ -31,7 +29,7 @@ Copa del Caribe, 1994. Barbados iba ganando y se hizo un gol en contra a propós
 
 ## Para `/aprender`
 
-- CTA en voz: mandar (con vuelta al chiste del Duna).
+- CTA en voz: ninguno (desde el 2026-12-21).
 - CTA en pantalla: seguir.
 - CTA en post y comentario: comentar (una sola pregunta, en el comentario fijado; el post cierra con una afirmación).
 - Anotar: envíos, comentarios y seguidores ganados.

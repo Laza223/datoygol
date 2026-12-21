@@ -11,12 +11,14 @@ Sale de medir el canal Ricks Clips: vistas y duración de sus últimos 45 videos
 
 ## Guion
 
+> Lo de abajo es lo medido en Ricks Clips (inglés, sin fútbol) y queda como referencia de fondo. Desde el 2026-12-20, cómo se escribe está en `manual/storytelling.md` y la vara de cómo suena es `investigacion/hoja-de-guion.md` (reels en rioplatense elegidos por Lazar), cuando exista.
+
 1. **Primera frase: una persona hace algo que parece estúpido o imposible.** Entra en 3 segundos y tiene 14 palabras o menos. "Apostó todos sus ahorros al caballo más lento." "Le pagó al cura para que le perdonara un crimen que todavía no había cometido."
 2. **Segunda frase: "Resulta que..."** y arma el mundo en 2 o 3 frases: quiénes, qué está en juego.
 3. **Todos se le ríen.** En 4 de los 5 que más rindieron hay alguien que se burla del protagonista, con una línea de diálogo. Ahí vive el humor: lo dice un personaje de la historia, no el narrador. ("Ese caballo perdió una carrera contra el carro del lechero. Y él tiraba del carro.")
 4. **La burla escala** dos o tres veces. El protagonista no se defiende.
 5. **El giro** llega entre el 55 y el 70 % del video: "Entonces, una noche...".
-6. **El mecanismo se explica recién al final** (último 20 a 25 %), otra vez con "Resulta que...", en 2 o 3 frases físicas y concretas.
+6. **El mecanismo se explica recién al final** (último 20 a 25 %), otra vez con "Resulta que...", en 2 o 3 frases físicas y concretas. *(Eso es lo medido en Ricks Clips. En Dato y Gol, desde el 2026-12-21, la regla rara va antes del clímax: `manual/storytelling.md`.)*
 7. **La última frase es la consecuencia y corta en seco.** Sin moraleja, sin despedida, sin pedir nada. ("...y para cuando terminó de deletrear nueve, ya nadie se reía.")
 8. **Largo:** 160 a 245 palabras en inglés, a 3,4–4 palabras por segundo. En castellano hay que medirlo con la voz elegida.
 9. **Los que rindieron poco** no tenían protagonista ni burla: eran explicaciones ("cómo funcionan los analgésicos", "la ciencia de las tragamonedas") o un cuento triste inventado, sin mecanismo.
@@ -40,7 +42,7 @@ Sale de medir el canal Ricks Clips: vistas y duración de sus últimos 45 videos
 ## Para Dato y Gol, traducido
 
 - La historia arranca con **alguien haciendo algo que parece una locura en una cancha**, no con el dato.
-- **Los dardos van en boca de personajes de la historia** (el hincha de atrás, el dirigente, el relator), además de en el narrador.
+- **Lo que dice alguien de la historia** (el hincha de atrás, el dirigente, el relator) sirve para que el que mira se sienta adentro. *Cambió el 2026-12-20: ya no es obligación ni el lugar fijo de un dardo; ver `manual/humor.md`.*
 - **El mecanismo de la trampa se muestra al final**, metiéndose adentro: el reglamento abierto, la tabla, lo que veía el árbitro.
 - Apuntar a **45–65 segundos**, no a 35–45 como decía el contexto maestro. *Desde el estilo 3 (2026-12-20) la duración es de 1 a 2 minutos: ver `manual/formatos.md`.*
 

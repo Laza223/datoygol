@@ -1,5 +1,7 @@
 # Ganchos: 001 Barbados–Granada 1994
 
+**Vigente (Lazar, 2026-12-21):** "Faltando tres minutos y ganando 2 a 1, un defensor metió un gol en contra a propósito. Y fue la jugada más inteligente del partido." Lo escribió él junto con todo el guion nuevo (`manual/guion-vara.md`). Lo de abajo es el historial del 2026-12-19.
+
 **Elegido (Lazar, 2026-12-19), escrito por él sobre la base del finalista A (el 6):**
 
 > "Minuto 87 y el equipo de Barbados estaba ganando 2 a 1, hasta que su defensor le rompe el arco a su propio arquero. Sí, gol en contra. Y el partido se va 2 a 2."

@@ -15,7 +15,7 @@ Es el método del video de Cimientos IA ("Cómo hago videos 3D como los de Ricks
 |---|---|---|
 | **Sonnet** | Dirigir: investigar, proponer, mostrarte opciones, revisar. | Piensa con vos y gasta poco. |
 | **Opus** | Construir: armar el motor y animar el video. | Es el trabajo pesado. Gasta más de tu plan. |
-| **El mejor que tengas** | Escribir el guion y la pasada de ácido. | Es poco texto (gasta poco) y es donde más se nota la calidad. |
+| **El mejor que tengas** | Escribir el gancho y el guion. | Es poco texto (gasta poco) y es donde más se nota la calidad. |
 
 ## Se hace una sola vez
 
@@ -29,16 +29,20 @@ Es el método del video de Cimientos IA ("Cómo hago videos 3D como los de Ricks
 
 | Paso | Comando | Modelo | Qué hace | Qué elegís vos |
 |---|---|---|---|---|
-| 4 | `/historia` | Sonnet | Te propone historias del banco o busca y verifica nuevas. | Cuál se hace. |
-| 5 | `/guion` | El mejor que tengas | Primero te da 3 ganchos para elegir, después escribe el guion derecho con la fórmula de storytelling y por último le pasa el ácido. | El gancho, el guion y cada dardo. |
+| 4 | `/historia` | Sonnet | Te propone historias del banco, ordenadas por fuerza, o busca nuevas y las deja listas para contar (secuencia, detalles, el puente argentino). | Cuál se hace. |
+| 5 | `/guion` | El mejor que tengas | Primero te da 3 ganchos para elegir (de choque, sin preguntas, ya probados en frío). Después escribe el guion: la regla rara antes del clímax, una idea por oración, humor con cara de piedra (como mucho un golpe ácido) y cierre seco. | El gancho y el guion. |
 | 6 | `/verificar` | Sonnet, **sesión nueva** | Con la cabeza limpia intenta refutar cada dato y marca los chistes que no dan gracia. | Qué se corrige. |
 | 7 | `/video` | Opus | Graba la voz, anima, pone letras y sonidos, te muestra un borrador y exporta. | Mirás el borrador dos veces (una mirando, otra solo escuchando) y decís qué cambiar. |
 | 8 | `/aprender` | Sonnet | Anota qué te gustó, qué no y por qué. Lo lee el próximo video. | Le contás qué te pareció. |
 
+## Varios reels a la vez: `/tanda`
+
+Hace 10 reels juntos (o los que pidas), etapa por etapa: historias, ganchos, guiones, plata de la voz y borradores. En cada etapa trabajan muchos agentes a la vez y a vos te llega **una sola hoja para toda la tanda** ("todos el recomendado salvo el 006: B"). Abrí una sesión nueva por etapa y escribí `/tanda sigue`: retoma desde `tandas/TNN/estado.md`. La voz y el video se hacen de a uno, porque usan toda la máquina.
+
 ## Dos comandos sueltos
 
-- `/gancho NNN` (o `/gancho "un hecho"`): solo los ganchos. 12 opciones con 6 palancas, filtro y 3 finalistas. `/guion` ya lo hace adentro; usalo aparte cuando un gancho no te convence o querés probar un hecho antes de decidir si se hace.
-- La skill `storytelling` no se llama: Claude la lee sola cada vez que escribe o revisa un guion. Tiene la fórmula de Franco Pisso adaptada a Dato y Gol.
+- `/gancho NNN` (o `/gancho "un hecho"`): solo los ganchos. Los primeros segundos del video (golpe, segunda línea, primer cuadro y texto), abiertos desde distintas puertas, con filtro, prueba en frío y 3 finalistas. `/guion` ya lo hace adentro; usalo aparte cuando un gancho no te convence o querés probar un hecho antes de decidir si se hace.
+- La skill `storytelling` no se llama: Claude la lee sola cada vez que escribe o revisa un guion. Tiene la fórmula de Franco Pisso adaptada a Dato y Gol y la prueba de oído.
 
 ## Dónde queda cada cosa
 

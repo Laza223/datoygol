@@ -23,6 +23,27 @@ Cada vez que hay opciones (ganchos, dardos, versiones), el juez dice antes cuál
 | 2026-12-20 | 002 River-Boca (Polémica) | Remate, 2.ª tanda (chocó borracho y el árbol venía fuerte / cirujano y cicatriz / reserva: tu ex) | Chocó borracho; riesgo de "ninguno" otra vez | El borracho | Sí | Absurdo negro con una excusa que no se ve venir ("el árbol venía fuerte"). Mi miedo al "ninguno" fue exagerado: la segunda tanda, apuntada a su gusto, pegó. |
 | 2026-12-20 | 002 River-Boca (Polémica) | Borrador (2.ª versión, con los 9 arreglos) | Le gusta el estilo; el embarazo es lo mejor; lo que más molesta: la balanza final y "Para mí no" (38,5–39 s) | Rechazó el **estilo de animación** entero y eligió otro (estilo 3, marionetas 2D) | No | Predije que el estilo le gustaba porque había aprobado el piloto. Aprobar un piloto de 5 s no es aprobar 45 s del mismo estilo: en un video entero se nota si faltan detalles. Desde ahora, el borrador se juzga contra la lista de micro-interacciones de `manual/animacion.md` (sección 9) y lado a lado con cuadros de la referencia de @detrasdel_balon. |
 
+## Corrección de rumbo (2026-12-20)
+
+Lazar miró los dos guiones terminados y dijo que el sistema "abusa de los chistes" y que los ganchos son "muy malos". Yo había aprobado los dos. Lo que hice mal:
+
+- **Juzgué chiste por chiste.** Cada dardo ganó su votación y el guion entero perdió: en Barbados el 30 % de las palabras eran chiste y la mejor escena (Barbados cuidando los dos arcos) quedó tapada por una comparación. Desde ahora se juzga **el guion completo, con los dardos puestos**.
+- **Premié lo negro por sí mismo.** Este registro dice qué chiste prefiere Lazar entre los que se le ofrecen; no dice cuántos quiere. "Lo más negro va primero" vale para elegir entre dos dardos, no para sumar dardos.
+- **Dejé pasar tres chistes con la misma forma** (River-Boca: tres comparaciones, dos arrancan con "Es el…"). Se ven venir.
+- **No leí en frío.** Aprobé guiones que hay que releer para entender ("Granada hizo la cuenta: perdiendo por uno pasaba…") porque ya conocía la historia. El gancho y el guion se leen una vez, antes de abrir la ficha.
+
+## Corrección de rumbo 2 (2026-12-21)
+
+Lazar leyó el guion de prueba de Barbados y lo devolvió: "gancho tibio, exceso de chistes forzados que cortan el ritmo, revelación tardía de la regla y frases redundantes". Qué falló del lado del juez y del director:
+
+- **El gancho.** El juez en frío predijo que Lazar elegiría el del acto (una afirmación). El director puso de provisorio el de la pregunta ("¿Qué hacés?") porque había pasado mejor la lectura en frío. Lazar descartó el de la pregunta. **El juez acertó y no se lo escuchó.** Desde ahora las preguntas no entran ni como opción.
+- **Los chistes.** Dos lectores a ciegas dijeron que el Duna y el manicomio eran lo más gracioso, y el verificador les pasó las cinco pruebas porque "los eligió Lazar". Lazar los marcó como MAL. Que él haya elegido un chiste una vez no lo vuelve vara para siempre: se juzga con la regla vigente, no con el registro.
+- **El diálogo inventado.** A los dos lectores les gustó la línea de la platea. Lazar no quiere diálogos inventados. El lector en frío mide si se entiende y si retiene; **no mide el gusto de Lazar**.
+- **El orden.** El primer lector a ciegas había dicho "pondría la regla del gol doble antes del gol en contra". Era la misma corrección que después hizo Lazar, y se dejó pasar porque contradecía "el porqué va al final".
+- **La redundancia.** Nadie contó las cosas dichas dos veces. Ahora hay un paso de tijera.
+
+Lo que queda: cuando un lector en frío contradice una regla del manual, se le muestra a Lazar la contradicción en vez de resolverla a favor del manual.
+
 ## Racha
 
 - Reels seguidos en que el juez acertó todo: **0**
