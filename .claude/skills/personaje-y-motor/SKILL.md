@@ -44,7 +44,7 @@ Vos dirigís (Sonnet). Lo que se construye lo hace el agente `constructor` (Opus
 
 - Paquetes solo con pnpm. Donde la skill de HyperFrames diga `npx hyperframes`, usá `pnpm exec hyperframes`.
 - Una dependencia nueva se le consulta a Lazar antes de instalarla, diciéndole para qué sirve.
-- Tipografía: la redondeada de los subtítulos se baja solo con permiso de Lazar y con licencia libre (regla 8 de `CLAUDE.md`). Hasta entonces, Montserrat, que ya está en el motor.
+- Tipografía: Baloo 2 (ExtraBold para subtítulos, Bold para gráficos), ya en `motor/estilo3/fuentes/` con su licencia. Otra tipografía se baja solo con permiso de Lazar (regla 8 de `CLAUDE.md`) y se anota en `motor/estilo3/fuentes/CREDITOS.md`.
 - Todo determinista: el tiempo sale de HyperFrames y el azar de `motor/azar.js`.
 - Personajes y carteles propios: no se copian los dibujos de la referencia ni de nadie; ni escudos ni marcas reales.
 - Si Lazar pide un cambio, lo dice como habla ("quiero que tenga una gorra"). No le pidas términos técnicos.

@@ -7,7 +7,7 @@ El motor de marionetas 2D por capas, armado y aprobado en una sesión. Se lee an
 - **La marioneta A, semi-realista**, la más parecida a la referencia. No eligió la caricatura (B) ni la estilizada (C).
 - **El elenco en el estadio, con la cámara:** "está muy bien todo: movimiento de cámara, animaciones, gestos, casi todo". El golpe de zoom con paralaje (la hinchada casi quieta y los personajes que crecen), los parpadeos, la respiración, las banderas y las caras que cambian de golpe.
 - **El kit:** "me gustó". Los subtítulos letra por letra con karaoke, los números que saltan con rebote, el sello DATO y el ladrillo que cae y rebota.
-- **Fredoka** para los subtítulos, la redondeada más parecida a la de la referencia.
+- **Baloo 2** para los subtítulos: se probó primero Fredoka en los pilotos y Lazar eligió Baloo 2 (2026-12-21) mirando las dos lado a lado; es la más parecida a la de la referencia.
 - **Los dos pilotos** (Barbados y River-Boca, 15 s cada uno), con lo que todavía falta: los aprobó.
 
 ## Qué no le gustó y cómo se arregló

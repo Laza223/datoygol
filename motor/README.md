@@ -17,7 +17,7 @@ Todo es SVG y HTML con GSAP adentro de HyperFrames. Cada pieza dibuja desde el s
 | `estilo3/utileria.js` | Objetos que se repiten entre videos: copa genérica, podio, arco con red que se infla y se rompe, pelota con estela, tele sin marca, mesa de conferencia con micrófonos y telón. Sin escudos ni logos. | `crearCopa`, `crearPodio`, `crearArco`, `crearTiro`, `crearTele`, `crearMesa`, `crearTelon`, `saltito` |
 | `estilo3/reloj.js` | Engancha el dibujo al tiempo de HyperFrames. `pista` y `animar` animan poses desde `t`. | `alCuadro(tl, (t) => ..., duracion)` |
 | `estilo3/color.js` | Aclara, oscurece y mezcla colores, para el sombreado y el contorno. | `oscurecer(hex, k)`, `aclarar`, `mezclar` |
-| `estilo3/fuentes/` | Fredoka (OFL, permiso de Lazar), con `OFL.txt` y `CREDITOS.md`. Cada `index.html` la carga con `@font-face` desde su copia del motor. | — |
+| `estilo3/fuentes/` | Baloo 2 ExtraBold (800) y Bold (700), en `.woff2` (OFL, permiso de Lazar), con `OFL.txt` y `CREDITOS.md`. Cada `index.html` las carga con `@font-face` desde su copia del motor. | — |
 
 **Falta:** `transiciones.js` (flash con foto, atravesar la foto, paso del tiempo, revelación desde el cielo y vuelta al principio). Se arma con el primer video que lo necesite.
 

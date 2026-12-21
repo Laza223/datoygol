@@ -201,7 +201,7 @@ export function crearEstadio(svg, op = {}) {
     el("rect", { x: IZQ, y: y + 84, width: DER - IZQ, height: 8, fill: noche ? "#0B2E1A" : "#16512C" }, g);
     const texto = op.cartel || "TORNEO DEL BARRIO · 2026";
     for (const x of [540 - 1060, 540, 540 + 1060]) {
-      const tx = el("text", { x, y: y + 58, "text-anchor": "middle", "font-family": "Montserrat, Fredoka, sans-serif", "font-weight": 700, "font-size": 44, "letter-spacing": 6, fill: noche ? "#D7EBDA" : "#EAF4E6" }, g);
+      const tx = el("text", { x, y: y + 58, "text-anchor": "middle", "font-family": "Baloo 2, sans-serif", "font-weight": 700, "font-size": 44, "letter-spacing": 6, fill: noche ? "#D7EBDA" : "#EAF4E6" }, g);
       tx.textContent = texto;
     }
   }

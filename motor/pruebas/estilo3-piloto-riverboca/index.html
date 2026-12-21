@@ -7,13 +7,15 @@
      escena en escena.js. El motor es una copia: node motor/herramientas/copiar-motor.mjs motor/pruebas/estilo3-piloto-riverboca --estilo3
      La voz se copia de videos/*/video/assets/voz.mp3 a assets/ (no se commitea). -->
 <style>
-  @font-face { font-family: "Fredoka"; src: url("motor/estilo3/fuentes/Fredoka.ttf") format("truetype"); font-weight: 300 700; font-display: block; }
+  @font-face { font-family: "Baloo 2"; src: url("motor/estilo3/fuentes/Baloo2-ExtraBold.woff2") format("woff2"); font-weight: 800; font-display: block; }
+  @font-face { font-family: "Baloo 2"; src: url("motor/estilo3/fuentes/Baloo2-Bold.woff2") format("woff2"); font-weight: 700; font-display: block; }
   html, body { margin: 0; background: #000; }
-  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Fredoka", sans-serif; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Baloo 2", sans-serif; }
   .toma { position: absolute; inset: 0; }
   .toma svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
 </style>
-<link rel="preload" href="motor/estilo3/fuentes/Fredoka.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="motor/estilo3/fuentes/Baloo2-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="motor/estilo3/fuentes/Baloo2-Bold.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
 <div id="root" data-composition-id="estilo3-piloto-riverboca" data-start="0" data-duration="14.85" data-width="1080" data-height="1920" data-fps="30">

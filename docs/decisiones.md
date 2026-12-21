@@ -60,7 +60,7 @@ Paso 2 (`/personaje-y-motor`) corrido entero. Piezas en `motor/estilo3/`; qué h
 - **Ojos más reales, no de anime** (pedido de Lazar al ver el elenco): iris chico con blanco alrededor, pupila marcada y un solo brillo chico.
 - **Elenco y estadio aprobados:** "está muy bien todo: movimiento de cámara, animaciones, gestos, casi todo". El estadio va por capas, de día y de noche, y hay banca. El golpe de zoom es de 1,7× en 0,5 s y deja la cabeza en el 35 a 42 % del ancho.
 - **Kit aprobado:** subtítulos letra por letra con karaoke y los 12 gráficos con rebote ("me gustó").
-- **Letra: Fredoka 700** (OFL, permiso de Lazar). Va en subtítulos, gráficos, números y carteles; está en `motor/estilo3/fuentes/` con sus créditos.
+- **Letra: Baloo 2** (OFL, permiso de Lazar el 2026-12-20): ExtraBold para los subtítulos y Bold para los gráficos, los números de las camisetas y los carteles. Está en `motor/estilo3/fuentes/` con sus créditos. Se probó primero Fredoka en los pilotos; **Lazar eligió Baloo 2 mirando las dos lado a lado (2026-12-21)** y Fredoka se descartó.
 - **Los pilotos se hicieron con historias que ya teníamos** (pedido de Lazar): los primeros 13 a 15 s de Barbados y de River-Boca, con las voces reales. Están en `motor/pruebas/estilo3-piloto-*`. Lazar aprobó el motor con esos dos pilotos.
 - **El subtítulo resume la voz solo sacando muletillas** ("dale", "eh", "bueno"). Los artículos y los conectores no se sacan, y **una cita entre comillas no se toca nunca**: en el primer piloto salió "Es torneo más importante" y lo frenó Claude.
 - Render: un piloto de 15 s sale en ~40 s en borrador y ~1 min en final (1080×1920). Es entre 15 y 30 veces más rápido que el estilo 1, que tardaba ~2 s por cuadro.

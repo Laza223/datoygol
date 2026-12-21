@@ -31,7 +31,7 @@ function degrade(padre, paradas, horizontal = true) {
   for (const [o, c, a = 1] of paradas) el("stop", { offset: o, "stop-color": c, "stop-opacity": a }, g);
   return `url(#${id})`;
 }
-const FUENTE = "Fredoka, Montserrat";
+const FUENTE = "Baloo 2";
 
 // Rebote de "cae y se asienta" (el mismo del kit): u de 0 a 1 en el aire, después 2 rebotes.
 // Devuelve { x, y, giro, aplastado } para un objeto que va de `desde` a `hasta` entre t0 y t1.

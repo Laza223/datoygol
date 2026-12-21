@@ -375,7 +375,7 @@ export function crearMarioneta(op = {}) {
       el("path", { d: `M${-s - 1},${y0 + 30} L${-s - 4},${y1 - 4}`, fill: "none", stroke: camiseta, style: "stroke-width: calc(var(--trazo) * 2)", opacity: 0.9 }, shortFrente);
       el("path", { d: `M${s + 1},${y0 + 30} L${s + 4},${y1 - 4}`, fill: "none", stroke: camiseta, style: "stroke-width: calc(var(--trazo) * 2)", opacity: 0.9 }, shortFrente);
       const num = el("text", {
-        x: s * 0.5, y: y1 - 26, "text-anchor": "middle", "dominant-baseline": "central", "font-family": "Montserrat, Fredoka, sans-serif", "font-weight": 700,
+        x: s * 0.5, y: y1 - 26, "text-anchor": "middle", "dominant-baseline": "central", "font-family": "Baloo 2, sans-serif", "font-weight": 700,
         "font-size": s * 0.36, fill: numeroShort, stroke: "none",
       }, shortFrente);
       num.textContent = numero;
@@ -484,7 +484,7 @@ export function crearMarioneta(op = {}) {
     el("path", { d: `M${n(ex - s * 0.5)},${n(ey - s * 0.45)} L${n(ex + s * 0.5)},${n(ey - s * 0.45)} L${n(ex + s * 0.5)},${n(ey + s * 0.2)} Q${n(ex + s * 0.5)},${n(ey + s * 0.75)} ${n(ex)},${n(ey + s * 0.95)} Q${n(ex - s * 0.5)},${n(ey + s * 0.75)} ${n(ex - s * 0.5)},${n(ey + s * 0.2)}Z`, fill: camiseta, stroke: "none" }, camFrente);
   }
   const numFrente = el("text", {
-    x: 0, y: yh + (yr - yh) * 0.5, "text-anchor": "middle", "dominant-baseline": "central", "font-family": "Montserrat, Fredoka, sans-serif", "font-weight": 700,
+    x: 0, y: yh + (yr - yh) * 0.5, "text-anchor": "middle", "dominant-baseline": "central", "font-family": "Baloo 2, sans-serif", "font-weight": 700,
     "font-size": tw * 0.62, fill: detalle, stroke: oscurecer(detalle, 0.35), "paint-order": "stroke",
   }, camFrente);
   numFrente.textContent = traje ? "" : numero;
@@ -492,7 +492,7 @@ export function crearMarioneta(op = {}) {
   camisetaBase(camEspalda, -2, true);
   el("path", { d: `M${n(-nw - 2)},${yh - 10} Q0,${yh - 2} ${n(nw + 2)},${yh - 10}`, fill: "none", stroke: traje ? "#F4F2EA" : detalle, style: "stroke-width: calc(var(--trazo) * 2.4)" }, camEspalda);
   const numEspalda = el("text", {
-    x: 0, y: yh + (yr - yh) * 0.46, "text-anchor": "middle", "dominant-baseline": "central", "font-family": "Montserrat, Fredoka, sans-serif", "font-weight": 700,
+    x: 0, y: yh + (yr - yh) * 0.46, "text-anchor": "middle", "dominant-baseline": "central", "font-family": "Baloo 2, sans-serif", "font-weight": 700,
     "font-size": tw * 1.0, fill: detalle, stroke: oscurecer(detalle, 0.35), "paint-order": "stroke",
   }, camEspalda);
   numEspalda.textContent = traje ? "" : numero;

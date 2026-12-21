@@ -20,8 +20,8 @@ const NS = "http://www.w3.org/2000/svg";
 const FPS = 30;
 const n = (v) => Math.round(v * 10) / 10;
 let cuenta = 0;
-export const FUENTE = "Fredoka, Montserrat"; // la de los gráficos: Fredoka 700 (ver subtitulos.js); Montserrat de respaldo
-const PESO = 700; // Fredoka llega hasta 700
+export const FUENTE = "Baloo 2"; // la de los gráficos: Baloo 2 Bold, peso 700 (ver subtitulos.js)
+const PESO = 700; // Baloo 2 Bold
 
 function el(tag, attrs, padre) {
   const e = document.createElementNS(NS, tag);
@@ -439,7 +439,7 @@ export function crearKit(svg, { palabras = [], particulas = null } = {}) {
       texto(cuerpo, textoSello, { x: -62, y: 6, "font-size": 88, fill: color, "letter-spacing": 4 });
       el("path", { d: "M112,4 L138,32 L180,-26", fill: "none", stroke: color, "stroke-width": 20, "stroke-linecap": "round", "stroke-linejoin": "round" }, cuerpo);
     } else {
-      // sin tilde: el texto solo, del tamaño que entre (Fredoka 700 mide ~0,62 em por letra en mayúsculas)
+      // sin tilde: el texto solo, del tamaño que entre (Baloo 2 Bold mide ~0,6 em por letra en mayúsculas)
       texto(cuerpo, textoSello, { y: 6, "font-size": Math.min(88, (w - 70) / (textoSello.length * 0.66)), fill: color, "letter-spacing": 3 });
     }
     // tinta gastada: unos huecos claros
