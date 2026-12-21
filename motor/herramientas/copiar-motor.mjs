@@ -5,7 +5,7 @@
 //   node motor/herramientas/copiar-motor.mjs videos/001-barbados
 //   pnpm run motor:copiar videos/001-barbados
 //
-// Con --estilo3 copia solo lo del estilo 3 (motor/estilo3/, azar.js y GSAP): sin Three.js ni el
+// Con --estilo3 copia solo lo del estilo 3 (motor/estilo3/ con sus fuentes/, azar.js y GSAP): sin Three.js ni el
 // motor 3D archivado.
 //
 //   pnpm run motor:copiar motor/pruebas/estilo3-marioneta --estilo3

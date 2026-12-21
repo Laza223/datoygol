@@ -1,0 +1,5 @@
+# cuadros de revisión, renders, la voz (está en videos/*/video/assets) y hojas con cuadros de la referencia (no se commitean)
+renders/
+cuadros/
+assets/*.mp3
+comparacion-*.png

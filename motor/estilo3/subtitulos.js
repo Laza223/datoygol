@@ -5,7 +5,7 @@
 //   alCuadro(tl, (t) => subs.actualizar(t), duracion);
 //
 // - Arriba: línea 1 centrada en y ≈ 370 y línea 2 en ≈ 440, ancho máximo 900, centrado.
-// - Letra gruesa (FUENTE, abajo: se cambia en un solo lugar), ~62 px, crema #F8F4E6 con sombra suave
+// - Letra redondeada gruesa (Fredoka 700; FUENTE, abajo), 64 px = mayúscula de ~45 px como la referencia, crema #F8F4E6 con sombra suave
 //   (4 px, desenfoque 6 px, negro al 45 %), sin borde duro. Detrás, un velo azul oscuro que baja desde arriba.
 // - Letra por letra: cada letra sube ~25 px, entra girada ±12°, al 60 % y transparente, y se acomoda en
 //   4 cuadros con back.out; 1 cuadro entre letras. La palabra empieza cuando se dice.
@@ -18,14 +18,29 @@
 
 import { clamp, hash } from "../azar.js";
 
-export const FUENTE = '"Montserrat", sans-serif'; // TODO Lazar: redondeada (Fredoka / Baloo 2) cuando dé el permiso
-export const PESO = 900;
+// Fredoka (redondeada, OFL; permiso de Lazar el 2026-12-20, ver fuentes/CREDITOS.md). La carga cada
+// index.html con @font-face desde su copia del motor (motor/estilo3/fuentes/Fredoka.ttf). Montserrat queda
+// de respaldo: si alguna vez se ve Montserrat en los subtítulos, la @font-face no cargó.
+export const FUENTE = '"Fredoka", "Montserrat", sans-serif';
+export const PESO = 700;
 const FPS = 30;
 const CREMA = [248, 244, 230], AMARILLO = [255, 210, 26];
-const CARACTERES_POR_LINEA = 21; // a 62 px entran ~21 caracteres en 900 px
+const CARACTERES_POR_LINEA = 21; // a 64 px de Fredoka entran ~21 caracteres en 900 px
 const CORTE = /[.?!:…]$/;
-// lo que el subtítulo puede sacar cuando el bloque no entra (manual, sección 7: "puede resumir la voz")
-const MULETILLAS = new Set(["el", "la", "los", "las", "y", "dale", "que", "este", "eh", "bueno"]);
+// lo que el subtítulo puede sacar cuando el bloque no entra (manual, sección 7: "puede resumir la voz").
+// Solo muletillas de verdad: los artículos y los conectores se quedan, porque sacarlos rompe la frase
+// ("arriba de Sudamericana"). Y nunca se toca nada adentro de una cita entre comillas.
+const MULETILLAS = new Set(["dale", "eh", "bueno"]);
+const ABRE_CITA = /^["“«]/, CIERRA_CITA = /["”»][.,;:!?…]*$/;
+const sacables = (ws) => {
+  let enCita = false;
+  return ws.filter((w) => {
+    if (ABRE_CITA.test(w.texto)) enCita = true;
+    const fuera = !enCita;
+    if (CIERRA_CITA.test(w.texto)) enCita = false;
+    return !(fuera && MULETILLAS.has(w.texto.toLowerCase().replace(/[.,;:!?…]+$/, "")));
+  });
+};
 
 const css = (e, estilos) => Object.assign(e.style, estilos);
 const div = (padre, estilos, texto) => {
@@ -52,7 +67,7 @@ export function armarBloques(palabras) {
   const salida = [];
   for (const b0 of bloques) {
     // si no entra en 2 líneas, primero se sacan las muletillas (los datos y los nombres quedan)
-    const sinMuletillas = b0.filter((w) => !MULETILLAS.has(w.texto.toLowerCase()));
+    const sinMuletillas = sacables(b0);
     const b = largo(b0) > CARACTERES_POR_LINEA * 2 - 2 && sinMuletillas.length ? sinMuletillas : b0;
     const pila = [b];
     while (pila.length) {
@@ -83,7 +98,7 @@ export function armarBloques(palabras) {
 }
 
 export function crearSubtitulos(contenedor, frases, op = {}) {
-  const { y1 = 370, y2 = 440, ancho = 900, tam = 62, velo = true } = op;
+  const { y1 = 370, y2 = 440, ancho = 900, tam = 64, velo = true } = op;
   const palabras = frases.flatMap((f) => f.palabras);
   css(contenedor, { pointerEvents: "none" });
   if (velo) div(contenedor, { position: "absolute", left: 0, top: 0, width: "1080px", height: "600px", background: "linear-gradient(to bottom, rgba(10,18,52,0.35), rgba(10,18,52,0))" });

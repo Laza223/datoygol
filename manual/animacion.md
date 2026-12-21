@@ -104,7 +104,7 @@ Tres movimientos y el corte. Nada más.
 
 - **Lugar:** arriba, primera línea centrada en y ≈ 370 y segunda en ≈ 440. Ancho máximo 900 px, centrado. Hasta 2 líneas, de 3 a 6 palabras cada una.
 - **Letra:** sans redondeada muy gruesa, con cuerpo de ~62 px y espaciado amplio. Crema `#F8F4E6` con sombra suave hacia abajo (4 px, desenfoque de 6 px, negro al 45 %). **Sin borde duro.** Detrás va un **velo** azul oscuro que baja desde arriba (opaco al 35 % arriba, transparente hacia y ≈ 600) para que se lea sobre la hinchada.
-  - **Tipografía (pendiente de Lazar):** una redondeada con licencia libre (OFL), como Fredoka o Baloo 2. Por la regla 8 de `CLAUDE.md`, se le pide permiso antes de bajarla. Hasta entonces se usa la que ya tiene el motor (Montserrat 900).
+  - **Tipografía:** Fredoka 700 (redondeada, licencia OFL; permiso de Lazar el 2026-12-20; `motor/estilo3/fuentes/`). Cuerpo de 64 px = mayúscula de ~45 px, como la referencia. Los números de las camisetas siguen en Montserrat.
 - **Entrada letra por letra, con la voz:** cada palabra entra cuando se dice (sale de `tiempos.json`). Cada letra sube ~25 px desde abajo, entra girada ±12°, al 60 % de su tamaño y transparente, y se acomoda en 4 cuadros con un rebote chico (`back.out`). Entre letra y letra, 1 cuadro: se ve una ola.
 - **Karaoke:** la palabra que se está diciendo va **amarilla** `#FFD21A` y un 8 % más grande. Cuando arranca la siguiente, vuelve a crema y a su tamaño en 3 cuadros. **La última palabra de la frase queda amarilla durante la pausa.** Por eso, en el guion, la palabra clave va al final de la frase.
 - **Maquetado fijo:** cada palabra aparece en su lugar final. La línea nunca se re-centra mientras se escribe.

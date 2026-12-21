@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>estilo3-piloto-riverboca</title>
+<!-- Piloto de 15 s del estilo 3 (River-Boca): voz real recortada (tiempos.mjs), escaleta en escaleta.json y la
+     escena en escena.js. El motor es una copia: node motor/herramientas/copiar-motor.mjs motor/pruebas/estilo3-piloto-riverboca --estilo3
+     La voz se copia de videos/*/video/assets/voz.mp3 a assets/ (no se commitea). -->
+<style>
+  @font-face { font-family: "Fredoka"; src: url("motor/estilo3/fuentes/Fredoka.ttf") format("truetype"); font-weight: 300 700; font-display: block; }
+  html, body { margin: 0; background: #000; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Fredoka", sans-serif; }
+  .toma { position: absolute; inset: 0; }
+  .toma svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+</style>
+<link rel="preload" href="motor/estilo3/fuentes/Fredoka.ttf" as="font" type="font/ttf" crossorigin>
+</head>
+<body>
+<div id="root" data-composition-id="estilo3-piloto-riverboca" data-start="0" data-duration="14.85" data-width="1080" data-height="1920" data-fps="30">
+  <div id="escena" class="clip toma" data-start="0" data-duration="14.85" data-track-index="1" data-track-kind="graphics" data-layout-allow-overflow data-layout-ignore style="z-index: 1">
+    <svg id="svg-escena" viewBox="0 0 1080 1920" width="1080" height="1920"></svg>
+  </div>
+  <div id="subs" class="clip toma" data-start="0" data-duration="14.85" data-track-index="2" data-track-kind="graphics" data-layout-allow-overflow data-layout-ignore style="z-index: 2"></div>
+  <audio id="voz" class="clip" data-start="0" data-duration="14.85" data-track-index="5" data-volume="1" src="assets/voz.mp3"></audio>
+</div>
+<script src="motor/lib/gsap.min.js"></script>
+<script type="module">
+  import { iniciar } from "./escena.js";
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  iniciar(tl);
+  window.__timelines["estilo3-piloto-riverboca"] = tl;
+</script>
+</body>
+</html>

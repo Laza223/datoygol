@@ -20,7 +20,8 @@ const NS = "http://www.w3.org/2000/svg";
 const FPS = 30;
 const n = (v) => Math.round(v * 10) / 10;
 let cuenta = 0;
-export const FUENTE = "Montserrat"; // la de los gráficos (la redondeada espera el permiso de Lazar)
+export const FUENTE = "Fredoka, Montserrat"; // la de los gráficos: Fredoka 700 (ver subtitulos.js); Montserrat de respaldo
+const PESO = 700; // Fredoka llega hasta 700
 
 function el(tag, attrs, padre) {
   const e = document.createElementNS(NS, tag);
@@ -29,7 +30,7 @@ function el(tag, attrs, padre) {
   return e;
 }
 function texto(padre, s, attrs) {
-  const e = el("text", { "font-family": FUENTE, "font-weight": 900, "text-anchor": "middle", "dominant-baseline": "central", ...attrs }, padre);
+  const e = el("text", { "font-family": FUENTE, "font-weight": PESO, "text-anchor": "middle", "dominant-baseline": "central", ...attrs }, padre);
   e.textContent = s;
   return e;
 }
@@ -173,7 +174,7 @@ export function crearKit(svg, { palabras = [], particulas = null } = {}) {
     el("rect", { x: -lado / 2, y: -lado / 2, width: lado, height: lado, rx: lado * 0.18, fill: fondo, stroke: b, "stroke-width": 7, filter: sombra }, g);
     el("rect", { x: -lado / 2 + 10, y: -lado / 2 + 8, width: lado - 20, height: lado * 0.32, rx: lado * 0.12, fill: "#FFFFFF", opacity: 0.25 }, g);
     texto(g, numero, { y: -lado * 0.08, "font-size": lado * 0.52, fill: tinta });
-    texto(g, etiqueta, { y: lado * 0.3, "font-size": lado * 0.17, "font-weight": 800, fill: tinta });
+    texto(g, etiqueta, { y: lado * 0.3, "font-size": lado * 0.17, "font-weight": PESO, fill: tinta });
     vivo(g, t0, hasta, (f, t, s) => {
       g.setAttribute("transform", `translate(${x},${y}) scale(${(pop(f, 8, 1.25) * s).toFixed(3)})`);
     });
@@ -274,21 +275,42 @@ export function crearKit(svg, { palabras = [], particulas = null } = {}) {
   }
 
   // --- 5. marcador --------------------------------------------------------------------------------------
+  // `cambios`: [{ fila, valor, palabra | t, vez }] → ese número salta (sale y vuelve a entrar 0 → 145 → 100 %
+  // en 7 cuadros, amarillo que vuelve a blanco). Con el mismo valor, el número late (un número dicho otra vez).
+  // Un número "" en `filas` arranca vacío y aparece con su primer cambio.
   function marcador(op) {
     const t0 = cuando(op, "marcador");
-    const { x = 540, y = 640, titulo = "FINAL", filas = [["BARRIO", 3, "#D8392B"], ["VISITA", 2, "#1F3A93"]], hasta } = op;
-    const w = 420, h = 90 + filas.length * 70;
+    const { x = 540, y = 640, titulo = "FINAL", filas = [["BARRIO", 3, "#D8392B"], ["VISITA", 2, "#1F3A93"]], hasta, cambios = [], tam = 1 } = op; // tam: escala de todo el marcador
+    const w = op.w ?? 420, h = 90 + filas.length * 70;
     const g = pieza(op);
     panelOscuro(g, w, h);
     texto(g, titulo, { y: -h / 2 + 40, "font-size": 30, fill: "#E8C15A", "letter-spacing": 2 });
-    filas.forEach(([eq, num, col], i) => {
+    const nums = filas.map(([eq, num, col], i) => {
       const fy = -h / 2 + 100 + i * 70;
-      el("rect", { x: -w / 2 + 30, y: fy - 20, width: 40, height: 40, rx: 8, fill: col, stroke: "#F4F2EA", "stroke-width": 3 }, g);
+      const cols = Array.isArray(col) ? col : [col];
+      el("rect", { x: -w / 2 + 30, y: fy - 20, width: 40, height: 40, rx: 8, fill: cols[0], stroke: "#F4F2EA", "stroke-width": 3 }, g);
+      if (cols[1]) el("rect", { x: -w / 2 + 30, y: fy - 2, width: 40, height: 22, rx: 6, fill: cols[1], stroke: "none" }, g);
       texto(g, eq, { x: -w / 2 + 90, y: fy, "font-size": 36, fill: "#F4F2EA", "text-anchor": "start" });
-      texto(g, String(num), { x: w / 2 - 50, y: fy, "font-size": 50, fill: "#FFFFFF" });
+      const gn = el("g", { transform: `translate(${w / 2 - 50},${fy})` }, g);
+      const tx = texto(gn, String(num), { "font-size": 50, fill: "#FFFFFF" });
+      return { gn, tx, fy, hist: [[-Infinity, String(num)]] };
     });
-    vivo(g, t0, hasta, (f, t, s) => g.setAttribute("transform", `translate(${x},${y}) scale(${(pop(f, 6, 1.1) * s).toFixed(3)})`));
-    return { t: t0 };
+    const cs = cambios.map((c) => ({ ...c, t: reservar(c.t ?? fuerte(c.palabra, c.vez), `marcador ${c.valor}`) })).sort((a, b) => a.t - b.t);
+    for (const c of cs) nums[c.fila].hist.push([c.t, String(c.valor)]);
+    vivo(g, t0, hasta, (f, t, s) => {
+      g.setAttribute("transform", `translate(${x},${y}) scale(${(pop(f, 6, 1.1) * s * tam).toFixed(3)})`);
+      for (const nm of nums) {
+        let actual = nm.hist[0];
+        for (const hh of nm.hist) if (t >= hh[0]) actual = hh;
+        if (nm.tx.textContent !== actual[1]) nm.tx.textContent = actual[1];
+        const fc = (t - actual[0]) * FPS;
+        const esc = Number.isFinite(fc) ? pop(fc, 7, 1.45) : 1;
+        const am = Number.isFinite(fc) ? clamp(1 - (fc - 4) / 10) : 0;
+        nm.gn.setAttribute("transform", `translate(${w / 2 - 50},${nm.fy}) scale(${esc.toFixed(3)})`);
+        nm.tx.setAttribute("fill", mezclaColor("#FFFFFF", "#FFD21A", am));
+      }
+    });
+    return { t: t0, cambios: cs.map((c) => c.t) };
   }
 
   // --- 6. botones SÍ / NO ------------------------------------------------------------------------------
@@ -322,7 +344,7 @@ export function crearKit(svg, { palabras = [], particulas = null } = {}) {
       el("circle", { cx: ax, cy: 0, r: h * 0.36, fill: b.color ?? "#2F6FD6" }, g);
       el("circle", { cx: ax, cy: -h * 0.1, r: h * 0.12, fill: "#FFFFFF" }, g);
       el("path", { d: `M${n(ax - h * 0.2)},${n(h * 0.24)} Q${n(ax)},${n(-h * 0.02)} ${n(ax + h * 0.2)},${n(h * 0.24)}Z`, fill: "#FFFFFF" }, g);
-      texto(g, b.texto, { x: ax + h * 0.5, y: 2, "font-size": fs, "font-weight": 800, fill: "#1E2230", "text-anchor": "start" });
+      texto(g, b.texto, { x: ax + h * 0.5, y: 2, "font-size": fs, "font-weight": PESO, fill: "#1E2230", "text-anchor": "start" });
       vivo(g, tb, op.hasta, (f, t, s) => g.setAttribute("transform", `translate(${b.x},${b.y}) scale(${(pop(f, 7, 1.12) * s).toFixed(3)})`));
     });
     return { t: t0 };
@@ -406,15 +428,20 @@ export function crearKit(svg, { palabras = [], particulas = null } = {}) {
   // elemento (por ejemplo la escena entera).
   function sello(op) {
     const t0 = cuando(op, "sello DATO");
-    const { x = 540, y = 700, giro = -9, color = "#C8322B", textoSello = "DATO", hasta, sacudir } = op;
+    const { x = 540, y = 700, giro = -9, color = "#C8322B", textoSello = "DATO", hasta, sacudir, tilde = true } = op;
     const g = pieza(op);
     const cuerpo = el("g", null, g);
-    const w = 400, h = 150;
+    const w = op.ancho ?? 400, h = 150;
     el("rect", { x: -w / 2, y: -h / 2, width: w, height: h, rx: 22, fill: "#FFF8EC", opacity: 0.9 }, cuerpo);
     el("rect", { x: -w / 2, y: -h / 2, width: w, height: h, rx: 22, fill: "none", stroke: color, "stroke-width": 10 }, cuerpo);
     el("rect", { x: -w / 2 + 14, y: -h / 2 + 14, width: w - 28, height: h - 28, rx: 14, fill: "none", stroke: color, "stroke-width": 4 }, cuerpo);
-    texto(cuerpo, textoSello, { x: -62, y: 6, "font-size": 88, fill: color, "letter-spacing": 4 });
-    el("path", { d: "M112,4 L138,32 L180,-26", fill: "none", stroke: color, "stroke-width": 20, "stroke-linecap": "round", "stroke-linejoin": "round" }, cuerpo);
+    if (tilde) {
+      texto(cuerpo, textoSello, { x: -62, y: 6, "font-size": 88, fill: color, "letter-spacing": 4 });
+      el("path", { d: "M112,4 L138,32 L180,-26", fill: "none", stroke: color, "stroke-width": 20, "stroke-linecap": "round", "stroke-linejoin": "round" }, cuerpo);
+    } else {
+      // sin tilde: el texto solo, del tamaño que entre (Fredoka 700 mide ~0,62 em por letra en mayúsculas)
+      texto(cuerpo, textoSello, { y: 6, "font-size": Math.min(88, (w - 70) / (textoSello.length * 0.66)), fill: color, "letter-spacing": 3 });
+    }
     // tinta gastada: unos huecos claros
     for (let i = 0; i < 16; i++) el("circle", { cx: n((hash(i, 71) - 0.5) * w * 0.9), cy: n((hash(i, 72) - 0.5) * h * 0.8), r: n(2 + 5 * hash(i, 73)), fill: "#FFF8EC", opacity: 0.55 }, cuerpo);
     const SAC = [[0, 0], [9, -6], [-7, 5], [0, 0]];

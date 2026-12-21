@@ -8,6 +8,7 @@
 //   const m = crearMarioneta({ variante: "A", piel: "trigueña", pelo: { tipo: "rulos", color: "negro" },
 //                              camiseta: "#D8392B", detalle: "#FFFFFF", short: "#FFFFFF", numero: 10,
 //                              barba: "corta", anteojos: true, semilla: 3 });
+//   (`diseno: "banda"` o `"franja"` pinta la camiseta con el color `detalle`; sin escudos)
 //   svg.appendChild(m.el);
 //   m.pose.x = 540; m.pose.y = 1800; m.pose.escala = 1.4;      // los pies van en (x, y)
 //   m.caras([[0, "normal"], [1, "risa"], [2.4, "canchero"]]);  // la cara cambia de golpe en cada clave
@@ -299,6 +300,7 @@ export function crearMarioneta(op = {}) {
     sombraPiso: degradeR("sombraPiso", [[0, "#0E2A14", 0.42], [0.7, "#0E2A14", 0.16], [1, "#0E2A14", 0]]),
     sombraArriba: degradeV("sombraArriba", [[0, "#140C18", 0.28], [0.5, "#140C18", 0]]),
     saco: degradeH("saco", camiseta, 0.1, 0.22),
+    diseno: degradeHU("diseno", detalle, -(C.brazo.x + C.manga.ancho * 0.6), C.brazo.x + C.manga.ancho * 0.6, 0.08, 0.2),
   };
   // brazos y piernas: piel, o tela si es traje
   const pielBrazo = traje ? P.saco : P.piel, bordeBrazo = traje ? borde(camiseta) : borde(piel);
@@ -373,7 +375,7 @@ export function crearMarioneta(op = {}) {
       el("path", { d: `M${-s - 1},${y0 + 30} L${-s - 4},${y1 - 4}`, fill: "none", stroke: camiseta, style: "stroke-width: calc(var(--trazo) * 2)", opacity: 0.9 }, shortFrente);
       el("path", { d: `M${s + 1},${y0 + 30} L${s + 4},${y1 - 4}`, fill: "none", stroke: camiseta, style: "stroke-width: calc(var(--trazo) * 2)", opacity: 0.9 }, shortFrente);
       const num = el("text", {
-        x: s * 0.5, y: y1 - 26, "text-anchor": "middle", "dominant-baseline": "central", "font-family": "Montserrat", "font-weight": 900,
+        x: s * 0.5, y: y1 - 26, "text-anchor": "middle", "dominant-baseline": "central", "font-family": "Montserrat, Fredoka, sans-serif", "font-weight": 700,
         "font-size": s * 0.36, fill: numeroShort, stroke: "none",
       }, shortFrente);
       num.textContent = numero;
@@ -423,8 +425,24 @@ export function crearMarioneta(op = {}) {
   el("path", { d: caminoTorso(24) }, clipTorso);
   const camFrente = el("g", null, gCamiseta);
   const camEspalda = el("g", null, gCamiseta);
-  function camisetaBase(padre, escote) {
+  // Diseño de la camiseta (sin escudos): `diseno: "banda"` (banda cruzada del hombro izquierdo de la
+  // pantalla a la cadera derecha; de espaldas, al revés) o `"franja"` (franja horizontal en el pecho),
+  // del color `detalle`. Va debajo de las sombras, así toma el mismo volumen que la tela.
+  function ponerDiseno(padre, clip, espalda = false, perfil = false) {
+    if (traje || !op.diseno) return;
+    const g = el("g", { "clip-path": `url(#${clip})`, stroke: "none" }, padre);
+    if (op.diseno === "banda") {
+      const T = tw * 0.46, s = espalda ? -1 : 1, a = perfil ? 0.7 : 1;
+      const y1 = yh - 22, y2 = yr + 18;
+      el("path", { d: `M${n(-s * tw * 1.1 * a)},${n(y1 - T / 2)} L${n(s * tw * 1.1 * a)},${n(y2 - T / 2)} L${n(s * tw * 1.1 * a)},${n(y2 + T / 2)} L${n(-s * tw * 1.1 * a)},${n(y1 + T / 2)}Z`, fill: P.diseno }, g);
+    } else if (op.diseno === "franja") {
+      const y1 = yh + (yr - yh) * 0.36, y2 = yh + (yr - yh) * 0.6;
+      el("rect", { x: -tw * 1.3, y: n(y1), width: tw * 2.6, height: n(y2 - y1), fill: P.diseno }, g);
+    }
+  }
+  function camisetaBase(padre, escote, espalda = false) {
     el("path", { d: caminoTorso(escote), fill: P.camiseta, stroke: borde(camiseta) }, padre);
+    ponerDiseno(padre, `${ids}-torso`, espalda);
     const sombras = el("g", { "clip-path": `url(#${ids}-torso)`, stroke: "none" }, padre);
     // sombra del cuello y de las axilas: el volumen sin textura
     el("ellipse", { cx: 0, cy: yh + 4, rx: nw * 1.7, ry: 18, fill: P.sombra }, sombras);
@@ -466,15 +484,15 @@ export function crearMarioneta(op = {}) {
     el("path", { d: `M${n(ex - s * 0.5)},${n(ey - s * 0.45)} L${n(ex + s * 0.5)},${n(ey - s * 0.45)} L${n(ex + s * 0.5)},${n(ey + s * 0.2)} Q${n(ex + s * 0.5)},${n(ey + s * 0.75)} ${n(ex)},${n(ey + s * 0.95)} Q${n(ex - s * 0.5)},${n(ey + s * 0.75)} ${n(ex - s * 0.5)},${n(ey + s * 0.2)}Z`, fill: camiseta, stroke: "none" }, camFrente);
   }
   const numFrente = el("text", {
-    x: 0, y: yh + (yr - yh) * 0.5, "text-anchor": "middle", "dominant-baseline": "central", "font-family": "Montserrat", "font-weight": 900,
+    x: 0, y: yh + (yr - yh) * 0.5, "text-anchor": "middle", "dominant-baseline": "central", "font-family": "Montserrat, Fredoka, sans-serif", "font-weight": 700,
     "font-size": tw * 0.62, fill: detalle, stroke: oscurecer(detalle, 0.35), "paint-order": "stroke",
   }, camFrente);
   numFrente.textContent = traje ? "" : numero;
   // espalda: cuello alto y el número grande
-  camisetaBase(camEspalda, -2);
+  camisetaBase(camEspalda, -2, true);
   el("path", { d: `M${n(-nw - 2)},${yh - 10} Q0,${yh - 2} ${n(nw + 2)},${yh - 10}`, fill: "none", stroke: traje ? "#F4F2EA" : detalle, style: "stroke-width: calc(var(--trazo) * 2.4)" }, camEspalda);
   const numEspalda = el("text", {
-    x: 0, y: yh + (yr - yh) * 0.46, "text-anchor": "middle", "dominant-baseline": "central", "font-family": "Montserrat", "font-weight": 900,
+    x: 0, y: yh + (yr - yh) * 0.46, "text-anchor": "middle", "dominant-baseline": "central", "font-family": "Montserrat, Fredoka, sans-serif", "font-weight": 700,
     "font-size": tw * 1.0, fill: detalle, stroke: oscurecer(detalle, 0.35), "paint-order": "stroke",
   }, camEspalda);
   numEspalda.textContent = traje ? "" : numero;
@@ -486,6 +504,7 @@ export function crearMarioneta(op = {}) {
     el("path", { d: curva(pp), fill: degradeH("perfilTorso", camiseta, 0.1, 0.22), stroke: borde(camiseta) }, camPerfil);
     const clipP = el("clipPath", { id: `${ids}-torsoP` }, defs);
     el("path", { d: curva(pp) }, clipP);
+    ponerDiseno(camPerfil, `${ids}-torsoP`, false, true);
     const sp = el("g", { "clip-path": `url(#${ids}-torsoP)`, stroke: "none" }, camPerfil);
     el("ellipse", { cx: 0, cy: yh + 2, rx: nw * 1.4, ry: 16, fill: P.sombra }, sp);
     el("ellipse", { cx: 0, cy: yr + 6, rx: tw * 0.7, ry: 16, fill: P.sombra, opacity: 0.7 }, sp);
@@ -800,7 +819,7 @@ export function crearMarioneta(op = {}) {
     g.insertBefore(puente, sup);
     const puenteBorde = el("path", { fill: "none", stroke: borde(camiseta) });
     g.insertBefore(puenteBorde, sup);
-    return { g, sup, ante, lado, B, W, ML2, puente, puenteBorde, atras: false, previo: null };
+    return { g, sup, ante, mano, lado, B, W, ML2, puente, puenteBorde, atras: false, previo: null };
   }
   // El puente: de la punta del hombro y la axila (que no giran) a la boca de la manga (que gira con el brazo).
   function ponerPuente(b, ang) {
@@ -1002,6 +1021,16 @@ export function crearMarioneta(op = {}) {
     cabeza() {
       const caida = (C.rodilla - C.cadera) * 0.8 * pose.sentado;
       return { x: pose.x, y: pose.y + (C.menton - h * 0.5 + caida) * pose.escala, ancho: (w * 2 + F.oreja.rx * 2) * pose.escala, alto: h * 1.1 * pose.escala };
+    },
+    // dónde está la mano (lado -1 izquierda de la pantalla, 1 derecha), en el sistema del padre de la
+    // marioneta: para que lleve algo (una copa) que no gire con el brazo. Llamar después de actualizar(t).
+    mano(lado = 1) {
+      const b = lado < 0 ? brazoIzq : brazoDer;
+      const padre = root.parentNode;
+      const a = padre?.getCTM?.(), m = b.mano.getCTM?.();
+      if (!a || !m) return { x: pose.x, y: pose.y - 400 * pose.escala };
+      const p = new DOMPoint(0, C.brazo.mano * 1.0).matrixTransform(a.inverse().multiply(m));
+      return { x: p.x, y: p.y };
     },
     alto: -(C.menton - h * 1.1),
     // altura del asiento (para sentarlo en una banca): cuánto baja la cadera sentado de frente

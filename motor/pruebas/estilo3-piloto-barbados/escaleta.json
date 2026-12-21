@@ -1,0 +1,56 @@
+{
+  "video": "piloto estilo 3 · 001 Barbados (primeros 13,15 s)",
+  "voz": "videos/001-barbados/tiempos.json (voz real de ElevenLabs, recortada al final de la frase 3)",
+  "nota": "Se corta en 13,15 s: la frase 3 termina en 12,74 y la 4 (la del Duna) recién termina en 19,21, fuera del margen de 13 a 17 s. Elenco: defensor de Barbados (amarillo con azul, n.º 4), su arquero (verde, n.º 1) y un delantero de Granada (rojo con banda verde, short verde). Sin escudos. Estadio de día, cartel COPA DEL CARIBE · 1994.",
+  "filas": [
+    {
+      "frase": 1, "texto": "Minuto 87 y el equipo de Barbados", "desde": 0.0, "hasta": 2.9,
+      "escena": "estadio de día, tribuna amarilla y azul",
+      "camara": "plano medio quieto con empuje lento (6 % por segundo)",
+      "accion": "desde el cuadro 0 el defensor hace jueguito con la pelota (rodilla, pie, rodilla); a 1,6 entra caminando el delantero de Granada a presionarlo",
+      "grafico": "insignia 87' / MINUTO en la sílaba fuerte de \"87\", al lado de la cintura",
+      "gag": "-"
+    },
+    {
+      "frase": 1, "texto": "estaba ganando 2 a 1,", "desde": 2.9, "hasta": 4.62,
+      "escena": "estadio de día",
+      "camara": "corte seco a un plano abierto",
+      "accion": "el defensor controla la pelota; el de Granada lo mira",
+      "grafico": "marcador MINUTO 87' con BARBADOS y GRANADA en \"ganando\"; el 2 salta en \"2\" y el 1 en \"1\"",
+      "gag": "-"
+    },
+    {
+      "frase": 1, "texto": "hasta que su defensor le rompe", "desde": 4.62, "hasta": 6.45,
+      "escena": "estadio de día, de costado",
+      "camara": "corte seco; de perfil, quieta",
+      "accion": "el defensor se da vuelta hacia SU arco, amaga (cuerpo a un lado y al otro en \"defensor\"), toma carrera y en \"rompe\" le pega fuerte: la pelota sale con estela; el de Granada, sorprendido",
+      "grafico": "-",
+      "gag": "el amague contra nadie"
+    },
+    {
+      "frase": 1, "texto": "el arco a su propio arquero.", "desde": 6.45, "hasta": 8.67,
+      "escena": "el arco de frente, el arquero de Barbados en la línea",
+      "camara": "corte seco al arco; en \"propio\" golpe de zoom a la cara del arquero (1,75×, giro 4°)",
+      "accion": "el arquero espera con los brazos abiertos (pide la pelota); la pelota le pasa al lado de la oreja con estela, la red se infla y el travesaño se raja; el arquero: sorpresa → furia en \"arquero\"",
+      "grafico": "-",
+      "gag": "\"le rompe el arco\" literal: el travesaño queda partido"
+    },
+    {
+      "frase": 2, "texto": "Sí, gol en contra.", "desde": 8.67, "hasta": 10.44,
+      "escena": "delante del arco roto",
+      "camara": "corte seco a plano medio de los dos de Barbados",
+      "accion": "el defensor, canchero, abre las manos (\"y bueno\"); el arquero, furioso; en \"contra\" el pedazo de travesaño le cae en la cabeza, rebota y se asienta; el arquero pasa a llanto",
+      "grafico": "cartel de LED ¡GOL! / EN CONTRA en \"gol\"",
+      "gag": "objeto que cae: el pedazo de travesaño en la cabeza del arquero"
+    },
+    {
+      "frase": 3, "texto": "Y el partido se va 2 a 2.", "desde": 10.44, "hasta": 13.15,
+      "escena": "estadio de día, plano abierto con los tres",
+      "camara": "corte seco y empuje lento hacia el marcador",
+      "accion": "el arquero llora a la izquierda, el defensor canchero en el medio; en el segundo \"2\" el de Granada salta con los brazos arriba",
+      "grafico": "marcador MINUTO 87': el 2 de Barbados late en el primer \"2\"; el 1 de Granada pasa a 2 en el segundo; papelitos rojos y verdes",
+      "gag": "el defensor festeja por lo bajo (canchero): anuncia que fue a propósito"
+    }
+  ],
+  "sonido": "solo la voz. Los whoosh irían en el golpe de zoom (7,36 s, agudo al acercarse), un swish en cada número del marcador (4,06, 4,38, 12,25, 12,71) y un golpe en el pedazo de travesaño (10,33). No hay efectos bajados para esto."
+}
