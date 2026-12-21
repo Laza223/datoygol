@@ -1,6 +1,6 @@
 # Foco: qué historia entra y cuál no
 
-**Dato y Gol cuenta las trampas del fútbol y el fútbol argentino absurdo.**
+**Dato y Gol cuenta las trampas del fútbol y el fútbol absurdo** (de todo el mundo, con mucho de Argentina y Sudamérica).
 
 La promesa al que sigue la cuenta: "acá te enterás cómo se hizo la trampa".
 
@@ -11,7 +11,24 @@ La promesa al que sigue la cuenta: "acá te enterás cómo se hizo la trampa".
 - **Vacío legal:** alguien encontró el agujero del reglamento y lo usó.
 - **Mecanismo:** cómo funciona por dentro algo que el hincha ve y no entiende (una regla, un truco, un arreglo, un sistema).
 
-**2. Fútbol argentino absurdo.** Entra si es un hecho documentado de acá que, contado en serio, parece inventado: AFA, promedios, torneos raros, dirigentes, reglamentos hechos a medida, definiciones insólitas.
+**2. Fútbol absurdo (de todo el mundo, con buena cuota argentina y sudamericana).** Entra si es un hecho documentado que, contado en serio, parece inventado: federaciones, promedios, torneos raros, dirigentes, reglamentos hechos a medida, definiciones insólitas. Lo de acá sigue pesando; no se limita a Argentina (Lazar, 2026-12-21).
+
+## El ADN (filtro de todo, sin excepción)
+
+Toda historia tiene al menos uno de estos: **trampa, vacío legal, avivada, mecanismo oculto o absurdo real.** Si no lo tiene, no entra, aunque sea buena. El juez la veta.
+
+## Los 6 pilares (ángulos para buscar, no carriles nuevos)
+
+Los usa el Investigador en el modo lote (`/historia lote`). Cada pilar tiene que pasar el ADN:
+
+| Pilar | Qué busca | Límite |
+|---|---|---|
+| `reglas_raras` | Vacíos legales usados en la cancha; reglas que la FIFA o la IFAB cambiaron por un caso absurdo. | — |
+| `futbol_bizarro` | Estafas, papelones de dirigentes, partidos surrealistas. | — |
+| `polemicas_reglamentarias` | Zonas grises del reglamento donde el hincha cree una cosa y la regla dice otra. | — |
+| `datos_contraintuitivos` | Hechos que suenan imposibles y tienen una historia detrás. | Solo paradojas que exponen un sistema absurdo o roto. Estadística pura, no. |
+| `efecto_mariposa` | Un hecho mínimo con una consecuencia gigante. | Solo si lo dispara un papelón, un error insólito o una avivada. |
+| `micro_tactica` | Un engaño de pocos segundos que definió un partido importante. | Solo engaños, avivadas o trampas tácticas. Análisis táctico común, no. |
 
 ## Las 3 puertas (todas con sí o se descarta)
 

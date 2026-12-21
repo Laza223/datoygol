@@ -1,0 +1,105 @@
+{
+  "id": "CAND_001",
+  "pilar": "reglas_raras",
+  "titulo_interno": "West Ham jugó con jugadores de dueño oculto, no perdió puntos y bajó Sheffield United (Tevez 2007)",
+  "gancho_bruto": "West Ham rompió las reglas, no perdió ni un punto y el que bajó fue Sheffield United.",
+  "contexto_verificado": {
+    "anio": 2007,
+    "competencia_o_entidad": "Premier League 2006-07 (West Ham United, Sheffield United, Wigan)",
+    "protagonistas": [
+      "Carlos Tevez",
+      "Javier Mascherano",
+      "Kia Joorabchian (Media Sports Investment)",
+      "West Ham United",
+      "Sheffield United"
+    ]
+  },
+  "escalada_narrativa": [
+    "Giro 1: West Ham juega la temporada 2006-07 con dos argentinos, Tevez y Mascherano, pero los derechos de los dos pertenecían en parte a un tercero, la empresa Media Sports Investment de Kia Joorabchian, algo que las reglas de la Premier League prohibían.",
+    "Giro 2: En abril de 2007 una comisión independiente le pone a West Ham la multa más grande de la historia del fútbol inglés hasta ese momento, 5,5 millones de libras. West Ham se declara culpable. Pero no le descuentan ni un punto, y Tevez sigue jugando.",
+    "Giro 3: Ultima fecha, West Ham pelea por no bajar y visita a Manchester United. Tevez hace el único gol, 1 a 0, y West Ham zafa por tres puntos.",
+    "Giro 4: Mientras tanto Sheffield United pierde con Wigan y baja por un solo gol de diferencia. Por lo tanto, se van a reclamar. Después de reclamos y un pleito, en marzo de 2009 West Ham les acuerda pagar unos 20 millones de libras en cinco años (monto reportado, no oficial).",
+    "Giro 5: La Premier League prohíbe después la propiedad de terceros sobre los jugadores."
+  ],
+  "detalles_cinematograficos": [
+    "La tabla del fondo con Sheffield United descendido por un solo gol de diferencia (-23 contra -22 de Wigan)",
+    "El cartel de multa de 5,5 millones de libras, la más grande del fútbol inglés hasta entonces",
+    "El gol de Tevez en Old Trafford (1 a 0) que deja a West Ham en Primera",
+    "Un pagaré de 4 millones de libras por año durante cinco temporadas"
+  ],
+  "cita_textual_verificada": {
+    "autor": null,
+    "texto": null,
+    "fuente_url": null
+  },
+  "blanco_acido_sugerido": "La Premier League y su multa récord que salió más barata que bajar de categoría; la comisión que castiga la trampa con plata y no con puntos; el reglamento que prohíbe lo que West Ham ya había hecho. Sin afirmar nada más allá de lo que West Ham admitió (se declaró culpable de romper la regla) y de la multa firme.",
+  "viabilidad_animacion": "Estilo 3: marioneta de Tevez con una etiqueta de dueño colgando que nadie ve. Gráfico con rebote para 5,5 M de libras, el gol 1-0 y -23 contra -22. Tabla de posiciones 2D donde dos equipos empatan en puntos y uno cae por una fila. Lo que cae y rebota: la multa, la bolsa de plata de 20 millones en cuotas.",
+  "fuentes": [
+    "https://www.irishtimes.com/sport/soccer/west-ham-handed-5-5m-fine-1.1300346",
+    "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-accept-fine-over-tevez-and-mascherano-deal-1620471603000",
+    "https://en.wikipedia.org/wiki/Carlos_Tevez",
+    "https://sports.yahoo.com/day-2007-west-ham-accept-050000430.html",
+    "https://www.irishtimes.com/sport/sheffield-left-seething-as-tevez-attains-goal-1.1205756",
+    "https://en.wikipedia.org/wiki/2006%E2%80%9307_Premier_League",
+    "https://premierleague.com/news/597665"
+  ],
+  "datos_verificados": [
+    {
+      "dato": "Tevez y Mascherano estaban en parte en manos de Media Sports Investment, la empresa de Kia Joorabchian, y por eso rompían las reglas de propiedad de terceros de la Premier League.",
+      "fuentes": [
+        "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-accept-fine-over-tevez-and-mascherano-deal-1620471603000",
+        "https://en.wikipedia.org/wiki/Carlos_Tevez"
+      ]
+    },
+    {
+      "dato": "En abril de 2007 la comisión independiente de la Premier League multó a West Ham con un récord de 5,5 millones de libras, la mayor multa del fútbol inglés hasta ese momento.",
+      "fuentes": [
+        "https://www.irishtimes.com/sport/soccer/west-ham-handed-5-5m-fine-1.1300346",
+        "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-accept-fine-over-tevez-and-mascherano-deal-1620471603000"
+      ]
+    },
+    {
+      "dato": "West Ham se declaró culpable y no recibió descuento de puntos.",
+      "fuentes": [
+        "https://www.irishtimes.com/sport/soccer/west-ham-handed-5-5m-fine-1.1300346",
+        "https://sports.yahoo.com/day-2007-west-ham-accept-050000430.html"
+      ]
+    },
+    {
+      "dato": "En la última fecha de la Premier 2006-07 Tevez hizo el único gol del 1 a 0 de West Ham sobre Manchester United en Old Trafford, y West Ham se salvó.",
+      "fuentes": [
+        "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-accept-fine-over-tevez-and-mascherano-deal-1620471603000",
+        "https://en.wikipedia.org/wiki/Carlos_Tevez"
+      ]
+    },
+    {
+      "dato": "West Ham se salvó del descenso por tres puntos.",
+      "fuentes": [
+        "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-accept-fine-over-tevez-and-mascherano-deal-1620471603000",
+        "https://en.wikipedia.org/wiki/Carlos_Tevez"
+      ]
+    },
+    {
+      "dato": "Sheffield United descendió por un solo gol de diferencia (-23 contra -22 de Wigan) tras perder con Wigan en la última fecha.",
+      "fuentes": [
+        "https://www.irishtimes.com/sport/sheffield-left-seething-as-tevez-attains-goal-1.1205756",
+        "https://en.wikipedia.org/wiki/2006%E2%80%9307_Premier_League"
+      ]
+    },
+    {
+      "dato": "En marzo de 2009 West Ham y Sheffield United llegaron a un acuerdo fuera de la corte: unos 20 millones de libras pagados en cinco años (monto reportado, no oficial).",
+      "fuentes": [
+        "https://sports.yahoo.com/day-2007-west-ham-accept-050000430.html",
+        "https://en.wikipedia.org/wiki/Carlos_Tevez"
+      ]
+    },
+    {
+      "dato": "La Premier League prohibió la propiedad de terceros de jugadores después del caso (el año exacto varía según la fuente: 2007 o 2008).",
+      "fuentes": [
+        "https://premierleague.com/news/597665",
+        "https://en.wikipedia.org/wiki/Third-party_ownership_in_football"
+      ]
+    }
+  ],
+  "nivel_riesgo_factual": "medio. Lo más flojo: el monto del acuerdo con Sheffield United (unos 20 millones de libras, reportado, no oficial; Wikipedia da el 17 de marzo y FourFourTwo el 16). El motivo por el que no se descontaron puntos varía según la fuente (Irish Times: la pelea por el descenso; FourFourTwo y Yahoo: la declaración de culpabilidad y el cambio de dueños de West Ham): el guion no debe afirmar el motivo. El año de la prohibición de la Premier es 2007 o 2008 según la fuente: decir solo 'después'. Un artículo de FourFourTwo (2022) dice que Sheffield perdió 1-0 con Wigan y es erróneo (fue 1-2): no usarlo. Nunca afirmar que West Ham ocultó nada más allá de lo que admitió: la multa y la declaración de culpabilidad son los hechos firmes."
+}

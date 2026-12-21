@@ -49,8 +49,9 @@ Esta carpeta es la bola de nieve del sistema: lo que se anota acá lo leen `/gui
 ```
 
 4. Actualizá `aprendizaje/_resumen.md`: las reglas que se repiten en dos o más videos, en una línea cada una, y una tabla con cada gancho publicado, su palanca y su retención a los 3 segundos. Es lo primero que se lee.
-5. **Si un aprendizaje contradice un manual** (`manual/`), no edites el manual: proponele el cambio a Lazar y esperá su sí.
-6. Commit.
+5. **Historial y pilares.** En `historias/historial_temas.json`, pasá el tema del video a `publicado` (si ya salió). Si el video vino de un brief (`brief.json`), sumá sus números a `metricas_por_pilar[<pilar>]`: una entrada con video, fecha, retención a los 3 s, tiempo medio, envíos y seguidores cada 1.000 cuentas, separados por plataforma. Con 3 o más videos publicados, `/historia lote` reparte la cuota según esto.
+6. **Si un aprendizaje contradice un manual** (`manual/`), no edites el manual: proponele el cambio a Lazar y esperá su sí.
+7. Commit.
 
 ## Reglas
 

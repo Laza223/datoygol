@@ -1,0 +1,190 @@
+[
+  {
+    "id": "CAND_003",
+    "pilar": "futbol_bizarro",
+    "titulo_interno": "Mundial 1982: el príncipe de Kuwait baja a la cancha y le anulan un gol a Francia",
+    "gancho_bruto": "En pleno Mundial, Francia hizo un gol limpio, y un príncipe bajó de la tribuna a la cancha hasta que el árbitro se lo anuló.",
+    "contexto_verificado": {
+      "anio": 1982,
+      "competencia_o_entidad": "Mundial de España 1982, fase de grupos, Francia–Kuwait, Valladolid",
+      "protagonistas": [
+        "Príncipe Fahid Al-Sabah (Kuwait)",
+        "Myroslav Stupar (árbitro soviético)",
+        "Alain Giresse"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: Francia gana 3 a 1 y, desde la tribuna, suena un silbato que no es del árbitro; los defensores de Kuwait se frenan en seco creyendo que cortaron el juego.",
+      "Giro 2: Pero Francia no frena: Giresse mete el gol igual, porque el árbitro jamás había silbado.",
+      "Giro 3: Por lo tanto, el príncipe Fahid primero les hace señas a sus jugadores para que se vayan de la cancha, y después baja él mismo y se mete a discutirle al árbitro, con los jugadores de Kuwait alrededor.",
+      "Giro 4: El árbitro, rodeado, consulta y anula el gol que ya había dado. Francia igual hace el cuarto en el minuto 89 y gana 4 a 1; a Stupar no lo vuelven a poner en un Mundial y FIFA multa al príncipe."
+    ],
+    "detalles_cinematograficos": [
+      "Un silbato que suena desde la tribuna y los defensores de Kuwait que se clavan quietos",
+      "El príncipe bajando de la tribuna y entrando a la cancha mientras el juego sigue",
+      "El árbitro rodeado de jugadores kuwaitíes anulando el gol que ya había cobrado",
+      "El marcador 3 a 1 que no se mueve aunque la pelota entró"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "El dirigente que cree que la cancha es su living y que un gol se anula bajando a protestar; el árbitro que se achica ante un príncipe; el defensor que se frena por un silbato de la popular.",
+    "viabilidad_animacion": "Marionetas con túnica y pañuelo en la tribuna, silbato con onda sonora que baja a la cancha, defensores congelados con el brazo arriba, gráfico con rebote 3-1 y 4-1, príncipe que baja escalón por escalón, árbitro rodeado en pizarra, cartelito de multa al final. Todo cabe en 2D por capas, sin imágenes de TV.",
+    "fuentes": [
+      "https://www.si.com/soccer/2018/04/22/world-cup-countdown-9-weeks-go-prince-fahids-stunning-intervention-kuwait-against-france",
+      "https://www.rte.ie/sport/soccer/2010/0528/265816-controv9",
+      "https://amp.foxsports.com/stories/soccer/world-cups-101-most-memorable-moments-kuwaits-princely-protest",
+      "https://en.wikipedia.org/wiki/Fahad_Al-Ahmed_Al-Jaber_Al-Sabah",
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_Group_4"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "Francia–Kuwait se jugó el 21 de junio de 1982 en Valladolid, con el árbitro soviético Myroslav Stupar.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_Group_4",
+          "https://www.si.com/soccer/2018/04/22/world-cup-countdown-9-weeks-go-prince-fahids-stunning-intervention-kuwait-against-france"
+        ]
+      },
+      {
+        "dato": "Francia ganaba 3 a 1 cuando ocurrió el incidente.",
+        "fuentes": [
+          "https://www.si.com/soccer/2018/04/22/world-cup-countdown-9-weeks-go-prince-fahids-stunning-intervention-kuwait-against-france",
+          "https://www.rte.ie/sport/soccer/2010/0528/265816-controv9"
+        ]
+      },
+      {
+        "dato": "El silbato lo hizo sonar alguien del público, no el árbitro, y los jugadores de Kuwait dejaron de jugar creyendo que habían cortado.",
+        "fuentes": [
+          "https://www.rte.ie/sport/soccer/2010/0528/265816-controv9",
+          "https://amp.foxsports.com/stories/soccer/world-cups-101-most-memorable-moments-kuwaits-princely-protest"
+        ]
+      },
+      {
+        "dato": "El príncipe Fahid bajó de la tribuna a la cancha y le pidió al árbitro que revirtiera su decisión.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Fahad_Al-Ahmed_Al-Jaber_Al-Sabah",
+          "https://amp.foxsports.com/stories/soccer/world-cups-101-most-memorable-moments-kuwaits-princely-protest"
+        ]
+      },
+      {
+        "dato": "El árbitro anuló el gol de Giresse (que ya había cobrado) tras la intervención del príncipe.",
+        "fuentes": [
+          "https://www.si.com/soccer/2018/04/22/world-cup-countdown-9-weeks-go-prince-fahids-stunning-intervention-kuwait-against-france",
+          "https://www.rte.ie/sport/soccer/2010/0528/265816-controv9"
+        ]
+      },
+      {
+        "dato": "Francia hizo el cuarto gol (Bossis) en el minuto 89 y ganó 4 a 1.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_Group_4",
+          "https://www.rte.ie/sport/soccer/2010/0528/265816-controv9"
+        ]
+      },
+      {
+        "dato": "FIFA multó al príncipe y Stupar no volvió a arbitrar un partido de Mundial.",
+        "fuentes": [
+          "https://amp.foxsports.com/stories/soccer/world-cups-101-most-memorable-moments-kuwaits-princely-protest",
+          "https://www.si.com/soccer/2018/04/22/world-cup-countdown-9-weeks-go-prince-fahids-stunning-intervention-kuwait-against-france"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "bajo. Dato más flojo: el monto de la multa (SI dice 8.000 libras, otras fuentes hablan de otra cifra; no se usa el monto). Las fuentes se contradicen en el minuto y el marcador exacto en que ocurrió el incidente (SI y RTE: 3-1; Fox: 4-1 con diez minutos por jugar), por eso el brief solo afirma 3-1 y el 4-1 final de la planilla de Wikipedia. Es una historia conocida entre los fanáticos de curiosidades mundialistas, aunque no está en el historial."
+  },
+  {
+    "id": "CAND_004",
+    "pilar": "futbol_bizarro",
+    "titulo_interno": "La selección de Togo que jugó contra Bahrain sin ser Togo",
+    "gancho_bruto": "En 2010 Bahrain le ganó 3 a 0 a la selección de Togo, y Togo dijo que ese equipo no era Togo.",
+    "contexto_verificado": {
+      "anio": 2010,
+      "competencia_o_entidad": "Amistoso Bahrain–'Togo' en el Estadio Nacional de Riffa, 7 de septiembre de 2010",
+      "protagonistas": [
+        "Federación Togolesa de Fútbol",
+        "Federación de Bahrain",
+        "Tchanilé Bana (ex asistente técnico)",
+        "Josef Hickersberger (DT de Bahrain)"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: Bahrain organiza un amistoso con la selección de Togo y lo ganan 3 a 0 el 7 de septiembre de 2010; hasta ahí un amistoso más.",
+      "Giro 2: Pero la Federación de Togo sale a decir que ese equipo era completamente falso: el verdadero Togo había perdido 2 a 1 contra Botswana tres días antes, y su ministro de Deportes ni sabía que existía el partido.",
+      "Giro 3: Por lo tanto, Bahrain descubre que el partido se lo vendió un agente falso, sin licencia, y la federación de Togo y su ministro de Deportes dicen que ni sabían que existía.",
+      "Giro 4: El DT de Bahrain ya había dicho que los rivales no tenían estado físico para 90 minutos; al final Togo suspende por tres años a Tchanilé Bana, el ex asistente que según la federación armó todo."
+    ],
+    "detalles_cinematograficos": [
+      "Un equipo que se viste con la camiseta de Togo y que nadie en Togo conoce",
+      "Un agente sin licencia que 'vende' el amistoso",
+      "El DT de Bahrain mirando a rivales que no aguantan los 90 minutos",
+      "El verdadero Togo perdiendo en Gaborone tres días antes, mientras los impostores juegan en Riffa"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "Los organizadores del fraude y la federación que perdió el control de su propia selección; el amistoso que Bahrain ganó 3 a 0 contra, literalmente, nadie; el DT que se queja de que los rivales no aguantaban 90 minutos. No se acusa a nadie en particular de un delito (la federación de Togo señaló al ex asistente; ningún fallo penal en las fuentes leídas).",
+    "viabilidad_animacion": "Dos pizarras en paralelo: Gaborone con el Togo de verdad y Riffa con los impostores; camisetas de Togo que no les calzan, una carta con firma que se borra, cartel de suspensión de 3 años. Todo 2D por capas.",
+    "fuentes": [
+      "https://www.foxsports.com/stories/soccer/togo-says-fake-team-is-mafia-owned",
+      "https://globalvoices.org/2010/09/16/togo-the-most-hilarious-sports-joke-of-the-year/",
+      "https://skysports.com/football/news/11988/6377020/togo-official-team-was-fake",
+      "https://www.arabnews.com/node/355631",
+      "https://en.wikipedia.org/wiki/Bana_Tchanil%C3%A9",
+      "https://www.national-football-teams.com/matches/report/3416/Botswana_Togo.html"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "El 7 de septiembre de 2010 Bahrain le ganó 3 a 0 a un equipo que se presentó como la selección de Togo.",
+        "fuentes": [
+          "https://www.foxsports.com/stories/soccer/togo-says-fake-team-is-mafia-owned",
+          "https://www.arabnews.com/node/355631"
+        ]
+      },
+      {
+        "dato": "El presidente de la federación de Togo, Seiyi Memene, dijo que el equipo era completamente falso y que la federación no conocía a los jugadores ni había mandado equipo a Bahrain.",
+        "fuentes": [
+          "https://skysports.com/football/news/11988/6377020/togo-official-team-was-fake",
+          "https://www.foxsports.com/stories/soccer/togo-says-fake-team-is-mafia-owned"
+        ]
+      },
+      {
+        "dato": "Tres días antes, el verdadero Togo había perdido 2 a 1 con Botswana en un partido de clasificación a la Copa Africana de Naciones (4 de septiembre de 2010).",
+        "fuentes": [
+          "https://www.foxsports.com/stories/soccer/togo-says-fake-team-is-mafia-owned",
+          "https://www.national-football-teams.com/matches/report/3416/Botswana_Togo.html"
+        ]
+      },
+      {
+        "dato": "El ministro de Deportes, Christophe Tchao, dijo que su ministerio no había autorizado el partido y que ni se había enterado de que existía.",
+        "fuentes": [
+          "https://www.foxsports.com/stories/soccer/togo-says-fake-team-is-mafia-owned",
+          "https://en.wikipedia.org/wiki/Bana_Tchanil%C3%A9"
+        ]
+      },
+      {
+        "dato": "Un integrante de la federación de Bahrain dijo que el partido se lo 'vendió' un agente falso, sin licencia.",
+        "fuentes": [
+          "https://skysports.com/football/news/11988/6377020/togo-official-team-was-fake",
+          "https://globalvoices.org/2010/09/16/togo-the-most-hilarious-sports-joke-of-the-year/"
+        ]
+      },
+      {
+        "dato": "El DT de Bahrain, Josef Hickersberger, dijo que los jugadores de 'Togo' no tenían estado físico para jugar 90 minutos.",
+        "fuentes": [
+          "https://www.foxsports.com/stories/soccer/togo-says-fake-team-is-mafia-owned",
+          "https://globalvoices.org/2010/09/16/togo-the-most-hilarious-sports-joke-of-the-year/"
+        ]
+      },
+      {
+        "dato": "La federación de Togo suspendió por tres años a Tchanilé Bana, ex asistente técnico, a quien acusó de planear y supervisar el partido; ya tenía otra suspensión de dos años de julio por un partido no autorizado.",
+        "fuentes": [
+          "https://www.arabnews.com/node/355631",
+          "https://en.wikipedia.org/wiki/Bana_Tchanil%C3%A9"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "medio. Dato más flojo: que el agente era 'falso, sin licencia' es lo que dijo un miembro de la federación de Bahrain (Sky Sports y Global Voices lo reportan, pero ambos citan la misma versión): va en el guion como 'según Bahrain'. La responsabilidad de Tchanilé Bana es lo que afirma la federación de Togo, no un fallo judicial: va como 'según la federación'. Quedan afuera por una sola fuente: la firma falsificada de un ex secretario general, la lista de 18 jugadores distinta y cualquier mención a Wilson Perumal (lo vinculan algunas notas, él lo negó)."
+  }
+]

@@ -15,7 +15,10 @@ const LISTA_NEGRA = [
 ];
 const PPS_PROVISORIO = 2.8; // palabras por segundo si todavía no hay voz elegida
 // Largo según el formato (manual/formatos.md). El guion lo declara en su cabecera: "- Formato: Polémica".
-const LARGOS = { dato: [60, 120], polemica: [60, 120] }; // de 1 a 2 minutos desde el estilo 3 (2026-12-20)
+const LARGOS = { dato: [45, 80], polemica: [45, 80] }; // 45 a 80 s (Lazar, 2026-12-21)
+// Un Dato con 4 o más giros reales puede llegar a 90 s: lo declara en la cabecera con "- Giros: N".
+const TOPE_GIROS = 90;
+const GIROS_MIN_TOPE = 4;
 
 const args = process.argv.slice(2);
 const limpio = args.includes("--limpio");
@@ -181,7 +184,10 @@ if (existsSync(rutaVoz)) {
   }
 }
 const esPolemica = /^\s*-?\s*Formato:\s*Pol[eé]mica/im.test(texto);
-const [MIN_SEG, MAX_SEG] = esPolemica ? LARGOS.polemica : LARGOS.dato;
+const [MIN_SEG, MAX_BASE] = esPolemica ? LARGOS.polemica : LARGOS.dato;
+const giros = Number((cabecera.match(/^\s*-?\s*Giros:\s*(\d+)/im) || [])[1] || 0);
+const conTopeGiros = !esPolemica && giros >= GIROS_MIN_TOPE;
+const MAX_SEG = conTopeGiros ? TOPE_GIROS : MAX_BASE;
 const total = lineas.reduce((a, l) => a + palabras(l), 0);
 const seg = total / pps;
 const nota = (provisorio ? " (ritmo provisorio: todavía no hay voz medida)" : "") + (esPolemica ? ", formato Polémica" : "");
@@ -192,6 +198,8 @@ if (seg < MIN_SEG || seg > maxSeg) {
     `Largo: ${total} palabras, unos ${seg.toFixed(0)} segundos${nota}. Tiene que quedar entre ${MIN_SEG} y ${maxSeg}.`,
   );
 } else ok.push(`Largo: ${total} palabras, unos ${seg.toFixed(0)} segundos${nota}.`);
+if (conTopeGiros && seg > MAX_BASE)
+  avisos.push(`Pasa de ${MAX_BASE} s porque declara ${giros} giros (tope ${TOPE_GIROS} s): el juez confirma que los giros son reales y no relleno.`);
 
 // Informe
 console.log(`\nGuion ${carpetas[0]}\n`);
