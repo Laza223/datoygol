@@ -1,0 +1,176 @@
+[
+  {
+    "id": "CAND_001",
+    "pilar": "reglas_raras",
+    "titulo_interno": "West Ham jugó con jugadores de dueño oculto, no perdió puntos y bajó Sheffield United (Tevez 2007)",
+    "gancho_bruto": "West Ham rompió las reglas, no perdió ni un punto y el que bajó fue Sheffield United.",
+    "contexto_verificado": {
+      "anio": 2007,
+      "competencia_o_entidad": "Premier League 2006-07 (West Ham United, Sheffield United, Wigan)",
+      "protagonistas": ["Carlos Tevez", "Javier Mascherano", "Kia Joorabchian (Media Sports Investment)", "West Ham United", "Sheffield United"]
+    },
+    "escalada_narrativa": [
+      "Giro 1: West Ham juega la temporada 2006-07 con dos argentinos, Tevez y Mascherano, pero los derechos de los dos pertenecían en parte a un tercero, la empresa Media Sports Investment de Kia Joorabchian, algo que las reglas de la Premier League prohibían.",
+      "Giro 2: En abril de 2007 una comisión independiente le pone a West Ham la multa más grande de la historia del fútbol inglés hasta ese momento, 5,5 millones de libras. West Ham se declara culpable. Pero no le descuentan ni un punto, y Tevez sigue jugando.",
+      "Giro 3: Ultima fecha, West Ham pelea por no bajar y visita a Manchester United. Tevez hace el único gol, 1 a 0, y West Ham zafa por tres puntos.",
+      "Giro 4: Mientras tanto Sheffield United pierde con Wigan y baja por un solo gol de diferencia. Por lo tanto, se van a reclamar. Después de reclamos y un pleito, en marzo de 2009 West Ham les acuerda pagar unos 20 millones de libras en cinco años (monto reportado, no oficial).",
+      "Giro 5: La Premier League prohíbe después la propiedad de terceros sobre los jugadores."
+    ],
+    "detalles_cinematograficos": [
+      "La tabla del fondo con Sheffield United descendido por un solo gol de diferencia (-23 contra -22 de Wigan)",
+      "El cartel de multa de 5,5 millones de libras, la más grande del fútbol inglés hasta entonces",
+      "El gol de Tevez en Old Trafford (1 a 0) que deja a West Ham en Primera",
+      "Un pagaré de 4 millones de libras por año durante cinco temporadas"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "La Premier League y su multa récord que salió más barata que bajar de categoría; la comisión que castiga la trampa con plata y no con puntos; el reglamento que prohíbe lo que West Ham ya había hecho. Sin afirmar nada más allá de lo que West Ham admitió (se declaró culpable de romper la regla) y de la multa firme.",
+    "viabilidad_animacion": "Estilo 3: marioneta de Tevez con una etiqueta de dueño colgando que nadie ve. Gráfico con rebote para 5,5 M de libras, el gol 1-0 y -23 contra -22. Tabla de posiciones 2D donde dos equipos empatan en puntos y uno cae por una fila. Lo que cae y rebota: la multa, la bolsa de plata de 20 millones en cuotas.",
+    "fuentes": [
+      "https://www.irishtimes.com/sport/soccer/west-ham-handed-5-5m-fine-1.1300346",
+      "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-accept-fine-over-tevez-and-mascherano-deal-1620471603000",
+      "https://en.wikipedia.org/wiki/Carlos_Tevez",
+      "https://sports.yahoo.com/day-2007-west-ham-accept-050000430.html",
+      "https://www.irishtimes.com/sport/sheffield-left-seething-as-tevez-attains-goal-1.1205756",
+      "https://en.wikipedia.org/wiki/2006%E2%80%9307_Premier_League",
+      "https://premierleague.com/news/597665"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "Tevez y Mascherano estaban en parte en manos de Media Sports Investment, la empresa de Kia Joorabchian, y por eso rompían las reglas de propiedad de terceros de la Premier League.",
+        "fuentes": [
+          "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-accept-fine-over-tevez-and-mascherano-deal-1620471603000",
+          "https://en.wikipedia.org/wiki/Carlos_Tevez"
+        ]
+      },
+      {
+        "dato": "En abril de 2007 la comisión independiente de la Premier League multó a West Ham con un récord de 5,5 millones de libras, la mayor multa del fútbol inglés hasta ese momento.",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/soccer/west-ham-handed-5-5m-fine-1.1300346",
+          "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-accept-fine-over-tevez-and-mascherano-deal-1620471603000"
+        ]
+      },
+      {
+        "dato": "West Ham se declaró culpable y no recibió descuento de puntos.",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/soccer/west-ham-handed-5-5m-fine-1.1300346",
+          "https://sports.yahoo.com/day-2007-west-ham-accept-050000430.html"
+        ]
+      },
+      {
+        "dato": "En la última fecha de la Premier 2006-07 Tevez hizo el único gol del 1 a 0 de West Ham sobre Manchester United en Old Trafford, y West Ham se salvó.",
+        "fuentes": [
+          "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-accept-fine-over-tevez-and-mascherano-deal-1620471603000",
+          "https://en.wikipedia.org/wiki/Carlos_Tevez"
+        ]
+      },
+      {
+        "dato": "West Ham se salvó del descenso por tres puntos.",
+        "fuentes": [
+          "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-accept-fine-over-tevez-and-mascherano-deal-1620471603000",
+          "https://en.wikipedia.org/wiki/Carlos_Tevez"
+        ]
+      },
+      {
+        "dato": "Sheffield United descendió por un solo gol de diferencia (-23 contra -22 de Wigan) tras perder con Wigan en la última fecha.",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/sheffield-left-seething-as-tevez-attains-goal-1.1205756",
+          "https://en.wikipedia.org/wiki/2006%E2%80%9307_Premier_League"
+        ]
+      },
+      {
+        "dato": "En marzo de 2009 West Ham y Sheffield United llegaron a un acuerdo fuera de la corte: unos 20 millones de libras pagados en cinco años (monto reportado, no oficial).",
+        "fuentes": [
+          "https://sports.yahoo.com/day-2007-west-ham-accept-050000430.html",
+          "https://en.wikipedia.org/wiki/Carlos_Tevez"
+        ]
+      },
+      {
+        "dato": "La Premier League prohibió la propiedad de terceros de jugadores después del caso (el año exacto varía según la fuente: 2007 o 2008).",
+        "fuentes": [
+          "https://premierleague.com/news/597665",
+          "https://en.wikipedia.org/wiki/Third-party_ownership_in_football"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "medio. Lo más flojo: el monto del acuerdo con Sheffield United (unos 20 millones de libras, reportado, no oficial; Wikipedia da el 17 de marzo y FourFourTwo el 16). El motivo por el que no se descontaron puntos varía según la fuente (Irish Times: la pelea por el descenso; FourFourTwo y Yahoo: la declaración de culpabilidad y el cambio de dueños de West Ham): el guion no debe afirmar el motivo. El año de la prohibición de la Premier es 2007 o 2008 según la fuente: decir solo 'después'. Un artículo de FourFourTwo (2022) dice que Sheffield perdió 1-0 con Wigan y es erróneo (fue 1-2): no usarlo. Nunca afirmar que West Ham ocultó nada más allá de lo que admitió: la multa y la declaración de culpabilidad son los hechos firmes."
+  },
+  {
+    "id": "CAND_002",
+    "pilar": "reglas_raras",
+    "titulo_interno": "El club sueco que le encontró un agujero al offside e hizo cambiar la regla (Torns IF)",
+    "gancho_bruto": "Un club sueco chiquito encontró un agujero en el offside y la IFAB tuvo que cambiar la regla.",
+    "contexto_verificado": {
+      "anio": 2025,
+      "competencia_o_entidad": "IFAB, Ley 11 (Fuera de juego), 2025/26",
+      "protagonistas": ["Torns IF (Stångby, Suecia)", "David Elleray (director técnico de la IFAB)"]
+    },
+    "escalada_narrativa": [
+      "Giro 1: En 2023 el club sueco Torns IF muestra en video una jugada: un jugador apoya la pelota sobre su pie y la mantiene ahí mientras un compañero se escapa detrás de la defensa. Como el fuera de juego se medía en el primer toque de la jugada, el compañero no estaba adelantado.",
+      "Giro 2: Le escriben a la IFAB, el organismo que escribe las reglas del fútbol mundial. La IFAB lo toma entre divertido e interesante, pero no hace nada.",
+      "Giro 3: El club insiste durante casi dos años con mails. Por lo tanto, la IFAB aclara la Ley 11 para la temporada 2025/26.",
+      "Giro 4: Pero el cambio solo vale cuando el arquero saca con la mano: ahí el fuera de juego se mide en el último toque y no en el primero. Elleray, el director técnico de la IFAB, les agradece su 'gentil insistencia'. El club dice que cambió las reglas del fútbol."
+    ],
+    "detalles_cinematograficos": [
+      "La pelota apoyada en el empeine de un jugador mientras otro corre solo hacia el arco",
+      "La línea del offside con un 'primer toque' marcado y un último toque que no cuenta",
+      "El mail de la IFAB con el agradecimiento al club",
+      "El libro de reglas con una nota al pie que se reescribe"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "La IFAB y su comité de sabios que tardó casi dos años en 'aclarar' lo que un club de tercera de un pueblo sueco entendió en una tarde; el reglamento con un agujero de un metro de ancho; los que defienden 'el espíritu de la regla' cuando alguien usa la letra.",
+    "viabilidad_animacion": "Estilo 3: marioneta con la pelota sobre el empeine y otra que arranca a correr, gráfico 2D del offside con línea que rebota, un mail que cae del cielo, un libro de reglas con una nota al pie que se tacha y se reescribe. Algo cambia cada 2,5 a 3 segundos: la línea, la pelota, el mail, el libro.",
+    "fuentes": [
+      "https://www.insideworldsoccer.com/2025/06/torns-if-torn-pass-offside-law-change.html?m=1",
+      "https://www.goal.com/en/lists/offside-rule-undergoes-slight-change-swedish-third-tier-long-campaign-convince-ifab-review-loophole-law/blt1320065a20bfa8a1",
+      "https://www.sportbible.com/football/football-news/offside-rule-football-ifab-sweden-torns-if-963401-20250613",
+      "https://www.sportbible.com/football/football-news/swedish-club-contact-ifab-offside-law-loophole-813219-20230906",
+      "https://www.theifab.com/law-changes/2025-26/"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "Torns IF, un club de Stångby (Suecia), mostró en 2023 una jugada con la pelota apoyada en el pie de un jugador mientras un compañero se escapa, argumentando que el fuera de juego se mide en el primer toque.",
+        "fuentes": [
+          "https://www.sportbible.com/football/football-news/offside-rule-football-ifab-sweden-torns-if-963401-20250613",
+          "https://www.insideworldsoccer.com/2025/06/torns-if-torn-pass-offside-law-change.html?m=1"
+        ]
+      },
+      {
+        "dato": "La IFAB consideró la idea 'amusing' (divertida) y aceptó mirar la redacción de la Ley 11.",
+        "fuentes": [
+          "https://www.goal.com/en/lists/offside-rule-undergoes-slight-change-swedish-third-tier-long-campaign-convince-ifab-review-loophole-law/blt1320065a20bfa8a1",
+          "https://www.sportbible.com/football/football-news/swedish-club-contact-ifab-offside-law-loophole-813219-20230906"
+        ]
+      },
+      {
+        "dato": "El club insistió durante casi dos años antes de que la IFAB aclarara la regla.",
+        "fuentes": [
+          "https://www.goal.com/en/lists/offside-rule-undergoes-slight-change-swedish-third-tier-long-campaign-convince-ifab-review-loophole-law/blt1320065a20bfa8a1",
+          "https://www.insideworldsoccer.com/2025/06/torns-if-torn-pass-offside-law-change.html?m=1"
+        ]
+      },
+      {
+        "dato": "Ley 11, temporada 2025/26: se usa el primer punto de contacto, salvo cuando el arquero lanza la pelota con la mano, en cuyo caso se usa el último punto de contacto (texto de la IFAB: 'however, when the ball is thrown by the goalkeeper, the last point of contact should be used').",
+        "fuentes": [
+          "https://www.theifab.com/law-changes/2025-26/",
+          "https://www.sportbible.com/football/football-news/offside-rule-football-ifab-sweden-torns-if-963401-20250613"
+        ]
+      },
+      {
+        "dato": "David Elleray, director técnico de la IFAB, le agradeció al club su ayuda con la aclaración.",
+        "fuentes": [
+          "https://www.goal.com/en/lists/offside-rule-undergoes-slight-change-swedish-third-tier-long-campaign-convince-ifab-review-loophole-law/blt1320065a20bfa8a1",
+          "https://www.sportbible.com/football/football-news/offside-rule-football-ifab-sweden-torns-if-963401-20250613"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "medio. Lo más flojo: la causalidad. Que la IFAB cambió la regla 'por' Torns IF lo cuentan los medios y lo reclama el propio club; la página de la IFAB (theifab.com/law-changes/2025-26) trae el texto del cambio pero no menciona al club. El alcance del cambio es discutido: la IFAB lo limita al saque con la mano del arquero, y un medio (Inside World Soccer) dice que la jugada con el pie sigue sin cerrarse, mientras que Goal dice que 'removió el agujero': el guion no debe afirmar que el truco quedó prohibido ni que sigue funcionando. La categoría del club figura como tercera (Goal, SportBible) pero Inside World Soccer dice cuarta: no decir la división. No usar la cita 'We did it. Torns IF changed the rules of football' ni 'gentle persistence' (una sola fuente abierta); si va, decir 'agradeció' sin comillas. La fecha exacta del anuncio no está verificada: los medios lo reportan en junio de 2025 pero la IFAB vota sus cambios antes y rigen desde la temporada 2025/26; decir solo 2025/26."
+  }
+]
