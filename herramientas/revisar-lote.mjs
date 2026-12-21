@@ -96,7 +96,9 @@ const parecido = (a, b) => {
   return palabras >= 3 || (palabras >= 2 && comunes.some(esAnio)) ? comunes : null;
 };
 
-const idsHistorial = new Set(historial.map((t) => t.id).filter(Boolean));
+// Un brief ya anotado en el historial (mismo id y mismo título) es él mismo, no un choque.
+const tituloHistorial = new Map(historial.filter((t) => t.id).map((t) => [t.id, t.titulo]));
+const esElMismo = (b, t) => t.id === b.id && t.titulo === b.titulo_interno;
 const idsLote = new Set();
 const porPilar = {};
 
@@ -114,7 +116,8 @@ lote.forEach((b, i) => {
   // id
   if (!/^CAND_\d{3,}$/.test(b.id || "")) errores.push(`${quien}: el id tiene que ser CAND_NNN.`);
   else if (idsLote.has(b.id)) errores.push(`${quien}: id repetido dentro del lote.`);
-  else if (idsHistorial.has(b.id)) errores.push(`${quien}: el id ya está usado en el historial.`);
+  else if (tituloHistorial.has(b.id) && tituloHistorial.get(b.id) !== b.titulo_interno)
+    errores.push(`${quien}: el id ya está usado en el historial por otro tema ("${tituloHistorial.get(b.id)}").`);
   idsLote.add(b.id);
 
   // pilar
@@ -196,6 +199,7 @@ lote.forEach((b, i) => {
   // repetidos contra el historial
   const propias = fichas(`${b.titulo_interno} ${b.contexto_verificado?.anio ?? ""} ${(b.contexto_verificado?.protagonistas || []).join(" ")}`);
   for (const t of historial) {
+    if (esElMismo(b, t)) continue;
     const otras = fichas(`${t.titulo} ${t.evento}`);
     const comunes = parecido(propias, otras);
     if (comunes) {
