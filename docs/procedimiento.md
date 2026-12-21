@@ -29,7 +29,7 @@ Es el método del video de Cimientos IA ("Cómo hago videos 3D como los de Ricks
 
 | Paso | Comando | Modelo | Qué hace | Qué elegís vos |
 |---|---|---|---|---|
-| 4 | `/historia` | Sonnet | Te propone historias del banco o busca y verifica nuevas. | Cuál se hace. |
+| 4 | `/historia` (o `/historia lote`) | Sonnet | Te propone historias del banco o busca y verifica nuevas. Con `lote`, 6 investigadores traen 12 briefs (2 por pilar) y el juez te deja los 3 mejores. | Cuál se hace. |
 | 5 | `/guion` | El mejor que tengas | Primero te da 3 ganchos para elegir, después escribe el guion derecho con la fórmula de storytelling y por último le pasa el ácido. | El gancho, el guion y cada dardo. |
 | 6 | `/verificar` | Sonnet, **sesión nueva** | Con la cabeza limpia intenta refutar cada dato y marca los chistes que no dan gracia. | Qué se corrige. |
 | 7 | `/video` | Opus | Graba la voz, anima, pone letras y sonidos, te muestra un borrador y exporta. | Mirás el borrador dos veces (una mirando, otra solo escuchando) y decís qué cambiar. |
@@ -47,6 +47,7 @@ Es el método del video de Cimientos IA ("Cómo hago videos 3D como los de Ricks
 | `investigacion/` | Videos estudiados, mediciones y `hoja-de-reglas.md`. | `/investigar` |
 | `motor/` | Tu personaje, tus lugares, la cámara, la luz y las letras, en piezas. | `/personaje-y-motor` y `/video` |
 | `historias/banco.md` | Ideas verificadas con sus fuentes. | `/historia` |
+| `historias/lotes/` y `historias/historial_temas.json` | Los briefs JSON de cada lote y el índice de todo lo ya tocado (para no repetir). | `/historia lote` |
 | `videos/NNN-nombre/` | Guion, fuentes, voz y video de cada uno. | `/guion`, `/verificar`, `/video` |
 | `aprendizaje/` | Lo que gustó y lo que no. Es la bola de nieve: cada video deja mejor al siguiente. | `/aprender` |
 | `manual/` | Foco, storytelling, humor y narrador. | Se tocan solo cuando vos decidís cambiar una regla. |

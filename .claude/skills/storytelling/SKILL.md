@@ -5,7 +5,7 @@ description: La fórmula de storytelling de Franco Pisso (normal, conflicto, nue
 
 # Storytelling para Dato y Gol (fórmula de Franco Pisso, adaptada)
 
-Sale del video de Franco Pisso "Lo básico de lo básico para dominar el storytelling" (resumen en `investigacion/referencias/franco-pisso-storytelling.md`). Acá está cada enseñanza suya y cómo se aplica a nuestro foco: **las trampas del fútbol y el fútbol argentino absurdo**.
+Sale del video de Franco Pisso "Lo básico de lo básico para dominar el storytelling" (resumen en `investigacion/referencias/franco-pisso-storytelling.md`). Acá está cada enseñanza suya y cómo se aplica a nuestro foco: **las trampas del fútbol y el fútbol absurdo** (de todo el mundo, con mucho de Argentina y Sudamérica).
 
 Este archivo explica el porqué. El molde con tiempos y las reglas de escritura están en `manual/storytelling.md`; los ganchos, en la skill `gancho`.
 

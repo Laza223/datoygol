@@ -25,7 +25,7 @@ El esqueleto no es el orden en que se cuenta: el video arranca con una punta del
 | 75–95 % | **"Resulta que..." El mecanismo,** en 2 o 3 frases concretas. | La regla, la cuenta, lo que veía el árbitro. |
 | Última frase | **La consecuencia, y corta en seco.** Sin moraleja ni despedida. | "...y ya nadie se reía." |
 
-- **Largo:** de 1 a 2 minutos (desde el estilo 3, 2026-12-20). La cantidad de palabras sale de la voz elegida (`motor/voz.json`); la referencia del estilo 3 va a 2,7 palabras por segundo, o sea unas 160 a 320 palabras.
+- **Largo:** de 45 a 80 segundos (Lazar, 2026-12-21); hasta 90 solo con 4 o más giros reales, declarados en la cabecera con `- Giros: N`. La cantidad de palabras sale de la voz elegida (`motor/voz.json`); a 2,86 palabras por segundo son unas 130 a 230 palabras (unas 255 con el tope de 90 s).
 - **El protagonista es una persona con nombre o con rol** ("el arquero", "el presidente de la AFA"), nunca "un equipo" o "el fútbol".
 - **Hay un burlón** con al menos una línea de diálogo. Es el mejor lugar para un dardo.
 - **El mecanismo no se explica antes del final.** Si se explica antes, no queda motivo para seguir mirando.
