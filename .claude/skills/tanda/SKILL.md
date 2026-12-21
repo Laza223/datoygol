@@ -29,7 +29,7 @@ Canario: pendiente | aprobado (video NNN) | no hace falta
 
 | Video | Historia | Formato | Etapa | Vueltas del juez | Gancho elegido | Voz | Borrador | Notas |
 |---|---|---|---|---|---|---|---|---|
-| 004-condor-rojas | banco n.º 4 | Dato | ganchos | 0 | — | — | — | |
+| 005-condor-rojas | banco n.º 4 | Dato | ganchos | 0 | — | — | — | |
 ```
 
 Etapas posibles de cada video, en orden: `historia`, `ficha`, `ganchos`, `gancho elegido`, `guion`, `guion aprobado`, `voz grabada`, `borrador`, `borrador aprobado`, `final`. Además: `trabado` (con el motivo en Notas) y `afuera` (Lazar la sacó, con el motivo).
@@ -49,12 +49,12 @@ Etapas posibles de cada video, en orden: `historia`, `ficha`, `ganchos`, `gancho
 
 ## Quién toca qué (para poder correr en paralelo)
 
-- Cada subagente trabaja **solo en la carpeta de su video** (`videos/NNN-*/`), salvo el investigador que busca historias nuevas, que escribe en `tandas/TNN/fichas/`.
+- Cada subagente trabaja **solo en la carpeta de su video** (`videos/NNN-*/`). Las excepciones: los investigadores del modo lote escriben cada uno su `historias/lotes/AAAA-MM-DD/<pilar>.json`, y el que busca historias para el banco escribe en `tandas/TNN/fichas/`.
 - **Nadie más que vos commitea.** Decíselo a cada subagente en el pedido ("no commitees").
-- Los archivos compartidos los escribís **solo vos**: `historias/banco.md`, `historias/polemicas.md`, `manual/gusto.md`, `aprendizaje/juez.md`, `docs/decisiones.md` y `tandas/`.
+- Los archivos compartidos los escribís **solo vos**: `historias/banco.md`, `historias/polemicas.md`, `historias/historial_temas.json` (cada video elegido pasa a `elegido` y, con el guion aprobado, a `en_produccion`), `manual/gusto.md`, `aprendizaje/juez.md`, `docs/decisiones.md` y `tandas/`.
 - **Las carpetas y los números los creás vos**, todos juntos y en orden (el número siguiente al último de `videos/`). A los agentes les pasás la carpeta ya creada.
 - `motor/` lo toca el `constructor`, y por eso los videos se arman **de a uno**.
-- **La ficha que manda es `videos/NNN-*/ficha.md`** cuando existe, para todos: guionista, juez y verificador. El banco queda como índice.
+- **La ficha de cada video**, para todos (guionista, juez y verificador): si la historia vino de un lote, `videos/NNN-*/brief.json` (copiado intacto; no se edita) más `datos-verificados.md`; si vino del banco, `videos/NNN-*/ficha.md`. El banco queda como índice.
 
 Si los agentes del proyecto no aparecen como tipo de subagente, lanzá uno general con el modelo del frontmatter del agente y la orden "actuá como el agente X: leé `.claude/agents/X.md` y seguilo".
 
@@ -66,7 +66,7 @@ Cada uno deja el detalle en un archivo y te devuelve **como mucho 10 líneas**. 
 |---|---|---|
 | `investigador` (historia nueva) | `tandas/TNN/fichas/<slug>.md` | la ruta, el título, una frase, fuerza y puente |
 | `investigador` (completar ficha) | `videos/NNN-*/ficha.md` | la ruta y qué hecho duro sigue con una sola fuente |
-| `verificador` (modo A) | la misma `ficha.md`, actualizada | la tabla resumida: qué cayó y por qué |
+| `verificador` (modo A) | la misma `ficha.md`, actualizada; o `datos-verificados.md` si hay `brief.json` | la tabla resumida: qué cayó y por qué |
 | `guionista` (ganchos) | `videos/NNN-*/ganchos.md` | la ruta y cuántas opciones pasaron |
 | `juez` | `videos/NNN-*/juicio-<pieza>-<vuelta>.md` (todo su formato) | veredicto, puntaje, predicción (si hay opciones) y "qué corregir" |
 | `guionista` (guion) | `guion.md`, `fuentes.md`, `publicacion.md` | la ruta, palabras y segundos, y el resultado del revisor |
@@ -81,8 +81,8 @@ Cada etapa se lanza **en olas**: una ola es un mensaje con los subagentes de tod
 
 | # | Qué | Olas | Freno (una sola hoja para toda la tanda) |
 |---|---|---|---|
-| 1 | **Historias.** Elegí del banco por fuerza, sin las que ya tienen carpeta en `videos/`. Mezclá carriles (trampas y argentino absurdo) y formatos (Dato y Polémica). Las Polémicas de actualidad que vencen antes de que la tanda llegue a publicar no entran. Si no alcanzan, lanzá investigadores, cada uno con un carril o una fuente distinta (`.claude/skills/historia/SKILL.md`, "Dónde buscar"). | 1: `investigador` × los que falten | **Historias** (`historias.md`): una línea por historia (en una frase, fuerza, puente argentino). Lazar tacha, cambia o agrega. |
-| 2 | **Carpetas y fichas.** Creás las carpetas; anotás la tanda en `docs/decisiones.md` (una línea con la lista); pasás al banco las fichas nuevas que eligió (copiando el archivo) y le sumás a cada ficha del banco una línea que apunte a su `videos/NNN-*/ficha.md`. Después, por video: la ficha completa (secuencia, detalles, frases dichas, el después; casi todas las del banco son del formato viejo) y verificada. | 1: `investigador` (completar) por cada ficha vieja → 2: `verificador` (modo A) sobre esa `ficha.md` | — |
+| 1 | **Historias.** Juntá candidatas, en este orden: los briefs en estado `aprobado` de `historias/historial_temas.json` (ya pasaron el juez del lote) y las historias del banco que no tienen carpeta en `videos/`, por fuerza. Si no alcanzan, corré el **modo lote** de `.claude/skills/historia/SKILL.md` ("Si la pista es `lote`": 6 investigadores en paralelo, 12 briefs, `revisar-lote` y el juez del lote), con una diferencia: su freno de "elige entre el top 3" lo reemplaza esta hoja. Mezclá pilares y formatos (Dato y Polémica). Las Polémicas de actualidad que vencen antes de que la tanda llegue a publicar no entran. | 1: el modo lote, si hace falta (6 `investigador` + `juez`) | **Historias** (`historias.md`): una línea por historia (en una frase, fuerza o puntaje del juez, puente argentino). Lazar tacha, cambia o agrega. |
+| 2 | **Carpetas y fichas.** Creás las carpetas; anotás la tanda en `docs/decisiones.md` (una línea con la lista); actualizás `historias/historial_temas.json` como manda el paso 9 del modo lote. **Briefs:** copiás el brief intacto como `brief.json` en su carpeta. **Banco:** le sumás a cada ficha elegida una línea que apunte a su `videos/NNN-*/ficha.md`, y un investigador la completa (secuencia, detalles, frases dichas, el después; casi todas las del banco son del formato viejo). Después, todas verificadas. | 1: `investigador` (completar) por cada ficha del banco → 2: `verificador` (modo A) por video (sobre `ficha.md`, o sobre `brief.json` → `datos-verificados.md`) | — |
 | 3 | **Ganchos y prueba en frío.** Ganchos por video. Antes de los jueces, mirá las formas de todos: si dos videos abren con el mismo molde, pedile a uno que lo cambie. Un juez por video, con solo los ganchos (sin la ficha). Anotá en `aprendizaje/juez.md` la predicción de cada juez **antes** de mostrar nada. | 1: `guionista` (ganchos) → 2: `juez` × N | **Ganchos** (`ganchos.md`): por video, los 3 finalistas con el recomendado primero (golpe, segunda línea, texto en pantalla) y la pregunta que le quedó al juez en frío. Cuando Lazar elige, escribí `Elegido por Lazar:` en el `ganchos.md` de cada video **antes** de pedir el guion (si no, el guionista rehace los ganchos). |
 | 4 | **Guiones.** Guion → juez en frío ‖ verificador (modo B) → correcciones solo de los que lo piden, hasta 3 vueltas (anotá las vueltas en `estado.md`) → `pnpm run revisar-guion NNN` sin rojos → `publicacion.md`. | 1: `guionista` → 2: `juez` ‖ `verificador` → 3 a 5: `guionista` con las correcciones, y otra vez juez ‖ verificador | **Guiones** (`guiones.md`): cada uno como se oye, el golpe ácido si hay, qué líneas son color o dramatización y una línea con lo que no se pudo usar. |
 | 5 | **Gasto y sonidos.** Antes de la primera voz, una sola hoja con: (a) cuántos caracteres suma la tanda, cuánto cuesta en ElevenLabs y si alcanza el plan, con un margen para regrabar correcciones (que Lazar apruebe un tope de caracteres; si se pasa, se vuelve a preguntar); (b) los sonidos que hacen falta y no están ya aprobados en el repo, con de dónde salen y su licencia. Sin un sí, no se graba ni se baja nada. | — (lo armás vos) | **Gasto y sonidos** (`gasto-y-sonidos.md`). |

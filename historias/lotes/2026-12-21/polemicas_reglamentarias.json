@@ -1,0 +1,230 @@
+[
+  {
+    "id": "CAND_005",
+    "pilar": "polemicas_reglamentarias",
+    "titulo_interno": "El gol de la pelota de playa: Sunderland 1-0 Liverpool (2009)",
+    "gancho_bruto": "En 2009 Liverpool perdió 1 a 0 por un gol que rebotó en una pelota de playa roja que le tiró un hincha de Liverpool.",
+    "contexto_verificado": {
+      "anio": 2009,
+      "competencia_o_entidad": "Premier League 2009/10, Sunderland vs Liverpool, Stadium of Light",
+      "protagonistas": [
+        "Darren Bent",
+        "Mike Jones (árbitro)",
+        "Steve Bruce",
+        "Rafa Benítez"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: Minuto 5. Darren Bent patea al arco y el tiro pega en una pelota de playa roja que había tirado a la cancha un hincha de Liverpool, y la jugada termina en gol.",
+      "Giro 2: Pero nadie lo ve. El árbitro Mike Jones convalida el gol, y ni los asistentes ni el cuarto árbitro frenan el partido.",
+      "Giro 3: Por lo tanto, el gol era ilegal: según la regla, un objeto ajeno que interfiere obliga a parar y reanudar con pelota a tierra. Y Steve Bruce, el técnico de Sunderland, admitió que ni él sabía esa regla.",
+      "Giro 4: Pero la Premier no pide repetir el partido. El único que paga es el árbitro: lo sacan del fin de semana siguiente y lo mandan a dirigir en la segunda división. La pelota termina en el museo del fútbol de Manchester."
+    ],
+    "detalles_cinematograficos": [
+      "Una pelota de playa roja con escudos de Liverpool que rueda adentro del área mientras patea Bent",
+      "El técnico Bruce que 'no sabía' la regla que le dio el gol",
+      "La pelota de playa en una vitrina del museo del fútbol de Manchester"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "El árbitro y toda la terna que no vieron una pelota roja de playa en el medio de un área, y el técnico rival que no conocía la regla que le dio el gol. El reglamento que premia al que no lo sabe. Sin víctimas reales; el hincha que la tiró era de Liverpool (no apuntar a una persona concreta).",
+    "viabilidad_animacion": "Estilo 3: vista lateral del área, marioneta de Bent que patea, la pelota roja que entra en cuadro y desvía el tiro con rebote y un efecto de sonido. Gráfico con rebote para '5'' y '1-0'. Pizarra con la regla: 'objeto ajeno = pelota a tierra'. Final con la pelota en una vitrina de museo con cartelito.",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Sunderland_A.F.C._1%E2%80%930_Liverpool_F.C._(2009)",
+      "https://www.sportsmole.co.uk/football/liverpool/on-this-day/news/otd-liverpool-deflated-by-freak-beach-ball-goal_251774.html",
+      "https://www.irishtimes.com/sport/soccer/premier-league-rule-out-liverpool-replay-1.1229608",
+      "https://lfchistory.net/articles/2909",
+      "https://www.foxsports.com/stories/soccer/beach-ball-blunder-ref-gets-second-tier-game",
+      "https://www.theifab.com/laws/latest/the-referee/"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "El partido fue el 17 de octubre de 2009 en el Stadium of Light: Sunderland 1, Liverpool 0.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Sunderland_A.F.C._1%E2%80%930_Liverpool_F.C._(2009)",
+          "https://www.sportsmole.co.uk/football/liverpool/on-this-day/news/otd-liverpool-deflated-by-freak-beach-ball-goal_251774.html"
+        ]
+      },
+      {
+        "dato": "Darren Bent marcó el único gol a los 5 minutos.",
+        "fuentes": [
+          "https://www.sportsmole.co.uk/football/liverpool/on-this-day/news/otd-liverpool-deflated-by-freak-beach-ball-goal_251774.html",
+          "https://www.foxsports.com/stories/soccer/beach-ball-blunder-ref-gets-second-tier-game"
+        ]
+      },
+      {
+        "dato": "El tiro de Bent se desvió en una pelota de playa roja que un hincha de Liverpool había tirado a la cancha.",
+        "fuentes": [
+          "https://www.foxsports.com/stories/soccer/beach-ball-blunder-ref-gets-second-tier-game",
+          "https://lfchistory.net/articles/2909"
+        ]
+      },
+      {
+        "dato": "La pelota de playa tenía escudos de Liverpool por todos lados (según Steve Bruce).",
+        "fuentes": [
+          "https://www.skysports.com/football/news/11095/11836885/liverpool-beaten-by-beach-ball-goal-darren-bent-explains-bizarre-sunderland-strike-10-years-on",
+          "https://en.wikipedia.org/wiki/Sunderland_A.F.C._1%E2%80%930_Liverpool_F.C._(2009)"
+        ]
+      },
+      {
+        "dato": "El árbitro Mike Jones convalidó el gol.",
+        "fuentes": [
+          "https://lfchistory.net/articles/2909",
+          "https://www.foxsports.com/stories/soccer/beach-ball-blunder-ref-gets-second-tier-game"
+        ]
+      },
+      {
+        "dato": "Ni el árbitro, ni el asistente ni el cuarto árbitro vieron el incidente.",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/soccer/premier-league-rule-out-liverpool-replay-1.1229608",
+          "https://www.skysports.com/football/news/11095/11836885/liverpool-beaten-by-beach-ball-goal-darren-bent-explains-bizarre-sunderland-strike-10-years-on"
+        ]
+      },
+      {
+        "dato": "Según la regla, el gol debió anularse y reanudarse con pelota a tierra, por tratarse de un agente externo (la Ley 5, la del árbitro).",
+        "fuentes": [
+          "https://lfchistory.net/articles/2909",
+          "https://www.irishtimes.com/sport/soccer/premier-league-rule-out-liverpool-replay-1.1229608"
+        ]
+      },
+      {
+        "dato": "El texto actual de la IFAB manda al árbitro a parar el juego y reanudar con pelota a tierra si un objeto extra interfiere con el juego (si no interfiere, puede dejar seguir).",
+        "fuentes": [
+          "https://www.theifab.com/laws/latest/the-referee/",
+          "https://www.irishexaminer.com/sport/soccer/arid-30430655.html"
+        ]
+      },
+      {
+        "dato": "Steve Bruce, técnico de Sunderland, no conocía la regla (dijo 'I didn't know'; se enteró después del partido).",
+        "fuentes": [
+          "https://lfchistory.net/articles/2909",
+          "https://en.wikipedia.org/wiki/Sunderland_A.F.C._1%E2%80%930_Liverpool_F.C._(2009)"
+        ]
+      },
+      {
+        "dato": "La Premier League descartó repetir el partido.",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/soccer/premier-league-rule-out-liverpool-replay-1.1229608",
+          "https://lfchistory.net/articles/2909"
+        ]
+      },
+      {
+        "dato": "Mike Jones no dirigió en la Premier el fin de semana siguiente y fue bajado a un partido de la segunda división (Championship).",
+        "fuentes": [
+          "https://www.foxsports.com/stories/soccer/beach-ball-blunder-ref-gets-second-tier-game",
+          "https://www.skysports.com/football/news/11095/11836885/liverpool-beaten-by-beach-ball-goal-darren-bent-explains-bizarre-sunderland-strike-10-years-on"
+        ]
+      },
+      {
+        "dato": "La pelota de playa está hoy en el National Football Museum de Manchester.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Sunderland_A.F.C._1%E2%80%930_Liverpool_F.C._(2009)",
+          "https://www.skysports.com/football/news/11095/11836885/liverpool-beaten-by-beach-ball-goal-darren-bent-explains-bizarre-sunderland-strike-10-years-on"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "bajo. Dudas menores que NO van en el guion: el castigo de Jones se cuenta distinto (sacado de la Premier el finde siguiente vs 'bajado a la Championship'; ambos coinciden en que no dirigió en Premier y fue a segunda); qué ley numera el hecho varía entre medios (lfchistory e Irish Times dicen Ley 5, Wikipedia y Sky no dan número). El motivo por el que la Premier no repitió no figura en las fuentes: no afirmarlo. La persona que tiró la pelota era un menor: no nombrarlo."
+  },
+  {
+    "id": "CAND_006",
+    "pilar": "polemicas_reglamentarias",
+    "titulo_interno": "El gol fantasma de Helmer: el tribunal que repitió un partido (Bayern–Nürnberg, 1994)",
+    "gancho_bruto": "En 1994 un gol que nunca entró le dio la victoria al Bayern, pero un tribunal mandó a repetir el partido y un club descendió por diferencia de gol.",
+    "contexto_verificado": {
+      "anio": 1994,
+      "competencia_o_entidad": "Bundesliga 1993/94, Bayern Múnich vs 1. FC Nürnberg, Olympiastadion",
+      "protagonistas": [
+        "Thomas Helmer",
+        "Hans-Joachim Osmers (árbitro)",
+        "Jörg Jablonski (juez de línea)"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: El 23 de abril de 1994, Thomas Helmer remata y la pelota no entra. Pero el juez de línea levanta la bandera y el árbitro Osmers da el gol: Bayern gana 2 a 1.",
+      "Giro 2: Nürnberg protesta. Se esperaba que no prospere, porque la decisión del árbitro sobre si hubo gol es definitiva por reglamento.",
+      "Giro 3: Pero el tribunal deportivo de la federación alemana (DFB) encuentra la vuelta: dice que árbitro y línea no habían visto la misma jugada, arma una falta del árbitro y ordena repetir el partido.",
+      "Giro 4: Se repite el 3 de mayo y Bayern gana 5 a 0, sale campeón y Nürnberg desciende por diferencia de gol. La FIFA, que defiende que lo que decide el árbitro no se toca, le pega un tirón de orejas a la federación alemana."
+    ],
+    "detalles_cinematograficos": [
+      "El juez de línea levantando la bandera mientras la pelota rueda por afuera",
+      "Un tribunal deliberando si un gol existió o no",
+      "El mismo estadio, el mismo partido diez días después: de 2-1 a 5-0"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "Un tribunal que, para respetar la regla de que el árbitro no se equivoca, tuvo que 'armar' una infracción del árbitro. La burocracia que arregla un gol que no existió con un partido que sí existió. La FIFA ofendida porque se corrigió un error. Sin apuntar al árbitro ni al línea (recibieron amenazas: no hacer chistes sobre eso).",
+    "viabilidad_animacion": "Estilo 3: vista lateral del arco, Helmer de taco, la pelota rueda por afuera del palo, línea que levanta la bandera. Pizarra 2D con dos flechas (árbitro y línea mirando jugadas distintas). Gráfico con rebote para 2-1 y 5-0. Una sala de tribunal con un reloj girando. Cartel 'descendido' al final.",
+    "fuentes": [
+      "https://web.de/magazine/sport/fussball/bundesliga/30-jahre-helmer-tor-fehler-moeglich-33669106",
+      "https://www.feverpitch.de/30-jahre-phantom-tor/",
+      "https://www.wissen.de/artikel/was-war-das-so-genannte-phantomtor-in-der-fussball-bundesliga",
+      "https://datencenter.dfb.de/en/data-center/bundesliga/1993-1994/32/bayern-munich-1-fc-nuremberg-179072",
+      "https://www.theifab.com/laws/latest/the-referee/"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "El partido fue el 23 de abril de 1994 en el Olympiastadion de Múnich: Bayern ganó 2 a 1 al Nürnberg.",
+        "fuentes": [
+          "https://web.de/magazine/sport/fussball/bundesliga/30-jahre-helmer-tor-fehler-moeglich-33669106",
+          "https://www.feverpitch.de/30-jahre-phantom-tor/"
+        ]
+      },
+      {
+        "dato": "El remate de Thomas Helmer no entró (salió) y aun así el árbitro Osmers dio gol.",
+        "fuentes": [
+          "https://www.wissen.de/artikel/was-war-das-so-genannte-phantomtor-in-der-fussball-bundesliga",
+          "https://web.de/magazine/sport/fussball/bundesliga/30-jahre-helmer-tor-fehler-moeglich-33669106"
+        ]
+      },
+      {
+        "dato": "Osmers dio el gol porque el juez de línea Jörg Jablonski levantó la bandera.",
+        "fuentes": [
+          "https://web.de/magazine/sport/fussball/bundesliga/30-jahre-helmer-tor-fehler-moeglich-33669106",
+          "https://www.feverpitch.de/30-jahre-phantom-tor/"
+        ]
+      },
+      {
+        "dato": "Nürnberg presentó una protesta formal, aunque se esperaba que fracasara porque las decisiones de hecho del árbitro (incluido si hubo gol) son definitivas.",
+        "fuentes": [
+          "https://web.de/magazine/sport/fussball/bundesliga/30-jahre-helmer-tor-fehler-moeglich-33669106",
+          "https://www.theifab.com/laws/latest/the-referee/"
+        ]
+      },
+      {
+        "dato": "El tribunal deportivo del DFB ordenó repetir el partido, argumentando que árbitro y juez de línea no habían juzgado la misma jugada de Helmer.",
+        "fuentes": [
+          "https://web.de/magazine/sport/fussball/bundesliga/30-jahre-helmer-tor-fehler-moeglich-33669106",
+          "https://www.feverpitch.de/30-jahre-phantom-tor/"
+        ]
+      },
+      {
+        "dato": "El partido repetido fue el martes 3 de mayo de 1994 en el Olympiastadion y Bayern ganó 5 a 0.",
+        "fuentes": [
+          "https://datencenter.dfb.de/en/data-center/bundesliga/1993-1994/32/bayern-munich-1-fc-nuremberg-179072",
+          "https://www.feverpitch.de/30-jahre-phantom-tor/"
+        ]
+      },
+      {
+        "dato": "Bayern salió campeón esa temporada y Nürnberg descendió por diferencia de gol.",
+        "fuentes": [
+          "https://www.feverpitch.de/30-jahre-phantom-tor/",
+          "https://www.wissen.de/artikel/was-war-das-so-genannte-phantomtor-in-der-fussball-bundesliga"
+        ]
+      },
+      {
+        "dato": "La FIFA se opuso al fallo y reprendió a la federación alemana.",
+        "fuentes": [
+          "https://web.de/magazine/sport/fussball/bundesliga/30-jahre-helmer-tor-fehler-moeglich-33669106",
+          "https://www.feverpitch.de/30-jahre-phantom-tor/"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "medio. Contradicciones entre fuentes que NO van en el guion: el minuto del gol (23 según feverpitch, 26 según web.de), el nombre de pila del árbitro (Hans-Joachim vs Hans-Jürgen; usar solo 'Osmers'), cómo se movió la pelota (rebote en el pie de Helmer vs en el arquero Köpke) y el matiz del argumento del tribunal (feverpitch: dos remates distintos; web.de: no coincidieron en el momento; la fórmula neutra 'no habían visto la misma jugada' cubre ambos). Los 311 minutos de audiencia tienen una sola fuente: sacados del brief. No afirmar que la repetición 5-0 causó el descenso: solo que Nürnberg bajó por diferencia de gol. El texto exacto del fallo no se pudo abrir."
+  }
+]

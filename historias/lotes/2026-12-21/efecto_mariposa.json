@@ -1,0 +1,205 @@
+[
+  {
+    "id": "CAND_009",
+    "pilar": "efecto_mariposa",
+    "titulo_interno": "Rattín expulsado sin entender por qué: de ahí salieron las tarjetas amarilla y roja",
+    "gancho_bruto": "En 1966 expulsaron al capitán de Argentina sin que el árbitro y él compartieran una sola palabra, y de ese lío salieron las tarjetas amarilla y roja.",
+    "contexto_verificado": {
+      "anio": 1966,
+      "competencia_o_entidad": "Mundial 1966, cuartos de final Inglaterra-Argentina, Wembley",
+      "protagonistas": ["Antonio Rattín", "Rudolf Kreitlein", "Ken Aston", "Bobby Charlton", "Jack Charlton"]
+    },
+    "escalada_narrativa": [
+      "Giro 1: A los 35 minutos, el árbitro alemán Rudolf Kreitlein expulsa al capitán argentino Antonio Rattín por 'violencia de la lengua', pero el árbitro no habla español y Rattín no habla alemán: nadie entiende nada.",
+      "Giro 2: Rattín se niega a irse, discute varios minutos con el partido parado, termina sentado en la alfombra roja reservada a la reina y lo sacan dos policías; antes de irse, arruga una banderita inglesa.",
+      "Giro 3: El lío es doble: el mismo árbitro también había amonestado a Bobby y a Jack Charlton, y Bobby ni se enteró en ese momento. FIFA recién lo confirmó 32 años después, en 1998.",
+      "Giro 4: Ken Aston, el jefe de árbitros del Mundial, vuelve del estadio en auto, frena en un semáforo de Londres, ve pasar el amarillo al rojo y entiende que un código de colores se entiende en cualquier idioma.",
+      "Giro 5: Cuatro años después, en el Mundial de México 1970, el fútbol estrena la tarjeta amarilla y la roja."
+    ],
+    "detalles_cinematograficos": [
+      "La alfombra roja de la reina, con el capitán argentino sentado encima y dos policías al lado",
+      "Una banderita inglesa arrugada en la mano de Rattín",
+      "Un semáforo que pasa del amarillo al rojo mientras un auto espera en Londres",
+      "Bobby Charlton leyendo en el diario del día siguiente que lo habían amonestado"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "Un fútbol de 1966 que expulsaba jugadores con una conversación entre sordos: el árbitro que castiga 'violencia de la lengua' sin entender la lengua, y la FIFA que necesita un semáforo para hacer lo que un intérprete resolvía en dos segundos. Y los Charlton, amonestados sin enterarse hasta tres décadas después. El golpe cae sobre la FIFA y el reglamento, no sobre una víctima real.",
+    "viabilidad_animacion": "Estilo 3: marioneta de Rattín con el árbitro gritándose en globos de garabatos distintos (nadie entiende), cartel '35' con rebote, alfombra roja que cae y rebota al sentarse encima, policías que lo levantan en el aire. Gráfico 2D del semáforo que cambia de verde a amarillo a rojo con cada tarjeta que aparece. Cartel con '1970' y las dos tarjetas que saltan al cuadro. Cada giro cambia el cuadro en menos de 3 s.",
+    "fuentes": [
+      "https://inside.fifa.com/en/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
+      "https://en.wikipedia.org/wiki/Ken_Aston",
+      "https://thesefootballtimes.co/2018/02/02/the-dirty-look-and-the-traffic-lights-that-gave-birth-to-yellow-and-red-cards/",
+      "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn",
+      "https://www.westhamtillidie.com/posts/1966-world-cup-at-50-rattin-s-rage-hurst-s-header",
+      "https://www.irishtimes.com/sport/our-kid-gets-booked-1.168848"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "Rattín fue expulsado por el árbitro alemán Rudolf Kreitlein en los cuartos de final del Mundial 1966 contra Inglaterra, en Wembley",
+        "fuentes": [
+          "https://inside.fifa.com/en/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
+          "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn"
+        ]
+      },
+      {
+        "dato": "La expulsión fue a los 35 minutos",
+        "fuentes": [
+          "https://inside.fifa.com/en/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
+          "https://www.westhamtillidie.com/posts/1966-world-cup-at-50-rattin-s-rage-hurst-s-header"
+        ]
+      },
+      {
+        "dato": "Kreitlein no hablaba español y Rattín no hablaba alemán; la expulsión fue por 'violencia de la lengua'",
+        "fuentes": [
+          "https://inside.fifa.com/en/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
+          "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn"
+        ]
+      },
+      {
+        "dato": "Rattín se negó a irse, se sentó en la alfombra roja reservada a la reina y lo escoltaron dos policías",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn",
+          "https://thesefootballtimes.co/2018/02/02/the-dirty-look-and-the-traffic-lights-that-gave-birth-to-yellow-and-red-cards/"
+        ]
+      },
+      {
+        "dato": "Antes de irse, Rattín arrugó una banderita británica",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn",
+          "https://www.westhamtillidie.com/posts/1966-world-cup-at-50-rattin-s-rage-hurst-s-header"
+        ]
+      },
+      {
+        "dato": "Kreitlein también amonestó a Bobby y a Jack Charlton; Bobby no se dio cuenta en ese momento y FIFA lo confirmó en 1998",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/our-kid-gets-booked-1.168848",
+          "https://thesefootballtimes.co/2018/02/02/the-dirty-look-and-the-traffic-lights-that-gave-birth-to-yellow-and-red-cards/"
+        ]
+      },
+      {
+        "dato": "Ken Aston, a cargo de los árbitros del Mundial 1966, tuvo la idea de las tarjetas al frenar en un semáforo de Londres y ver pasar el amarillo al rojo",
+        "fuentes": [
+          "https://inside.fifa.com/en/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
+          "https://en.wikipedia.org/wiki/Ken_Aston"
+        ]
+      },
+      {
+        "dato": "Las tarjetas amarilla y roja se usaron por primera vez en el Mundial de México 1970",
+        "fuentes": [
+          "https://inside.fifa.com/en/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
+          "https://en.wikipedia.org/wiki/Ken_Aston"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "bajo. Matices a respetar en el guion: (1) 'varios minutos' de discusión viene de FIFA; la cifra de 8 minutos aparece en una sola fuente y NO se usa. (2) La anécdota del semáforo es el relato de Aston: Wikipedia y FIFA la dan como el origen de la idea; no se afirma que fuera el único factor (FIFA cita también la Batalla de Santiago 1962). (3) Los Charlton: está confirmado que Bobby no lo sabía; no se afirma lo que sabía Jack. (4) No se afirma que el árbitro favoreciera a Inglaterra: es la versión argentina, no un hecho."
+  },
+  {
+    "id": "CAND_010",
+    "pilar": "efecto_mariposa",
+    "titulo_interno": "El Mundial más aburrido: Irlanda y Egipto se pasaban la pelota al arquero hasta que cambiaron la regla",
+    "gancho_bruto": "En el Mundial de 1990 el arquero de Irlanda agarraba la pelota con la mano cada vez que un compañero se la pasaba, y esa avivada legal terminó cambiando una regla en 1992.",
+    "contexto_verificado": {
+      "anio": 1990,
+      "competencia_o_entidad": "Mundial Italia 1990 y la IFAB (regla del pase atrás, 1992)",
+      "protagonistas": ["Packie Bonner", "Selección de Irlanda", "Selección de Egipto", "Bodo Illgner", "Stefan Reuter"]
+    },
+    "escalada_narrativa": [
+      "Giro 1: En Italia 90, Irlanda y Egipto empatan 0 a 0 y el arquero irlandés Packie Bonner pasa casi seis minutos del partido con la pelota en las manos, porque la regla de entonces permitía agarrar cualquier pase de un compañero.",
+      "Giro 2: Lo que era una avivada legal se convierte en una epidemia: el Mundial termina con 2,2 goles por partido, el promedio más bajo de la historia de los Mundiales, e Irlanda con solo 2 goles en todo el torneo.",
+      "Giro 3: La IFAB cambia la regla en mayo de 1992: el arquero ya no puede agarrar con la mano un pase con el pie de un compañero. La regla se estrena en los Juegos Olímpicos de Barcelona 1992.",
+      "Giro 4: En el primer partido con la regla nueva, un arquero de Italia incumple la regla nueva y Estados Unidos mete gol de tiro libre indirecto.",
+      "Giro 5: El último arquero que agarró un pase atrás legalmente en un torneo grande fue Bodo Illgner, en la final de la Eurocopa 92: Dinamarca ganó esa final y el pase atrás legal quedó en la historia."
+    ],
+    "detalles_cinematograficos": [
+      "Packie Bonner con la pelota en las manos, mirando el reloj mientras Egipto espera",
+      "El arquero de Italia agarrando la pelota con la mano y el árbitro cobrando tiro libre indirecto a 15 yardas del arco",
+      "Illgner levantando el último pase atrás legal en la final de la Eurocopa 92",
+      "Un cartel de '2,2 goles por partido' que cae como un yunque sobre el torneo"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "El Mundial más aburrido de la historia, con un arquero como protagonista del partido por tenerla en la mano casi seis minutos. La ironía: los que mandaban en el fútbol necesitaron dos años para decir 'che, esto no se puede'. Pega contra la IFAB lenta y contra la táctica del miedo, no contra una persona real.",
+    "viabilidad_animacion": "Estilo 3: la marioneta de Bonner con la pelota pegada a las manos, un reloj en pantalla que corre con rebote por cada minuto que pasa (hasta 'casi 6'), un marcador '0-0' enorme. Gráfico 2D con un cartel '2,2 goles por partido' que cae. Una pizarra con las flechas del pase atrás y el arquero levantando la pelota; luego la misma pizarra con un cartel 'prohibido' rojo. Para Olímpicos: marioneta de arquero italiano levantando la pelota y el árbitro pitando tiro libre indirecto. Algo cambia cada 2,5-3 s.",
+    "fuentes": [
+      "https://www.goal.com/en/news/the-games-that-defined-modern-football-republic-of-ireland-0/10lty0rb3uf971ma3cdirzoova",
+      "https://www.irishtimes.com/sport/soccer/packie-bonner-still-keeping-abreast-of-the-game-s-changes-1.3500391",
+      "https://www.balls.ie/football/rule-changes-sport-360063",
+      "https://en.wikipedia.org/wiki/Back-pass_rule",
+      "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup",
+      "https://www.espn.com/soccer/english-premier-league/23/blog/post/3175840/premier-league-chaos-when-backpass-law-invented-in-1992"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "Irlanda empató 0-0 con Egipto en el Mundial de Italia 1990",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/soccer/packie-bonner-still-keeping-abreast-of-the-game-s-changes-1.3500391",
+          "https://www.balls.ie/football/rule-changes-sport-360063"
+        ]
+      },
+      {
+        "dato": "El arquero Packie Bonner tuvo la pelota en las manos hasta casi seis minutos en total durante ese partido (cifra discutida: Goal dice que es la suma de todo el partido, no seis minutos seguidos)",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/soccer/packie-bonner-still-keeping-abreast-of-the-game-s-changes-1.3500391",
+          "https://www.goal.com/en/news/the-games-that-defined-modern-football-republic-of-ireland-0/10lty0rb3uf971ma3cdirzoova"
+        ]
+      },
+      {
+        "dato": "Italia 90 tuvo un promedio de 2,2 goles por partido, el más bajo de la historia de los Mundiales (Wikipedia: 2,21; 115 goles en 52 partidos)",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup",
+          "https://www.goal.com/en/news/the-games-that-defined-modern-football-republic-of-ireland-0/10lty0rb3uf971ma3cdirzoova"
+        ]
+      },
+      {
+        "dato": "Irlanda hizo solo 2 goles en todo el Mundial 1990",
+        "fuentes": [
+          "https://www.goal.com/en/news/the-games-that-defined-modern-football-republic-of-ireland-0/10lty0rb3uf971ma3cdirzoova",
+          "https://www.balls.ie/football/rule-changes-sport-360063"
+        ]
+      },
+      {
+        "dato": "Antes del cambio, el arquero podía agarrar con la mano cualquier pase deliberado de un compañero",
+        "fuentes": [
+          "https://www.balls.ie/football/rule-changes-sport-360063",
+          "https://www.espn.com/soccer/english-premier-league/23/blog/post/3175840/premier-league-chaos-when-backpass-law-invented-in-1992"
+        ]
+      },
+      {
+        "dato": "La regla del pase atrás se adoptó en 1992 (IFAB y FIFA, mayo de 1992 según Wikipedia; 'verano de 1992' según balls.ie)",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Back-pass_rule",
+          "https://www.balls.ie/football/rule-changes-sport-360063"
+        ]
+      },
+      {
+        "dato": "Los primeros partidos con la regla fueron en los Juegos Olímpicos de Barcelona 1992",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Back-pass_rule",
+          "https://www.balls.ie/football/rule-changes-sport-360063"
+        ]
+      },
+      {
+        "dato": "En ese estreno olímpico, un arquero de Italia incumplió la regla y Estados Unidos marcó de tiro libre indirecto a 15 yardas del arco (ESPN nombra a Antonioli y a Joe-Max Moore)",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Back-pass_rule",
+          "https://www.espn.com/soccer/english-premier-league/23/blog/post/3175840/premier-league-chaos-when-backpass-law-invented-in-1992"
+        ]
+      },
+      {
+        "dato": "Bodo Illgner fue el último arquero en agarrar legalmente un pase atrás en un torneo grande: el pase de Stefan Reuter, en los últimos segundos de la final de la Eurocopa 92, que ganó Dinamarca",
+        "fuentes": [
+          "https://www.espn.com/soccer/english-premier-league/23/blog/post/3175840/premier-league-chaos-when-backpass-law-invented-in-1992",
+          "https://www.balls.ie/football/rule-changes-sport-360063"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "medio. (1) La cifra de 'casi 6 minutos' de Bonner está discutida: Irish Times y balls.ie la dan, Goal aclara que es el total del partido y que parte del mito; en el guion decir 'casi seis minutos en total', nunca 'seis minutos seguidos'. (2) Goal también dice que Egipto llevó el tiempo perdido más lejos que Irlanda, así que no presentar a Irlanda como la única culpable. (3) La regla ya estaba aprobada antes de la Eurocopa 92 (Goal), así que no decir que Dinamarca la provocó. (4) Para 'llegó a cuartos sin ganar en 90 minutos' solo hay una fuente (Goal) y NO está en el brief como dato. (5) La carta del técnico del Caen (Jeandupeux, diciembre de 1990) sale solo de Wikipedia: no se usa. (6) Fecha exacta de adopción varía (mayo vs verano de 1992): decir 'en 1992'."
+  }
+]

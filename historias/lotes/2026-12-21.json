@@ -1,0 +1,1211 @@
+[
+  {
+    "id": "CAND_001",
+    "pilar": "reglas_raras",
+    "titulo_interno": "West Ham jugó con jugadores de dueño oculto, no perdió puntos y bajó Sheffield United (Tevez 2007)",
+    "gancho_bruto": "West Ham rompió las reglas, no perdió ni un punto y el que bajó fue Sheffield United.",
+    "contexto_verificado": {
+      "anio": 2007,
+      "competencia_o_entidad": "Premier League 2006-07 (West Ham United, Sheffield United, Wigan)",
+      "protagonistas": [
+        "Carlos Tevez",
+        "Javier Mascherano",
+        "Kia Joorabchian (Media Sports Investment)",
+        "West Ham United",
+        "Sheffield United"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: West Ham juega la temporada 2006-07 con dos argentinos, Tevez y Mascherano, pero los derechos de los dos pertenecían en parte a un tercero, la empresa Media Sports Investment de Kia Joorabchian, algo que las reglas de la Premier League prohibían.",
+      "Giro 2: En abril de 2007 una comisión independiente le pone a West Ham la multa más grande de la historia del fútbol inglés hasta ese momento, 5,5 millones de libras. West Ham se declara culpable. Pero no le descuentan ni un punto, y Tevez sigue jugando.",
+      "Giro 3: Ultima fecha, West Ham pelea por no bajar y visita a Manchester United. Tevez hace el único gol, 1 a 0, y West Ham zafa por tres puntos.",
+      "Giro 4: Mientras tanto Sheffield United pierde con Wigan y baja por un solo gol de diferencia. Por lo tanto, se van a reclamar. Después de reclamos y un pleito, en marzo de 2009 West Ham les acuerda pagar unos 20 millones de libras en cinco años (monto reportado, no oficial).",
+      "Giro 5: La Premier League prohíbe después la propiedad de terceros sobre los jugadores."
+    ],
+    "detalles_cinematograficos": [
+      "La tabla del fondo con Sheffield United descendido por un solo gol de diferencia (-23 contra -22 de Wigan)",
+      "El cartel de multa de 5,5 millones de libras, la más grande del fútbol inglés hasta entonces",
+      "El gol de Tevez en Old Trafford (1 a 0) que deja a West Ham en Primera",
+      "Un pagaré de 4 millones de libras por año durante cinco temporadas"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "La Premier League y su multa récord que salió más barata que bajar de categoría; la comisión que castiga la trampa con plata y no con puntos; el reglamento que prohíbe lo que West Ham ya había hecho. Sin afirmar nada más allá de lo que West Ham admitió (se declaró culpable de romper la regla) y de la multa firme.",
+    "viabilidad_animacion": "Estilo 3: marioneta de Tevez con una etiqueta de dueño colgando que nadie ve. Gráfico con rebote para 5,5 M de libras, el gol 1-0 y -23 contra -22. Tabla de posiciones 2D donde dos equipos empatan en puntos y uno cae por una fila. Lo que cae y rebota: la multa, la bolsa de plata de 20 millones en cuotas.",
+    "fuentes": [
+      "https://www.irishtimes.com/sport/soccer/west-ham-handed-5-5m-fine-1.1300346",
+      "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-accept-fine-over-tevez-and-mascherano-deal-1620471603000",
+      "https://en.wikipedia.org/wiki/Carlos_Tevez",
+      "https://sports.yahoo.com/day-2007-west-ham-accept-050000430.html",
+      "https://www.irishtimes.com/sport/sheffield-left-seething-as-tevez-attains-goal-1.1205756",
+      "https://en.wikipedia.org/wiki/2006%E2%80%9307_Premier_League",
+      "https://premierleague.com/news/597665"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "Tevez y Mascherano estaban en parte en manos de Media Sports Investment, la empresa de Kia Joorabchian, y por eso rompían las reglas de propiedad de terceros de la Premier League.",
+        "fuentes": [
+          "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-accept-fine-over-tevez-and-mascherano-deal-1620471603000",
+          "https://en.wikipedia.org/wiki/Carlos_Tevez"
+        ]
+      },
+      {
+        "dato": "En abril de 2007 la comisión independiente de la Premier League multó a West Ham con un récord de 5,5 millones de libras, la mayor multa del fútbol inglés hasta ese momento.",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/soccer/west-ham-handed-5-5m-fine-1.1300346",
+          "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-accept-fine-over-tevez-and-mascherano-deal-1620471603000"
+        ]
+      },
+      {
+        "dato": "West Ham se declaró culpable y no recibió descuento de puntos.",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/soccer/west-ham-handed-5-5m-fine-1.1300346",
+          "https://sports.yahoo.com/day-2007-west-ham-accept-050000430.html"
+        ]
+      },
+      {
+        "dato": "En la última fecha de la Premier 2006-07 Tevez hizo el único gol del 1 a 0 de West Ham sobre Manchester United en Old Trafford, y West Ham se salvó.",
+        "fuentes": [
+          "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-accept-fine-over-tevez-and-mascherano-deal-1620471603000",
+          "https://en.wikipedia.org/wiki/Carlos_Tevez"
+        ]
+      },
+      {
+        "dato": "West Ham se salvó del descenso por tres puntos.",
+        "fuentes": [
+          "https://www.fourfourtwo.com/news/on-this-day-in-2007-west-ham-accept-fine-over-tevez-and-mascherano-deal-1620471603000",
+          "https://en.wikipedia.org/wiki/Carlos_Tevez"
+        ]
+      },
+      {
+        "dato": "Sheffield United descendió por un solo gol de diferencia (-23 contra -22 de Wigan) tras perder con Wigan en la última fecha.",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/sheffield-left-seething-as-tevez-attains-goal-1.1205756",
+          "https://en.wikipedia.org/wiki/2006%E2%80%9307_Premier_League"
+        ]
+      },
+      {
+        "dato": "En marzo de 2009 West Ham y Sheffield United llegaron a un acuerdo fuera de la corte: unos 20 millones de libras pagados en cinco años (monto reportado, no oficial).",
+        "fuentes": [
+          "https://sports.yahoo.com/day-2007-west-ham-accept-050000430.html",
+          "https://en.wikipedia.org/wiki/Carlos_Tevez"
+        ]
+      },
+      {
+        "dato": "La Premier League prohibió la propiedad de terceros de jugadores después del caso (el año exacto varía según la fuente: 2007 o 2008).",
+        "fuentes": [
+          "https://premierleague.com/news/597665",
+          "https://en.wikipedia.org/wiki/Third-party_ownership_in_football"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "medio. Lo más flojo: el monto del acuerdo con Sheffield United (unos 20 millones de libras, reportado, no oficial; Wikipedia da el 17 de marzo y FourFourTwo el 16). El motivo por el que no se descontaron puntos varía según la fuente (Irish Times: la pelea por el descenso; FourFourTwo y Yahoo: la declaración de culpabilidad y el cambio de dueños de West Ham): el guion no debe afirmar el motivo. El año de la prohibición de la Premier es 2007 o 2008 según la fuente: decir solo 'después'. Un artículo de FourFourTwo (2022) dice que Sheffield perdió 1-0 con Wigan y es erróneo (fue 1-2): no usarlo. Nunca afirmar que West Ham ocultó nada más allá de lo que admitió: la multa y la declaración de culpabilidad son los hechos firmes."
+  },
+  {
+    "id": "CAND_002",
+    "pilar": "reglas_raras",
+    "titulo_interno": "El club sueco que le encontró un agujero al offside e hizo cambiar la regla (Torns IF)",
+    "gancho_bruto": "Un club sueco chiquito encontró un agujero en el offside y la IFAB tuvo que cambiar la regla.",
+    "contexto_verificado": {
+      "anio": 2025,
+      "competencia_o_entidad": "IFAB, Ley 11 (Fuera de juego), 2025/26",
+      "protagonistas": [
+        "Torns IF (Stångby, Suecia)",
+        "David Elleray (director técnico de la IFAB)"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: En 2023 el club sueco Torns IF muestra en video una jugada: un jugador apoya la pelota sobre su pie y la mantiene ahí mientras un compañero se escapa detrás de la defensa. Como el fuera de juego se medía en el primer toque de la jugada, el compañero no estaba adelantado.",
+      "Giro 2: Le escriben a la IFAB, el organismo que escribe las reglas del fútbol mundial. La IFAB lo toma entre divertido e interesante, pero no hace nada.",
+      "Giro 3: El club insiste durante casi dos años con mails. Por lo tanto, la IFAB aclara la Ley 11 para la temporada 2025/26.",
+      "Giro 4: Pero el cambio solo vale cuando el arquero saca con la mano: ahí el fuera de juego se mide en el último toque y no en el primero. Elleray, el director técnico de la IFAB, les agradece su 'gentil insistencia'. El club dice que cambió las reglas del fútbol."
+    ],
+    "detalles_cinematograficos": [
+      "La pelota apoyada en el empeine de un jugador mientras otro corre solo hacia el arco",
+      "La línea del offside con un 'primer toque' marcado y un último toque que no cuenta",
+      "El mail de la IFAB con el agradecimiento al club",
+      "El libro de reglas con una nota al pie que se reescribe"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "La IFAB y su comité de sabios que tardó casi dos años en 'aclarar' lo que un club de tercera de un pueblo sueco entendió en una tarde; el reglamento con un agujero de un metro de ancho; los que defienden 'el espíritu de la regla' cuando alguien usa la letra.",
+    "viabilidad_animacion": "Estilo 3: marioneta con la pelota sobre el empeine y otra que arranca a correr, gráfico 2D del offside con línea que rebota, un mail que cae del cielo, un libro de reglas con una nota al pie que se tacha y se reescribe. Algo cambia cada 2,5 a 3 segundos: la línea, la pelota, el mail, el libro.",
+    "fuentes": [
+      "https://www.insideworldsoccer.com/2025/06/torns-if-torn-pass-offside-law-change.html?m=1",
+      "https://www.goal.com/en/lists/offside-rule-undergoes-slight-change-swedish-third-tier-long-campaign-convince-ifab-review-loophole-law/blt1320065a20bfa8a1",
+      "https://www.sportbible.com/football/football-news/offside-rule-football-ifab-sweden-torns-if-963401-20250613",
+      "https://www.sportbible.com/football/football-news/swedish-club-contact-ifab-offside-law-loophole-813219-20230906",
+      "https://www.theifab.com/law-changes/2025-26/"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "Torns IF, un club de Stångby (Suecia), mostró en 2023 una jugada con la pelota apoyada en el pie de un jugador mientras un compañero se escapa, argumentando que el fuera de juego se mide en el primer toque.",
+        "fuentes": [
+          "https://www.sportbible.com/football/football-news/offside-rule-football-ifab-sweden-torns-if-963401-20250613",
+          "https://www.insideworldsoccer.com/2025/06/torns-if-torn-pass-offside-law-change.html?m=1"
+        ]
+      },
+      {
+        "dato": "La IFAB consideró la idea 'amusing' (divertida) y aceptó mirar la redacción de la Ley 11.",
+        "fuentes": [
+          "https://www.goal.com/en/lists/offside-rule-undergoes-slight-change-swedish-third-tier-long-campaign-convince-ifab-review-loophole-law/blt1320065a20bfa8a1",
+          "https://www.sportbible.com/football/football-news/swedish-club-contact-ifab-offside-law-loophole-813219-20230906"
+        ]
+      },
+      {
+        "dato": "El club insistió durante casi dos años antes de que la IFAB aclarara la regla.",
+        "fuentes": [
+          "https://www.goal.com/en/lists/offside-rule-undergoes-slight-change-swedish-third-tier-long-campaign-convince-ifab-review-loophole-law/blt1320065a20bfa8a1",
+          "https://www.insideworldsoccer.com/2025/06/torns-if-torn-pass-offside-law-change.html?m=1"
+        ]
+      },
+      {
+        "dato": "Ley 11, temporada 2025/26: se usa el primer punto de contacto, salvo cuando el arquero lanza la pelota con la mano, en cuyo caso se usa el último punto de contacto (texto de la IFAB: 'however, when the ball is thrown by the goalkeeper, the last point of contact should be used').",
+        "fuentes": [
+          "https://www.theifab.com/law-changes/2025-26/",
+          "https://www.sportbible.com/football/football-news/offside-rule-football-ifab-sweden-torns-if-963401-20250613"
+        ]
+      },
+      {
+        "dato": "David Elleray, director técnico de la IFAB, le agradeció al club su ayuda con la aclaración.",
+        "fuentes": [
+          "https://www.goal.com/en/lists/offside-rule-undergoes-slight-change-swedish-third-tier-long-campaign-convince-ifab-review-loophole-law/blt1320065a20bfa8a1",
+          "https://www.sportbible.com/football/football-news/offside-rule-football-ifab-sweden-torns-if-963401-20250613"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "medio. Lo más flojo: la causalidad. Que la IFAB cambió la regla 'por' Torns IF lo cuentan los medios y lo reclama el propio club; la página de la IFAB (theifab.com/law-changes/2025-26) trae el texto del cambio pero no menciona al club. El alcance del cambio es discutido: la IFAB lo limita al saque con la mano del arquero, y un medio (Inside World Soccer) dice que la jugada con el pie sigue sin cerrarse, mientras que Goal dice que 'removió el agujero': el guion no debe afirmar que el truco quedó prohibido ni que sigue funcionando. La categoría del club figura como tercera (Goal, SportBible) pero Inside World Soccer dice cuarta: no decir la división. No usar la cita 'We did it. Torns IF changed the rules of football' ni 'gentle persistence' (una sola fuente abierta); si va, decir 'agradeció' sin comillas. La fecha exacta del anuncio no está verificada: los medios lo reportan en junio de 2025 pero la IFAB vota sus cambios antes y rigen desde la temporada 2025/26; decir solo 2025/26."
+  },
+  {
+    "id": "CAND_003",
+    "pilar": "futbol_bizarro",
+    "titulo_interno": "Mundial 1982: el príncipe de Kuwait baja a la cancha y le anulan un gol a Francia",
+    "gancho_bruto": "En pleno Mundial, Francia hizo un gol limpio, y un príncipe bajó de la tribuna a la cancha hasta que el árbitro se lo anuló.",
+    "contexto_verificado": {
+      "anio": 1982,
+      "competencia_o_entidad": "Mundial de España 1982, fase de grupos, Francia–Kuwait, Valladolid",
+      "protagonistas": [
+        "Príncipe Fahid Al-Sabah (Kuwait)",
+        "Myroslav Stupar (árbitro soviético)",
+        "Alain Giresse"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: Francia gana 3 a 1 y, desde la tribuna, suena un silbato que no es del árbitro; los defensores de Kuwait se frenan en seco creyendo que cortaron el juego.",
+      "Giro 2: Pero Francia no frena: Giresse mete el gol igual, porque el árbitro jamás había silbado.",
+      "Giro 3: Por lo tanto, el príncipe Fahid primero les hace señas a sus jugadores para que se vayan de la cancha, y después baja él mismo y se mete a discutirle al árbitro, con los jugadores de Kuwait alrededor.",
+      "Giro 4: El árbitro, rodeado, consulta y anula el gol que ya había dado. Francia igual hace el cuarto en el minuto 89 y gana 4 a 1; a Stupar no lo vuelven a poner en un Mundial y FIFA multa al príncipe."
+    ],
+    "detalles_cinematograficos": [
+      "Un silbato que suena desde la tribuna y los defensores de Kuwait que se clavan quietos",
+      "El príncipe bajando de la tribuna y entrando a la cancha mientras el juego sigue",
+      "El árbitro rodeado de jugadores kuwaitíes anulando el gol que ya había cobrado",
+      "El marcador 3 a 1 que no se mueve aunque la pelota entró"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "El dirigente que cree que la cancha es su living y que un gol se anula bajando a protestar; el árbitro que se achica ante un príncipe; el defensor que se frena por un silbato de la popular.",
+    "viabilidad_animacion": "Marionetas con túnica y pañuelo en la tribuna, silbato con onda sonora que baja a la cancha, defensores congelados con el brazo arriba, gráfico con rebote 3-1 y 4-1, príncipe que baja escalón por escalón, árbitro rodeado en pizarra, cartelito de multa al final. Todo cabe en 2D por capas, sin imágenes de TV.",
+    "fuentes": [
+      "https://www.si.com/soccer/2018/04/22/world-cup-countdown-9-weeks-go-prince-fahids-stunning-intervention-kuwait-against-france",
+      "https://www.rte.ie/sport/soccer/2010/0528/265816-controv9",
+      "https://amp.foxsports.com/stories/soccer/world-cups-101-most-memorable-moments-kuwaits-princely-protest",
+      "https://en.wikipedia.org/wiki/Fahad_Al-Ahmed_Al-Jaber_Al-Sabah",
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_Group_4"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "Francia–Kuwait se jugó el 21 de junio de 1982 en Valladolid, con el árbitro soviético Myroslav Stupar.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_Group_4",
+          "https://www.si.com/soccer/2018/04/22/world-cup-countdown-9-weeks-go-prince-fahids-stunning-intervention-kuwait-against-france"
+        ]
+      },
+      {
+        "dato": "Francia ganaba 3 a 1 cuando ocurrió el incidente.",
+        "fuentes": [
+          "https://www.si.com/soccer/2018/04/22/world-cup-countdown-9-weeks-go-prince-fahids-stunning-intervention-kuwait-against-france",
+          "https://www.rte.ie/sport/soccer/2010/0528/265816-controv9"
+        ]
+      },
+      {
+        "dato": "El silbato lo hizo sonar alguien del público, no el árbitro, y los jugadores de Kuwait dejaron de jugar creyendo que habían cortado.",
+        "fuentes": [
+          "https://www.rte.ie/sport/soccer/2010/0528/265816-controv9",
+          "https://amp.foxsports.com/stories/soccer/world-cups-101-most-memorable-moments-kuwaits-princely-protest"
+        ]
+      },
+      {
+        "dato": "El príncipe Fahid bajó de la tribuna a la cancha y le pidió al árbitro que revirtiera su decisión.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Fahad_Al-Ahmed_Al-Jaber_Al-Sabah",
+          "https://amp.foxsports.com/stories/soccer/world-cups-101-most-memorable-moments-kuwaits-princely-protest"
+        ]
+      },
+      {
+        "dato": "El árbitro anuló el gol de Giresse (que ya había cobrado) tras la intervención del príncipe.",
+        "fuentes": [
+          "https://www.si.com/soccer/2018/04/22/world-cup-countdown-9-weeks-go-prince-fahids-stunning-intervention-kuwait-against-france",
+          "https://www.rte.ie/sport/soccer/2010/0528/265816-controv9"
+        ]
+      },
+      {
+        "dato": "Francia hizo el cuarto gol (Bossis) en el minuto 89 y ganó 4 a 1.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_Group_4",
+          "https://www.rte.ie/sport/soccer/2010/0528/265816-controv9"
+        ]
+      },
+      {
+        "dato": "FIFA multó al príncipe y Stupar no volvió a arbitrar un partido de Mundial.",
+        "fuentes": [
+          "https://amp.foxsports.com/stories/soccer/world-cups-101-most-memorable-moments-kuwaits-princely-protest",
+          "https://www.si.com/soccer/2018/04/22/world-cup-countdown-9-weeks-go-prince-fahids-stunning-intervention-kuwait-against-france"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "bajo. Dato más flojo: el monto de la multa (SI dice 8.000 libras, otras fuentes hablan de otra cifra; no se usa el monto). Las fuentes se contradicen en el minuto y el marcador exacto en que ocurrió el incidente (SI y RTE: 3-1; Fox: 4-1 con diez minutos por jugar), por eso el brief solo afirma 3-1 y el 4-1 final de la planilla de Wikipedia. Es una historia conocida entre los fanáticos de curiosidades mundialistas, aunque no está en el historial."
+  },
+  {
+    "id": "CAND_004",
+    "pilar": "futbol_bizarro",
+    "titulo_interno": "La selección de Togo que jugó contra Bahrain sin ser Togo",
+    "gancho_bruto": "En 2010 Bahrain le ganó 3 a 0 a la selección de Togo, y Togo dijo que ese equipo no era Togo.",
+    "contexto_verificado": {
+      "anio": 2010,
+      "competencia_o_entidad": "Amistoso Bahrain–'Togo' en el Estadio Nacional de Riffa, 7 de septiembre de 2010",
+      "protagonistas": [
+        "Federación Togolesa de Fútbol",
+        "Federación de Bahrain",
+        "Tchanilé Bana (ex asistente técnico)",
+        "Josef Hickersberger (DT de Bahrain)"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: Bahrain organiza un amistoso con la selección de Togo y lo ganan 3 a 0 el 7 de septiembre de 2010; hasta ahí un amistoso más.",
+      "Giro 2: Pero la Federación de Togo sale a decir que ese equipo era completamente falso: el verdadero Togo había perdido 2 a 1 contra Botswana tres días antes, y su ministro de Deportes ni sabía que existía el partido.",
+      "Giro 3: Por lo tanto, Bahrain descubre que el partido se lo vendió un agente falso, sin licencia, y la federación de Togo y su ministro de Deportes dicen que ni sabían que existía.",
+      "Giro 4: El DT de Bahrain ya había dicho que los rivales no tenían estado físico para 90 minutos; al final Togo suspende por tres años a Tchanilé Bana, el ex asistente que según la federación armó todo."
+    ],
+    "detalles_cinematograficos": [
+      "Un equipo que se viste con la camiseta de Togo y que nadie en Togo conoce",
+      "Un agente sin licencia que 'vende' el amistoso",
+      "El DT de Bahrain mirando a rivales que no aguantan los 90 minutos",
+      "El verdadero Togo perdiendo en Gaborone tres días antes, mientras los impostores juegan en Riffa"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "Los organizadores del fraude y la federación que perdió el control de su propia selección; el amistoso que Bahrain ganó 3 a 0 contra, literalmente, nadie; el DT que se queja de que los rivales no aguantaban 90 minutos. No se acusa a nadie en particular de un delito (la federación de Togo señaló al ex asistente; ningún fallo penal en las fuentes leídas).",
+    "viabilidad_animacion": "Dos pizarras en paralelo: Gaborone con el Togo de verdad y Riffa con los impostores; camisetas de Togo que no les calzan, una carta con firma que se borra, cartel de suspensión de 3 años. Todo 2D por capas.",
+    "fuentes": [
+      "https://www.foxsports.com/stories/soccer/togo-says-fake-team-is-mafia-owned",
+      "https://globalvoices.org/2010/09/16/togo-the-most-hilarious-sports-joke-of-the-year/",
+      "https://skysports.com/football/news/11988/6377020/togo-official-team-was-fake",
+      "https://www.arabnews.com/node/355631",
+      "https://en.wikipedia.org/wiki/Bana_Tchanil%C3%A9",
+      "https://www.national-football-teams.com/matches/report/3416/Botswana_Togo.html"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "El 7 de septiembre de 2010 Bahrain le ganó 3 a 0 a un equipo que se presentó como la selección de Togo.",
+        "fuentes": [
+          "https://www.foxsports.com/stories/soccer/togo-says-fake-team-is-mafia-owned",
+          "https://www.arabnews.com/node/355631"
+        ]
+      },
+      {
+        "dato": "El presidente de la federación de Togo, Seiyi Memene, dijo que el equipo era completamente falso y que la federación no conocía a los jugadores ni había mandado equipo a Bahrain.",
+        "fuentes": [
+          "https://skysports.com/football/news/11988/6377020/togo-official-team-was-fake",
+          "https://www.foxsports.com/stories/soccer/togo-says-fake-team-is-mafia-owned"
+        ]
+      },
+      {
+        "dato": "Tres días antes, el verdadero Togo había perdido 2 a 1 con Botswana en un partido de clasificación a la Copa Africana de Naciones (4 de septiembre de 2010).",
+        "fuentes": [
+          "https://www.foxsports.com/stories/soccer/togo-says-fake-team-is-mafia-owned",
+          "https://www.national-football-teams.com/matches/report/3416/Botswana_Togo.html"
+        ]
+      },
+      {
+        "dato": "El ministro de Deportes, Christophe Tchao, dijo que su ministerio no había autorizado el partido y que ni se había enterado de que existía.",
+        "fuentes": [
+          "https://www.foxsports.com/stories/soccer/togo-says-fake-team-is-mafia-owned",
+          "https://en.wikipedia.org/wiki/Bana_Tchanil%C3%A9"
+        ]
+      },
+      {
+        "dato": "Un integrante de la federación de Bahrain dijo que el partido se lo 'vendió' un agente falso, sin licencia.",
+        "fuentes": [
+          "https://skysports.com/football/news/11988/6377020/togo-official-team-was-fake",
+          "https://globalvoices.org/2010/09/16/togo-the-most-hilarious-sports-joke-of-the-year/"
+        ]
+      },
+      {
+        "dato": "El DT de Bahrain, Josef Hickersberger, dijo que los jugadores de 'Togo' no tenían estado físico para jugar 90 minutos.",
+        "fuentes": [
+          "https://www.foxsports.com/stories/soccer/togo-says-fake-team-is-mafia-owned",
+          "https://globalvoices.org/2010/09/16/togo-the-most-hilarious-sports-joke-of-the-year/"
+        ]
+      },
+      {
+        "dato": "La federación de Togo suspendió por tres años a Tchanilé Bana, ex asistente técnico, a quien acusó de planear y supervisar el partido; ya tenía otra suspensión de dos años de julio por un partido no autorizado.",
+        "fuentes": [
+          "https://www.arabnews.com/node/355631",
+          "https://en.wikipedia.org/wiki/Bana_Tchanil%C3%A9"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "medio. Dato más flojo: que el agente era 'falso, sin licencia' es lo que dijo un miembro de la federación de Bahrain (Sky Sports y Global Voices lo reportan, pero ambos citan la misma versión): va en el guion como 'según Bahrain'. La responsabilidad de Tchanilé Bana es lo que afirma la federación de Togo, no un fallo judicial: va como 'según la federación'. Quedan afuera por una sola fuente: la firma falsificada de un ex secretario general, la lista de 18 jugadores distinta y cualquier mención a Wilson Perumal (lo vinculan algunas notas, él lo negó)."
+  },
+  {
+    "id": "CAND_005",
+    "pilar": "polemicas_reglamentarias",
+    "titulo_interno": "El gol de la pelota de playa: Sunderland 1-0 Liverpool (2009)",
+    "gancho_bruto": "En 2009 Liverpool perdió 1 a 0 por un gol que rebotó en una pelota de playa roja que le tiró un hincha de Liverpool.",
+    "contexto_verificado": {
+      "anio": 2009,
+      "competencia_o_entidad": "Premier League 2009/10, Sunderland vs Liverpool, Stadium of Light",
+      "protagonistas": [
+        "Darren Bent",
+        "Mike Jones (árbitro)",
+        "Steve Bruce",
+        "Rafa Benítez"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: Minuto 5. Darren Bent patea al arco y el tiro pega en una pelota de playa roja que había tirado a la cancha un hincha de Liverpool, y la jugada termina en gol.",
+      "Giro 2: Pero nadie lo ve. El árbitro Mike Jones convalida el gol, y ni los asistentes ni el cuarto árbitro frenan el partido.",
+      "Giro 3: Por lo tanto, el gol era ilegal: según la regla, un objeto ajeno que interfiere obliga a parar y reanudar con pelota a tierra. Y Steve Bruce, el técnico de Sunderland, admitió que ni él sabía esa regla.",
+      "Giro 4: Pero la Premier no pide repetir el partido. El único que paga es el árbitro: lo sacan del fin de semana siguiente y lo mandan a dirigir en la segunda división. La pelota termina en el museo del fútbol de Manchester."
+    ],
+    "detalles_cinematograficos": [
+      "Una pelota de playa roja con escudos de Liverpool que rueda adentro del área mientras patea Bent",
+      "El técnico Bruce que 'no sabía' la regla que le dio el gol",
+      "La pelota de playa en una vitrina del museo del fútbol de Manchester"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "El árbitro y toda la terna que no vieron una pelota roja de playa en el medio de un área, y el técnico rival que no conocía la regla que le dio el gol. El reglamento que premia al que no lo sabe. Sin víctimas reales; el hincha que la tiró era de Liverpool (no apuntar a una persona concreta).",
+    "viabilidad_animacion": "Estilo 3: vista lateral del área, marioneta de Bent que patea, la pelota roja que entra en cuadro y desvía el tiro con rebote y un efecto de sonido. Gráfico con rebote para '5'' y '1-0'. Pizarra con la regla: 'objeto ajeno = pelota a tierra'. Final con la pelota en una vitrina de museo con cartelito.",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Sunderland_A.F.C._1%E2%80%930_Liverpool_F.C._(2009)",
+      "https://www.sportsmole.co.uk/football/liverpool/on-this-day/news/otd-liverpool-deflated-by-freak-beach-ball-goal_251774.html",
+      "https://www.irishtimes.com/sport/soccer/premier-league-rule-out-liverpool-replay-1.1229608",
+      "https://lfchistory.net/articles/2909",
+      "https://www.foxsports.com/stories/soccer/beach-ball-blunder-ref-gets-second-tier-game",
+      "https://www.theifab.com/laws/latest/the-referee/"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "El partido fue el 17 de octubre de 2009 en el Stadium of Light: Sunderland 1, Liverpool 0.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Sunderland_A.F.C._1%E2%80%930_Liverpool_F.C._(2009)",
+          "https://www.sportsmole.co.uk/football/liverpool/on-this-day/news/otd-liverpool-deflated-by-freak-beach-ball-goal_251774.html"
+        ]
+      },
+      {
+        "dato": "Darren Bent marcó el único gol a los 5 minutos.",
+        "fuentes": [
+          "https://www.sportsmole.co.uk/football/liverpool/on-this-day/news/otd-liverpool-deflated-by-freak-beach-ball-goal_251774.html",
+          "https://www.foxsports.com/stories/soccer/beach-ball-blunder-ref-gets-second-tier-game"
+        ]
+      },
+      {
+        "dato": "El tiro de Bent se desvió en una pelota de playa roja que un hincha de Liverpool había tirado a la cancha.",
+        "fuentes": [
+          "https://www.foxsports.com/stories/soccer/beach-ball-blunder-ref-gets-second-tier-game",
+          "https://lfchistory.net/articles/2909"
+        ]
+      },
+      {
+        "dato": "La pelota de playa tenía escudos de Liverpool por todos lados (según Steve Bruce).",
+        "fuentes": [
+          "https://www.skysports.com/football/news/11095/11836885/liverpool-beaten-by-beach-ball-goal-darren-bent-explains-bizarre-sunderland-strike-10-years-on",
+          "https://en.wikipedia.org/wiki/Sunderland_A.F.C._1%E2%80%930_Liverpool_F.C._(2009)"
+        ]
+      },
+      {
+        "dato": "El árbitro Mike Jones convalidó el gol.",
+        "fuentes": [
+          "https://lfchistory.net/articles/2909",
+          "https://www.foxsports.com/stories/soccer/beach-ball-blunder-ref-gets-second-tier-game"
+        ]
+      },
+      {
+        "dato": "Ni el árbitro, ni el asistente ni el cuarto árbitro vieron el incidente.",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/soccer/premier-league-rule-out-liverpool-replay-1.1229608",
+          "https://www.skysports.com/football/news/11095/11836885/liverpool-beaten-by-beach-ball-goal-darren-bent-explains-bizarre-sunderland-strike-10-years-on"
+        ]
+      },
+      {
+        "dato": "Según la regla, el gol debió anularse y reanudarse con pelota a tierra, por tratarse de un agente externo (la Ley 5, la del árbitro).",
+        "fuentes": [
+          "https://lfchistory.net/articles/2909",
+          "https://www.irishtimes.com/sport/soccer/premier-league-rule-out-liverpool-replay-1.1229608"
+        ]
+      },
+      {
+        "dato": "El texto actual de la IFAB manda al árbitro a parar el juego y reanudar con pelota a tierra si un objeto extra interfiere con el juego (si no interfiere, puede dejar seguir).",
+        "fuentes": [
+          "https://www.theifab.com/laws/latest/the-referee/",
+          "https://www.irishexaminer.com/sport/soccer/arid-30430655.html"
+        ]
+      },
+      {
+        "dato": "Steve Bruce, técnico de Sunderland, no conocía la regla (dijo 'I didn't know'; se enteró después del partido).",
+        "fuentes": [
+          "https://lfchistory.net/articles/2909",
+          "https://en.wikipedia.org/wiki/Sunderland_A.F.C._1%E2%80%930_Liverpool_F.C._(2009)"
+        ]
+      },
+      {
+        "dato": "La Premier League descartó repetir el partido.",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/soccer/premier-league-rule-out-liverpool-replay-1.1229608",
+          "https://lfchistory.net/articles/2909"
+        ]
+      },
+      {
+        "dato": "Mike Jones no dirigió en la Premier el fin de semana siguiente y fue bajado a un partido de la segunda división (Championship).",
+        "fuentes": [
+          "https://www.foxsports.com/stories/soccer/beach-ball-blunder-ref-gets-second-tier-game",
+          "https://www.skysports.com/football/news/11095/11836885/liverpool-beaten-by-beach-ball-goal-darren-bent-explains-bizarre-sunderland-strike-10-years-on"
+        ]
+      },
+      {
+        "dato": "La pelota de playa está hoy en el National Football Museum de Manchester.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Sunderland_A.F.C._1%E2%80%930_Liverpool_F.C._(2009)",
+          "https://www.skysports.com/football/news/11095/11836885/liverpool-beaten-by-beach-ball-goal-darren-bent-explains-bizarre-sunderland-strike-10-years-on"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "bajo. Dudas menores que NO van en el guion: el castigo de Jones se cuenta distinto (sacado de la Premier el finde siguiente vs 'bajado a la Championship'; ambos coinciden en que no dirigió en Premier y fue a segunda); qué ley numera el hecho varía entre medios (lfchistory e Irish Times dicen Ley 5, Wikipedia y Sky no dan número). El motivo por el que la Premier no repitió no figura en las fuentes: no afirmarlo. La persona que tiró la pelota era un menor: no nombrarlo."
+  },
+  {
+    "id": "CAND_006",
+    "pilar": "polemicas_reglamentarias",
+    "titulo_interno": "El gol fantasma de Helmer: el tribunal que repitió un partido (Bayern–Nürnberg, 1994)",
+    "gancho_bruto": "En 1994 un gol que nunca entró le dio la victoria al Bayern, pero un tribunal mandó a repetir el partido y un club descendió por diferencia de gol.",
+    "contexto_verificado": {
+      "anio": 1994,
+      "competencia_o_entidad": "Bundesliga 1993/94, Bayern Múnich vs 1. FC Nürnberg, Olympiastadion",
+      "protagonistas": [
+        "Thomas Helmer",
+        "Hans-Joachim Osmers (árbitro)",
+        "Jörg Jablonski (juez de línea)"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: El 23 de abril de 1994, Thomas Helmer remata y la pelota no entra. Pero el juez de línea levanta la bandera y el árbitro Osmers da el gol: Bayern gana 2 a 1.",
+      "Giro 2: Nürnberg protesta. Se esperaba que no prospere, porque la decisión del árbitro sobre si hubo gol es definitiva por reglamento.",
+      "Giro 3: Pero el tribunal deportivo de la federación alemana (DFB) encuentra la vuelta: dice que árbitro y línea no habían visto la misma jugada, arma una falta del árbitro y ordena repetir el partido.",
+      "Giro 4: Se repite el 3 de mayo y Bayern gana 5 a 0, sale campeón y Nürnberg desciende por diferencia de gol. La FIFA, que defiende que lo que decide el árbitro no se toca, le pega un tirón de orejas a la federación alemana."
+    ],
+    "detalles_cinematograficos": [
+      "El juez de línea levantando la bandera mientras la pelota rueda por afuera",
+      "Un tribunal deliberando si un gol existió o no",
+      "El mismo estadio, el mismo partido diez días después: de 2-1 a 5-0"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "Un tribunal que, para respetar la regla de que el árbitro no se equivoca, tuvo que 'armar' una infracción del árbitro. La burocracia que arregla un gol que no existió con un partido que sí existió. La FIFA ofendida porque se corrigió un error. Sin apuntar al árbitro ni al línea (recibieron amenazas: no hacer chistes sobre eso).",
+    "viabilidad_animacion": "Estilo 3: vista lateral del arco, Helmer de taco, la pelota rueda por afuera del palo, línea que levanta la bandera. Pizarra 2D con dos flechas (árbitro y línea mirando jugadas distintas). Gráfico con rebote para 2-1 y 5-0. Una sala de tribunal con un reloj girando. Cartel 'descendido' al final.",
+    "fuentes": [
+      "https://web.de/magazine/sport/fussball/bundesliga/30-jahre-helmer-tor-fehler-moeglich-33669106",
+      "https://www.feverpitch.de/30-jahre-phantom-tor/",
+      "https://www.wissen.de/artikel/was-war-das-so-genannte-phantomtor-in-der-fussball-bundesliga",
+      "https://datencenter.dfb.de/en/data-center/bundesliga/1993-1994/32/bayern-munich-1-fc-nuremberg-179072",
+      "https://www.theifab.com/laws/latest/the-referee/"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "El partido fue el 23 de abril de 1994 en el Olympiastadion de Múnich: Bayern ganó 2 a 1 al Nürnberg.",
+        "fuentes": [
+          "https://web.de/magazine/sport/fussball/bundesliga/30-jahre-helmer-tor-fehler-moeglich-33669106",
+          "https://www.feverpitch.de/30-jahre-phantom-tor/"
+        ]
+      },
+      {
+        "dato": "El remate de Thomas Helmer no entró (salió) y aun así el árbitro Osmers dio gol.",
+        "fuentes": [
+          "https://www.wissen.de/artikel/was-war-das-so-genannte-phantomtor-in-der-fussball-bundesliga",
+          "https://web.de/magazine/sport/fussball/bundesliga/30-jahre-helmer-tor-fehler-moeglich-33669106"
+        ]
+      },
+      {
+        "dato": "Osmers dio el gol porque el juez de línea Jörg Jablonski levantó la bandera.",
+        "fuentes": [
+          "https://web.de/magazine/sport/fussball/bundesliga/30-jahre-helmer-tor-fehler-moeglich-33669106",
+          "https://www.feverpitch.de/30-jahre-phantom-tor/"
+        ]
+      },
+      {
+        "dato": "Nürnberg presentó una protesta formal, aunque se esperaba que fracasara porque las decisiones de hecho del árbitro (incluido si hubo gol) son definitivas.",
+        "fuentes": [
+          "https://web.de/magazine/sport/fussball/bundesliga/30-jahre-helmer-tor-fehler-moeglich-33669106",
+          "https://www.theifab.com/laws/latest/the-referee/"
+        ]
+      },
+      {
+        "dato": "El tribunal deportivo del DFB ordenó repetir el partido, argumentando que árbitro y juez de línea no habían juzgado la misma jugada de Helmer.",
+        "fuentes": [
+          "https://web.de/magazine/sport/fussball/bundesliga/30-jahre-helmer-tor-fehler-moeglich-33669106",
+          "https://www.feverpitch.de/30-jahre-phantom-tor/"
+        ]
+      },
+      {
+        "dato": "El partido repetido fue el martes 3 de mayo de 1994 en el Olympiastadion y Bayern ganó 5 a 0.",
+        "fuentes": [
+          "https://datencenter.dfb.de/en/data-center/bundesliga/1993-1994/32/bayern-munich-1-fc-nuremberg-179072",
+          "https://www.feverpitch.de/30-jahre-phantom-tor/"
+        ]
+      },
+      {
+        "dato": "Bayern salió campeón esa temporada y Nürnberg descendió por diferencia de gol.",
+        "fuentes": [
+          "https://www.feverpitch.de/30-jahre-phantom-tor/",
+          "https://www.wissen.de/artikel/was-war-das-so-genannte-phantomtor-in-der-fussball-bundesliga"
+        ]
+      },
+      {
+        "dato": "La FIFA se opuso al fallo y reprendió a la federación alemana.",
+        "fuentes": [
+          "https://web.de/magazine/sport/fussball/bundesliga/30-jahre-helmer-tor-fehler-moeglich-33669106",
+          "https://www.feverpitch.de/30-jahre-phantom-tor/"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "medio. Contradicciones entre fuentes que NO van en el guion: el minuto del gol (23 según feverpitch, 26 según web.de), el nombre de pila del árbitro (Hans-Joachim vs Hans-Jürgen; usar solo 'Osmers'), cómo se movió la pelota (rebote en el pie de Helmer vs en el arquero Köpke) y el matiz del argumento del tribunal (feverpitch: dos remates distintos; web.de: no coincidieron en el momento; la fórmula neutra 'no habían visto la misma jugada' cubre ambos). Los 311 minutos de audiencia tienen una sola fuente: sacados del brief. No afirmar que la repetición 5-0 causó el descenso: solo que Nürnberg bajó por diferencia de gol. El texto exacto del fallo no se pudo abrir."
+  },
+  {
+    "id": "CAND_007",
+    "pilar": "datos_contraintuitivos",
+    "titulo_interno": "Middlesbrough 1996/97: se bajó de un partido, le sacaron 3 puntos y descendió por 2",
+    "gancho_bruto": "En 1996 el Middlesbrough se negó a jugar un partido porque tenía 23 jugadores afuera, le sacaron 3 puntos y bajó a segunda por dos.",
+    "contexto_verificado": {
+      "anio": 1996,
+      "competencia_o_entidad": "Premier League 1996/97 (Inglaterra)",
+      "protagonistas": [
+        "Middlesbrough",
+        "Bryan Robson (técnico)",
+        "Keith Lamb (gerente general)",
+        "Blackburn Rovers",
+        "Coventry City"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: El 21 de diciembre de 1996 el Middlesbrough suspende a último momento su partido en Blackburn: dice que tiene 23 jugadores afuera por lesión o enfermedad.",
+      "Giro 2: Pero la Premier League no lo había autorizado y las reglas obligan a cumplir los partidos: un tribunal le saca 3 puntos y le cobra una multa de 50.000 libras.",
+      "Giro 3: Apelan y la apelación ante la FA se rechaza en marzo de 1997: los 3 puntos no vuelven.",
+      "Giro 4: En la última fecha empatan 1 a 1 en Leeds y terminan descendidos a solo 2 puntos de la salvación, con 3 puntos descontados: el castigo por no jugar un partido fue lo que los mandó a segunda.",
+      "Giro 5: Para colmo, esa misma temporada pierden las dos finales de copa: la Copa de la Liga con Leicester (en el desempate) y la FA Cup con Chelsea."
+    ],
+    "detalles_cinematograficos": [
+      "El gerente general anunciando en la conferencia del viernes que el partido está suspendido",
+      "Un marcador con 23 casilleros tachados (los jugadores que no estaban)",
+      "La tabla de posiciones con el descuento de 3 puntos pegado como una multa de tránsito",
+      "El 1 a 1 de la última fecha en Leeds que los deja a 2 puntos de salvarse"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "La Premier League y su castigo desproporcionado: el reglamento que descuenta tres puntos por faltar a un partido a un equipo que no podía armar once. También el club, que decidió suspender sin que nadie lo autorizara. Nunca la salud de los jugadores.",
+    "viabilidad_animacion": "Estilo 3: marionetas en la sala de prensa, número 23 que rebota y se llena de siluetas con termómetro, tabla de posiciones 2D con un sello de -3 que cae y rebota, gráfico de 39 contra 41 puntos con la brecha de 2 marcada, dos copas que se caen de la vitrina.",
+    "fuentes": [
+      "https://www.irishtimes.com/sport/blackburn-looking-for-the-points-1.118310",
+      "https://www.irishtimes.com/sport/middlesbrough-have-three-points-docked-1.22219",
+      "https://www.fourfourtwo.com/features/middlesbrough-199697-rucks-relegation-cup-finals-and-training-a-prison",
+      "https://en.wikipedia.org/wiki/1996%E2%80%9397_Middlesbrough_F.C._season"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "El Middlesbrough suspendió su partido de Premier League en Blackburn del 21 de diciembre de 1996",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/blackburn-looking-for-the-points-1.118310",
+          "https://en.wikipedia.org/wiki/1996%E2%80%9397_FA_Premier_League"
+        ]
+      },
+      {
+        "dato": "Dijo que tenía 23 jugadores no disponibles por lesión o enfermedad",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/blackburn-looking-for-the-points-1.118310",
+          "https://www.fourfourtwo.com/features/middlesbrough-199697-rucks-relegation-cup-finals-and-training-a-prison"
+        ]
+      },
+      {
+        "dato": "El anuncio lo hizo el gerente general Keith Lamb en la conferencia previa del viernes",
+        "fuentes": [
+          "https://www.fourfourtwo.com/features/middlesbrough-199697-rucks-relegation-cup-finals-and-training-a-prison",
+          "https://www.irishtimes.com/sport/blackburn-looking-for-the-points-1.118310"
+        ]
+      },
+      {
+        "dato": "Un tribunal de la Premier League le descontó 3 puntos y le cobró una multa de 50.000 libras (enero de 1997)",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/middlesbrough-have-three-points-docked-1.22219",
+          "https://www.fourfourtwo.com/features/middlesbrough-199697-rucks-relegation-cup-finals-and-training-a-prison"
+        ]
+      },
+      {
+        "dato": "La apelación ante la FA fue rechazada en marzo de 1997 y los puntos no se devolvieron",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/fa-stick-to-their-decision-1.56463",
+          "https://www.fourfourtwo.com/features/middlesbrough-199697-rucks-relegation-cup-finals-and-training-a-prison"
+        ]
+      },
+      {
+        "dato": "En la última fecha empató 1 a 1 en Leeds y descendió a solo 2 puntos de la salvación",
+        "fuentes": [
+          "https://www.fourfourtwo.com/features/middlesbrough-199697-rucks-relegation-cup-finals-and-training-a-prison",
+          "https://en.wikipedia.org/wiki/1996%E2%80%9397_Middlesbrough_F.C._season"
+        ]
+      },
+      {
+        "dato": "El descuento fue de 3 puntos, es decir más que los 2 que le faltaron para salvarse",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/middlesbrough-s-fate-unsure-1.70573",
+          "https://en.wikipedia.org/wiki/1996%E2%80%9397_Middlesbrough_F.C._season"
+        ]
+      },
+      {
+        "dato": "Esa temporada perdió la final de la Copa de la Liga con Leicester (1-1 y desempate 1-0) y la FA Cup 2-0 con Chelsea",
+        "fuentes": [
+          "https://www.fourfourtwo.com/features/middlesbrough-199697-rucks-relegation-cup-finals-and-training-a-prison",
+          "https://en.wikipedia.org/wiki/1996%E2%80%9397_Middlesbrough_F.C._season"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "medio. Las fuentes discrepan en si el club consultó o no a la Premier League antes de suspender (Irish Times: no la consultó; Wikipedia: la liga dejó la decisión al club; rsssf: la consultó), por eso el brief no afirma nada sobre eso. Las fuentes discrepan también en la cantidad de jugadores aptos (17 o 14); solo se usa el 23 de no disponibles. El partido pendiente se jugó el 8 de mayo de 1997 (0-0 según Wikipedia y Statmuse); no está en el brief porque otra búsqueda lo describió como la revancha regular. Comprobar contra la tabla final antes de afirmar cuántos puntos exactos sumaban Coventry (41) y Boro (39 ya descontados)."
+  },
+  {
+    "id": "CAND_008",
+    "pilar": "datos_contraintuitivos",
+    "titulo_interno": "Mundial 2018: Japón pasó perdiendo y Senegal quedó afuera por las amarillas",
+    "gancho_bruto": "En el Mundial 2018, Japón perdió 1 a 0 y pasó de ronda; Senegal también perdió 1 a 0 y quedó eliminado por dos tarjetas amarillas.",
+    "contexto_verificado": {
+      "anio": 2018,
+      "competencia_o_entidad": "Mundial de Rusia 2018, Grupo H",
+      "protagonistas": [
+        "Japón",
+        "Senegal",
+        "Polonia",
+        "Colombia"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: Japón y Senegal terminan el Grupo H igualados en todo: puntos, diferencia de gol, goles a favor y resultado entre ellos.",
+      "Giro 2: Queda un último criterio de desempate: el fair play, que cuenta las tarjetas amarillas. Japón tuvo 4 y Senegal 6.",
+      "Giro 3: Con 10 minutos por jugar, Japón pierde 1 a 0 con Polonia y Senegal pierde 1 a 0 con Colombia: si nadie convierte, pasa Japón.",
+      "Giro 4: Japón deja de atacar y se pasa la pelota sin querer el empate, mientras Senegal necesita un gol que no llega.",
+      "Giro 5: Resultado: Senegal es el primer equipo de la historia de los Mundiales eliminado por fair play y Japón avanza a octavos perdiendo."
+    ],
+    "detalles_cinematograficos": [
+      "Dos tablas idénticas con una fila de amarillas: 4 contra 6",
+      "Dos partidos en pantalla dividida, los dos 1 a 0, con relojes que bajan a la vez",
+      "Jugadores japoneses pasándose la pelota sin avanzar mientras corre el reloj",
+      "Un casillero de desempate tras otro que se tacha, hasta el último: las tarjetas"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "El reglamento de desempate de la FIFA, que premia al que se porta bien aunque pierda y castiga al que quiso ganar. También el truco de Japón de no atacar para cuidar el resultado. Nunca un chiste sobre el físico o el origen de nadie.",
+    "viabilidad_animacion": "Estilo 3: pizarra 2D con la lista de criterios de desempate que se tachan uno por uno con rebote, dos tablas con 4 y 6 amarillas, pantalla dividida con los dos 1 a 0 y los relojes, marionetas japonesas pasándose la pelota en cámara lenta y un sello 'FAIR PLAY' que cae sobre Senegal.",
+    "fuentes": [
+      "https://fourfourtwo.com/news/japan-pip-senegal-fair-play-make-world-cup-history",
+      "https://www.dawn.com/news/1416659",
+      "https://sports.yahoo.com/group-h-drama-sees-colombia-senegal-eliminated-obscure-tiebreaker-155503731.html",
+      "https://www.si.com/soccer/2018/06/28/japan-senegal-eliminated-fair-play-tiebreaker-rule-world-cup"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "Japón y Senegal terminaron igualados en puntos, diferencia de gol, goles a favor y resultado entre ellos",
+        "fuentes": [
+          "https://www.dawn.com/news/1416659",
+          "https://sports.yahoo.com/group-h-drama-sees-colombia-senegal-eliminated-obscure-tiebreaker-155503731.html"
+        ]
+      },
+      {
+        "dato": "Japón tuvo 4 amarillas en la fase de grupos y Senegal 6",
+        "fuentes": [
+          "https://fourfourtwo.com/news/japan-pip-senegal-fair-play-make-world-cup-history",
+          "https://www.dawn.com/news/1416659"
+        ]
+      },
+      {
+        "dato": "Japón perdió 1 a 0 con Polonia y Senegal perdió 1 a 0 con Colombia, el 28 de junio de 2018",
+        "fuentes": [
+          "https://fourfourtwo.com/news/japan-pip-senegal-fair-play-make-world-cup-history",
+          "https://www.si.com/soccer/2018/06/28/japan-senegal-eliminated-fair-play-tiebreaker-rule-world-cup"
+        ]
+      },
+      {
+        "dato": "El fair play (tarjetas) es el sexto criterio de desempate; después solo queda el sorteo",
+        "fuentes": [
+          "https://sports.yahoo.com/group-h-drama-sees-colombia-senegal-eliminated-obscure-tiebreaker-155503731.html",
+          "https://www.si.com/soccer/2018/06/28/japan-senegal-eliminated-fair-play-tiebreaker-rule-world-cup"
+        ]
+      },
+      {
+        "dato": "Con unos 10 minutos por jugar Japón perdía 1-0 con Polonia y Senegal 0-1 con Colombia, así que Japón pasaba si nada cambiaba",
+        "fuentes": [
+          "https://www.dawn.com/news/1416659",
+          "https://fourfourtwo.com/news/japan-pip-senegal-fair-play-make-world-cup-history"
+        ]
+      },
+      {
+        "dato": "Japón dejó de atacar y se pasó la pelota sin intentar convertir hasta el final",
+        "fuentes": [
+          "https://fourfourtwo.com/news/japan-pip-senegal-fair-play-make-world-cup-history",
+          "https://sports.yahoo.com/group-h-drama-sees-colombia-senegal-eliminated-obscure-tiebreaker-155503731.html"
+        ]
+      },
+      {
+        "dato": "Senegal fue el primer equipo eliminado de un Mundial por el criterio de fair play",
+        "fuentes": [
+          "https://www.dawn.com/news/1416659",
+          "https://www.si.com/soccer/2018/06/28/japan-senegal-eliminated-fair-play-tiebreaker-rule-world-cup"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "bajo. Un reporte (Business Insider) da 5 y 3 amarillas en lugar de 6 y 4, pero FourFourTwo, Dawn y Yahoo coinciden en 4 y 6. Los minutos exactos de los goles no están en el brief. Los abucheos del público figuran solo en Dawn, por eso no se usan. La fecha en que la FIFA introdujo el criterio (octubre de 2016) no se verificó con 2 fuentes, no se usa. Historia conocida entre hinchas, pero no en el historial."
+  },
+  {
+    "id": "CAND_009",
+    "pilar": "efecto_mariposa",
+    "titulo_interno": "Rattín expulsado sin entender por qué: de ahí salieron las tarjetas amarilla y roja",
+    "gancho_bruto": "En 1966 expulsaron al capitán de Argentina sin que el árbitro y él compartieran una sola palabra, y de ese lío salieron las tarjetas amarilla y roja.",
+    "contexto_verificado": {
+      "anio": 1966,
+      "competencia_o_entidad": "Mundial 1966, cuartos de final Inglaterra-Argentina, Wembley",
+      "protagonistas": [
+        "Antonio Rattín",
+        "Rudolf Kreitlein",
+        "Ken Aston",
+        "Bobby Charlton",
+        "Jack Charlton"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: A los 35 minutos, el árbitro alemán Rudolf Kreitlein expulsa al capitán argentino Antonio Rattín por 'violencia de la lengua', pero el árbitro no habla español y Rattín no habla alemán: nadie entiende nada.",
+      "Giro 2: Rattín se niega a irse, discute varios minutos con el partido parado, termina sentado en la alfombra roja reservada a la reina y lo sacan dos policías; antes de irse, arruga una banderita inglesa.",
+      "Giro 3: El lío es doble: el mismo árbitro también había amonestado a Bobby y a Jack Charlton, y Bobby ni se enteró en ese momento. FIFA recién lo confirmó 32 años después, en 1998.",
+      "Giro 4: Ken Aston, el jefe de árbitros del Mundial, vuelve del estadio en auto, frena en un semáforo de Londres, ve pasar el amarillo al rojo y entiende que un código de colores se entiende en cualquier idioma.",
+      "Giro 5: Cuatro años después, en el Mundial de México 1970, el fútbol estrena la tarjeta amarilla y la roja."
+    ],
+    "detalles_cinematograficos": [
+      "La alfombra roja de la reina, con el capitán argentino sentado encima y dos policías al lado",
+      "Una banderita inglesa arrugada en la mano de Rattín",
+      "Un semáforo que pasa del amarillo al rojo mientras un auto espera en Londres",
+      "Bobby Charlton leyendo en el diario del día siguiente que lo habían amonestado"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "Un fútbol de 1966 que expulsaba jugadores con una conversación entre sordos: el árbitro que castiga 'violencia de la lengua' sin entender la lengua, y la FIFA que necesita un semáforo para hacer lo que un intérprete resolvía en dos segundos. Y los Charlton, amonestados sin enterarse hasta tres décadas después. El golpe cae sobre la FIFA y el reglamento, no sobre una víctima real.",
+    "viabilidad_animacion": "Estilo 3: marioneta de Rattín con el árbitro gritándose en globos de garabatos distintos (nadie entiende), cartel '35' con rebote, alfombra roja que cae y rebota al sentarse encima, policías que lo levantan en el aire. Gráfico 2D del semáforo que cambia de verde a amarillo a rojo con cada tarjeta que aparece. Cartel con '1970' y las dos tarjetas que saltan al cuadro. Cada giro cambia el cuadro en menos de 3 s.",
+    "fuentes": [
+      "https://inside.fifa.com/en/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
+      "https://en.wikipedia.org/wiki/Ken_Aston",
+      "https://thesefootballtimes.co/2018/02/02/the-dirty-look-and-the-traffic-lights-that-gave-birth-to-yellow-and-red-cards/",
+      "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn",
+      "https://www.westhamtillidie.com/posts/1966-world-cup-at-50-rattin-s-rage-hurst-s-header",
+      "https://www.irishtimes.com/sport/our-kid-gets-booked-1.168848"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "Rattín fue expulsado por el árbitro alemán Rudolf Kreitlein en los cuartos de final del Mundial 1966 contra Inglaterra, en Wembley",
+        "fuentes": [
+          "https://inside.fifa.com/en/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
+          "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn"
+        ]
+      },
+      {
+        "dato": "La expulsión fue a los 35 minutos",
+        "fuentes": [
+          "https://inside.fifa.com/en/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
+          "https://www.westhamtillidie.com/posts/1966-world-cup-at-50-rattin-s-rage-hurst-s-header"
+        ]
+      },
+      {
+        "dato": "Kreitlein no hablaba español y Rattín no hablaba alemán; la expulsión fue por 'violencia de la lengua'",
+        "fuentes": [
+          "https://inside.fifa.com/en/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
+          "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn"
+        ]
+      },
+      {
+        "dato": "Rattín se negó a irse, se sentó en la alfombra roja reservada a la reina y lo escoltaron dos policías",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn",
+          "https://thesefootballtimes.co/2018/02/02/the-dirty-look-and-the-traffic-lights-that-gave-birth-to-yellow-and-red-cards/"
+        ]
+      },
+      {
+        "dato": "Antes de irse, Rattín arrugó una banderita británica",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn",
+          "https://www.westhamtillidie.com/posts/1966-world-cup-at-50-rattin-s-rage-hurst-s-header"
+        ]
+      },
+      {
+        "dato": "Kreitlein también amonestó a Bobby y a Jack Charlton; Bobby no se dio cuenta en ese momento y FIFA lo confirmó en 1998",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/our-kid-gets-booked-1.168848",
+          "https://thesefootballtimes.co/2018/02/02/the-dirty-look-and-the-traffic-lights-that-gave-birth-to-yellow-and-red-cards/"
+        ]
+      },
+      {
+        "dato": "Ken Aston, a cargo de los árbitros del Mundial 1966, tuvo la idea de las tarjetas al frenar en un semáforo de Londres y ver pasar el amarillo al rojo",
+        "fuentes": [
+          "https://inside.fifa.com/en/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
+          "https://en.wikipedia.org/wiki/Ken_Aston"
+        ]
+      },
+      {
+        "dato": "Las tarjetas amarilla y roja se usaron por primera vez en el Mundial de México 1970",
+        "fuentes": [
+          "https://inside.fifa.com/en/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
+          "https://en.wikipedia.org/wiki/Ken_Aston"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "bajo. Matices a respetar en el guion: (1) 'varios minutos' de discusión viene de FIFA; la cifra de 8 minutos aparece en una sola fuente y NO se usa. (2) La anécdota del semáforo es el relato de Aston: Wikipedia y FIFA la dan como el origen de la idea; no se afirma que fuera el único factor (FIFA cita también la Batalla de Santiago 1962). (3) Los Charlton: está confirmado que Bobby no lo sabía; no se afirma lo que sabía Jack. (4) No se afirma que el árbitro favoreciera a Inglaterra: es la versión argentina, no un hecho."
+  },
+  {
+    "id": "CAND_010",
+    "pilar": "efecto_mariposa",
+    "titulo_interno": "El Mundial más aburrido: Irlanda y Egipto se pasaban la pelota al arquero hasta que cambiaron la regla",
+    "gancho_bruto": "En el Mundial de 1990 el arquero de Irlanda agarraba la pelota con la mano cada vez que un compañero se la pasaba, y esa avivada legal terminó cambiando una regla en 1992.",
+    "contexto_verificado": {
+      "anio": 1990,
+      "competencia_o_entidad": "Mundial Italia 1990 y la IFAB (regla del pase atrás, 1992)",
+      "protagonistas": [
+        "Packie Bonner",
+        "Selección de Irlanda",
+        "Selección de Egipto",
+        "Bodo Illgner",
+        "Stefan Reuter"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: En Italia 90, Irlanda y Egipto empatan 0 a 0 y el arquero irlandés Packie Bonner pasa casi seis minutos del partido con la pelota en las manos, porque la regla de entonces permitía agarrar cualquier pase de un compañero.",
+      "Giro 2: Lo que era una avivada legal se convierte en una epidemia: el Mundial termina con 2,2 goles por partido, el promedio más bajo de la historia de los Mundiales, e Irlanda con solo 2 goles en todo el torneo.",
+      "Giro 3: La IFAB cambia la regla en mayo de 1992: el arquero ya no puede agarrar con la mano un pase con el pie de un compañero. La regla se estrena en los Juegos Olímpicos de Barcelona 1992.",
+      "Giro 4: En el primer partido con la regla nueva, un arquero de Italia incumple la regla nueva y Estados Unidos mete gol de tiro libre indirecto.",
+      "Giro 5: El último arquero que agarró un pase atrás legalmente en un torneo grande fue Bodo Illgner, en la final de la Eurocopa 92: Dinamarca ganó esa final y el pase atrás legal quedó en la historia."
+    ],
+    "detalles_cinematograficos": [
+      "Packie Bonner con la pelota en las manos, mirando el reloj mientras Egipto espera",
+      "El arquero de Italia agarrando la pelota con la mano y el árbitro cobrando tiro libre indirecto a 15 yardas del arco",
+      "Illgner levantando el último pase atrás legal en la final de la Eurocopa 92",
+      "Un cartel de '2,2 goles por partido' que cae como un yunque sobre el torneo"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "El Mundial más aburrido de la historia, con un arquero como protagonista del partido por tenerla en la mano casi seis minutos. La ironía: los que mandaban en el fútbol necesitaron dos años para decir 'che, esto no se puede'. Pega contra la IFAB lenta y contra la táctica del miedo, no contra una persona real.",
+    "viabilidad_animacion": "Estilo 3: la marioneta de Bonner con la pelota pegada a las manos, un reloj en pantalla que corre con rebote por cada minuto que pasa (hasta 'casi 6'), un marcador '0-0' enorme. Gráfico 2D con un cartel '2,2 goles por partido' que cae. Una pizarra con las flechas del pase atrás y el arquero levantando la pelota; luego la misma pizarra con un cartel 'prohibido' rojo. Para Olímpicos: marioneta de arquero italiano levantando la pelota y el árbitro pitando tiro libre indirecto. Algo cambia cada 2,5-3 s.",
+    "fuentes": [
+      "https://www.goal.com/en/news/the-games-that-defined-modern-football-republic-of-ireland-0/10lty0rb3uf971ma3cdirzoova",
+      "https://www.irishtimes.com/sport/soccer/packie-bonner-still-keeping-abreast-of-the-game-s-changes-1.3500391",
+      "https://www.balls.ie/football/rule-changes-sport-360063",
+      "https://en.wikipedia.org/wiki/Back-pass_rule",
+      "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup",
+      "https://www.espn.com/soccer/english-premier-league/23/blog/post/3175840/premier-league-chaos-when-backpass-law-invented-in-1992"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "Irlanda empató 0-0 con Egipto en el Mundial de Italia 1990",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/soccer/packie-bonner-still-keeping-abreast-of-the-game-s-changes-1.3500391",
+          "https://www.balls.ie/football/rule-changes-sport-360063"
+        ]
+      },
+      {
+        "dato": "El arquero Packie Bonner tuvo la pelota en las manos hasta casi seis minutos en total durante ese partido (cifra discutida: Goal dice que es la suma de todo el partido, no seis minutos seguidos)",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/soccer/packie-bonner-still-keeping-abreast-of-the-game-s-changes-1.3500391",
+          "https://www.goal.com/en/news/the-games-that-defined-modern-football-republic-of-ireland-0/10lty0rb3uf971ma3cdirzoova"
+        ]
+      },
+      {
+        "dato": "Italia 90 tuvo un promedio de 2,2 goles por partido, el más bajo de la historia de los Mundiales (Wikipedia: 2,21; 115 goles en 52 partidos)",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup",
+          "https://www.goal.com/en/news/the-games-that-defined-modern-football-republic-of-ireland-0/10lty0rb3uf971ma3cdirzoova"
+        ]
+      },
+      {
+        "dato": "Irlanda hizo solo 2 goles en todo el Mundial 1990",
+        "fuentes": [
+          "https://www.goal.com/en/news/the-games-that-defined-modern-football-republic-of-ireland-0/10lty0rb3uf971ma3cdirzoova",
+          "https://www.balls.ie/football/rule-changes-sport-360063"
+        ]
+      },
+      {
+        "dato": "Antes del cambio, el arquero podía agarrar con la mano cualquier pase deliberado de un compañero",
+        "fuentes": [
+          "https://www.balls.ie/football/rule-changes-sport-360063",
+          "https://www.espn.com/soccer/english-premier-league/23/blog/post/3175840/premier-league-chaos-when-backpass-law-invented-in-1992"
+        ]
+      },
+      {
+        "dato": "La regla del pase atrás se adoptó en 1992 (IFAB y FIFA, mayo de 1992 según Wikipedia; 'verano de 1992' según balls.ie)",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Back-pass_rule",
+          "https://www.balls.ie/football/rule-changes-sport-360063"
+        ]
+      },
+      {
+        "dato": "Los primeros partidos con la regla fueron en los Juegos Olímpicos de Barcelona 1992",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Back-pass_rule",
+          "https://www.balls.ie/football/rule-changes-sport-360063"
+        ]
+      },
+      {
+        "dato": "En ese estreno olímpico, un arquero de Italia incumplió la regla y Estados Unidos marcó de tiro libre indirecto a 15 yardas del arco (ESPN nombra a Antonioli y a Joe-Max Moore)",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Back-pass_rule",
+          "https://www.espn.com/soccer/english-premier-league/23/blog/post/3175840/premier-league-chaos-when-backpass-law-invented-in-1992"
+        ]
+      },
+      {
+        "dato": "Bodo Illgner fue el último arquero en agarrar legalmente un pase atrás en un torneo grande: el pase de Stefan Reuter, en los últimos segundos de la final de la Eurocopa 92, que ganó Dinamarca",
+        "fuentes": [
+          "https://www.espn.com/soccer/english-premier-league/23/blog/post/3175840/premier-league-chaos-when-backpass-law-invented-in-1992",
+          "https://www.balls.ie/football/rule-changes-sport-360063"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "medio. (1) La cifra de 'casi 6 minutos' de Bonner está discutida: Irish Times y balls.ie la dan, Goal aclara que es el total del partido y que parte del mito; en el guion decir 'casi seis minutos en total', nunca 'seis minutos seguidos'. (2) Goal también dice que Egipto llevó el tiempo perdido más lejos que Irlanda, así que no presentar a Irlanda como la única culpable. (3) La regla ya estaba aprobada antes de la Eurocopa 92 (Goal), así que no decir que Dinamarca la provocó. (4) Para 'llegó a cuartos sin ganar en 90 minutos' solo hay una fuente (Goal) y NO está en el brief como dato. (5) La carta del técnico del Caen (Jeandupeux, diciembre de 1990) sale solo de Wikipedia: no se usa. (6) Fecha exacta de adopción varía (mayo vs verano de 1992): decir 'en 1992'."
+  },
+  {
+    "id": "CAND_011",
+    "pilar": "micro_tactica",
+    "titulo_interno": "Grobbelaar y las piernas de espagueti: la final de 1984 en Roma",
+    "gancho_bruto": "En 1984 Liverpool jugó la final de la Copa de Europa en la cancha de Roma, empató 1 a 1 y la ganó porque su arquero se puso a morder la red y a bailar con las piernas flojas mientras los italianos pateaban penales.",
+    "contexto_verificado": {
+      "anio": 1984,
+      "competencia_o_entidad": "Final de la Copa de Europa, Stadio Olimpico de Roma, Roma vs Liverpool",
+      "protagonistas": [
+        "Bruce Grobbelaar",
+        "Joe Fagan",
+        "Bruno Conti",
+        "Francesco Graziani",
+        "Alan Kennedy"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: La final se juega en el Olímpico de Roma, o sea en la casa de Roma, y termina 1 a 1 después del alargue, así que se define por penales.",
+      "Giro 2: Liverpool arranca la tanda mal: Nicol la manda por arriba del travesaño y Roma se pone adelante. El técnico Joe Fagan solo le había dicho a su arquero que intentara ponerlos nerviosos.",
+      "Giro 3: Grobbelaar se mete en el arco, muerde la red, la compara con el espagueti y hace piernas flojas sobre la línea. Bruno Conti la manda por arriba.",
+      "Giro 4: Con Graziani por patear, Grobbelaar repite el show de las piernas, Graziani falla y Alan Kennedy define: Liverpool gana 4 a 2 en la cancha de Roma. Lo que parecía una improvisación terminó siendo el show que ganó la final."
+    ],
+    "detalles_cinematograficos": [
+      "El arquero mordiendo la red del arco como si fuera una pasta",
+      "Las piernas flojas, como fideos, moviéndose sobre la línea de gol",
+      "El pateador italiano que cruza el travesaño con la pelota por arriba"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "El pateador profesional que fallaba a 12 pasos contra un tipo que movía las piernas como fideos en la ciudad de la pasta, y la preparación táctica de Liverpool, que fue un 'poneles nerviosos' del técnico. Pegarle al show del arquero y a los pateadores sin tocar a nadie en lo personal.",
+    "viabilidad_animacion": "Estilo 3: arco 2D con red como capa, el arquero marioneta con piernas de goma que se mueven con rebote, la red mordida con un hilo de espagueti que se estira, gráfico con rebote para el 1-1 y el 4-2, pelota que pasa por arriba del travesaño en cámara lenta con micro-rebote.",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+      "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984",
+      "https://uefa.com/uefachampionsleague/news/01d9-0e7237cbaf2d-34db83247035-1000--grobbelaar-reflects-on-1984-shoot-out"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "La final de la Copa de Europa se jugó el 30 de mayo de 1984 en el Stadio Olimpico de Roma, la cancha de Roma, que era uno de los dos finalistas.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+          "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984"
+        ]
+      },
+      {
+        "dato": "Terminó 1 a 1 tras 90 minutos y alargue (Neal para Liverpool, Pruzzo para Roma).",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+          "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984"
+        ]
+      },
+      {
+        "dato": "Joe Fagan le dijo a Grobbelaar que intentara ponerlos nerviosos antes de la tanda.",
+        "fuentes": [
+          "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984",
+          "https://uefa.com/uefachampionsleague/news/01d9-0e7237cbaf2d-34db83247035-1000--grobbelaar-reflects-on-1984-shoot-out"
+        ]
+      },
+      {
+        "dato": "Grobbelaar mordió la red y la comparó con espagueti, y usó las piernas flojas ('spaghetti legs') durante la tanda; lo describe como idea del momento.",
+        "fuentes": [
+          "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984",
+          "https://uefa.com/uefachampionsleague/news/01d9-0e7237cbaf2d-34db83247035-1000--grobbelaar-reflects-on-1984-shoot-out"
+        ]
+      },
+      {
+        "dato": "Steve Nicol, que pateó primero por Liverpool, mandó su penal por arriba del travesaño.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+          "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984"
+        ]
+      },
+      {
+        "dato": "Bruno Conti falló su penal, por arriba del travesaño.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+          "https://uefa.com/uefachampionsleague/news/01d9-0e7237cbaf2d-34db83247035-1000--grobbelaar-reflects-on-1984-shoot-out"
+        ]
+      },
+      {
+        "dato": "Francesco Graziani también falló su penal (las fuentes difieren: una dice por arriba, otras que pegó en el travesaño).",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+          "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984"
+        ]
+      },
+      {
+        "dato": "Alan Kennedy convirtió el quinto penal de Liverpool y definió la tanda; Liverpool ganó 4 a 2.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/1984_European_Cup_final",
+          "https://www.liverpoolfc.com/news/classic-match-i-dont-know-what-it-i-love-it-story-rome-1984"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "bajo. Diferencia entre fuentes: el penal de Graziani, Wikipedia dice por arriba del travesaño y Liverpool FC y UEFA dicen que pegó en el travesaño; en el guion alcanza con decir que falló. No afirmar que el show causó los fallos: el propio texto de Liverpool FC solo dice que Conti pudo estar 'spooked'. El momento exacto en que inventó la mordida (antes o durante) varía según el relato, y Grobbelaar lo cuenta él mismo."
+  },
+  {
+    "id": "CAND_012",
+    "pilar": "micro_tactica",
+    "titulo_interno": "Obdulio Varela y el gol de Brasil que no fue nada: Maracanazo 1950",
+    "gancho_bruto": "Brasil metió el 1 a 0 en la final del Mundial 1950, con 173.850 personas en el estadio y solo necesitaba un empate, y el capitán de Uruguay se dedicó a discutir un offside con un árbitro que no hablaba su idioma.",
+    "contexto_verificado": {
+      "anio": 1950,
+      "competencia_o_entidad": "Partido decisivo del Mundial de 1950, Maracaná, Uruguay vs Brasil",
+      "protagonistas": [
+        "Obdulio Varela",
+        "George Reader",
+        "Friaça",
+        "Juan Alberto Schiaffino",
+        "Alcides Ghiggia"
+      ]
+    },
+    "escalada_narrativa": [
+      "Giro 1: Brasil necesita solo un empate para ser campeón, hay 173.850 personas en el Maracaná y a los dos minutos del segundo tiempo Friaça pone el 1 a 0.",
+      "Giro 2: Obdulio Varela, el capitán de Uruguay, agarra la pelota, la lleva bajo el brazo y le reclama un offside al árbitro inglés George Reader, que no habla español. Según su propio relato, se hizo el que no lo entendía y así demoró la reanudación.",
+      "Giro 3: Mientras Varela camina hacia el medio con la pelota, el estadio se enfría. Uruguay empata a los 66 minutos con Schiaffino.",
+      "Giro 4: A los 79 minutos Ghiggia amaga un centro y define. Uruguay gana 2 a 1 un campeonato que Brasil tenía en el bolsillo."
+    ],
+    "detalles_cinematograficos": [
+      "El capitán caminando lento con la pelota bajo el brazo mientras la tribuna ruge",
+      "Un árbitro inglés y un capitán uruguayo discutiendo sin entenderse, con un intérprete de por medio",
+      "El cartel de 173.850 personas y el marcador que pasa de 1-0 a 1-1 y a 1-2 con rebote"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "Brasil que solo necesitaba un empate y no lo sostuvo, el reglamento que no tenía ningún artículo contra el 'me hago el boludo' del capitán, y la tribuna de 173.850 que gritaba por un título que ni siquiera estaba ganado. Sin tocar a ninguna víctima: no se menciona nada posterior a la derrota.",
+    "viabilidad_animacion": "Estilo 3: estadio lleno como capa con paralaje, marionetas de Varela y árbitro con globos de diálogo que no se entienden (símbolos), pelota bajo el brazo con rebote, gráfico con rebote para 173.850 y para el marcador 1-0 -> 1-1 -> 1-2, cartel de 'solo necesita un empate'.",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Maracanazo",
+      "https://www.minutouno.com/el-futbolista-que-le-gano-los-200-mil-rivales-del-maracana-n137611",
+      "https://espndeportes.espn.com/futbol/mundial/nota/_/id/15428340/mundial-1950-brasil-maracana-uruguay-pequeno-pais-dueno-de-historia-mas-increible-del-futbol",
+      "https://www.elobservador.com.uy/referi/maracana-1950-el-origen-del-mito-del-maracanazo-y-que-tan-imposible-fue-la-hazana-la-seleccion-uruguaya-n6008151"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "El 16 de julio de 1950 en el Maracaná, a Brasil le bastaba un empate para salir campeón y Uruguay necesitaba ganar.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://www.elobservador.com.uy/referi/maracana-1950-el-origen-del-mito-del-maracanazo-y-que-tan-imposible-fue-la-hazana-la-seleccion-uruguaya-n6008151"
+        ]
+      },
+      {
+        "dato": "Asistencia oficial: 173.850 personas.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://www.elobservador.com.uy/referi/maracana-1950-el-origen-del-mito-del-maracanazo-y-que-tan-imposible-fue-la-hazana-la-seleccion-uruguaya-n6008151"
+        ]
+      },
+      {
+        "dato": "Friaça puso el 1 a 0 para Brasil a los dos minutos del segundo tiempo (minuto 47).",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://espndeportes.espn.com/futbol/mundial/nota/_/id/15428340/mundial-1950-brasil-maracana-uruguay-pequeno-pais-dueno-de-historia-mas-increible-del-futbol"
+        ]
+      },
+      {
+        "dato": "Obdulio Varela reclamó un offside de Friaça, se llevó la pelota al círculo central y demoró la reanudación; el relato viene del propio Varela.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://www.minutouno.com/el-futbolista-que-le-gano-los-200-mil-rivales-del-maracana-n137611"
+        ]
+      },
+      {
+        "dato": "El árbitro era el inglés George Reader.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://www.elobservador.com.uy/referi/maracana-1950-el-origen-del-mito-del-maracanazo-y-que-tan-imposible-fue-la-hazana-la-seleccion-uruguaya-n6008151"
+        ]
+      },
+      {
+        "dato": "Varela se apoyó en la barrera del idioma: pidió un intérprete (Wikipedia) y dice que se hizo el que no entendía al árbitro (MinutoUno, relato suyo).",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://www.minutouno.com/el-futbolista-que-le-gano-los-200-mil-rivales-del-maracana-n137611"
+        ]
+      },
+      {
+        "dato": "Schiaffino empató para Uruguay en el minuto 66.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://www.elobservador.com.uy/referi/maracana-1950-el-origen-del-mito-del-maracanazo-y-que-tan-imposible-fue-la-hazana-la-seleccion-uruguaya-n6008151"
+        ]
+      },
+      {
+        "dato": "Ghiggia marcó el 2 a 1 de Uruguay en el minuto 79 y ese fue el resultado final.",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Maracanazo",
+          "https://www.elobservador.com.uy/referi/maracana-1950-el-origen-del-mito-del-maracanazo-y-que-tan-imposible-fue-la-hazana-la-seleccion-uruguaya-n6008151"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "medio. Lo más flojo es la maniobra de Varela: el detalle de 'hacerse el que no entendía' y demorar viene de su propio relato publicado en MinutoUno, y ESPN la presenta como leyenda y no como hecho comprobado. En el guion decir 'según su propio relato' y no afirmar que la demora causó la remontada. Schiaffino: ESPN dice minuto 65, Wikipedia y El Observador dicen 66; usar 66. No inventar el diálogo."
+  }
+]

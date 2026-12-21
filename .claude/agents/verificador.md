@@ -28,6 +28,8 @@ Devolvé una tabla: dato, clase, veredicto, fuentes.
 
 No commitees: commitea quien te lanzó.
 
+**Si la carpeta del video tiene `brief.json`** (historias del modo lote): la ficha son sus `datos_verificados`. Volvé a abrir las 2 fuentes de cada uno y buscá una tercera que lo contradiga. Revisá también que cada dato concreto del gancho, de los giros y de los detalles esté en `datos_verificados`. **No toques `brief.json`**: escribí la tabla (dato, veredicto, fuentes, contradicción) en `videos/NNN-*/datos-verificados.md`.
+
 ## B. Verificar un guion (el paso /verificar)
 
 Seguí `.claude/skills/verificar/SKILL.md` entero, **en el orden que pide**: primero leer como espectador con `pnpm run revisar-guion NNN --limpio`, después todo lo demás.

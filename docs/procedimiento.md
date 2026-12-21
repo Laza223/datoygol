@@ -22,14 +22,14 @@ Es el método del video de Cimientos IA ("Cómo hago videos 3D como los de Ricks
 | Paso | Comando | Modelo | Qué hace | Qué elegís vos | Estado |
 |---|---|---|---|---|---|
 | 1 | `/investigar` | Sonnet | Estudia videos que ya funcionan y escribe la hoja de reglas de una página. | Leés la hoja y decís si algo no te cierra. | Hecho el 18/12/2026. Repetir cada 1 o 2 semanas. |
-| 2 | `/personaje-y-motor` | Sonnet dirige y Opus construye | Arma el motor del estilo 3 (marionetas 2D por capas): marioneta, elenco, escenarios, kit de gráficos y subtítulos, y un piloto de 15 segundos al lado de la referencia. | La marioneta, el elenco y si el piloto llega a la referencia. | Hay que hacerlo de nuevo: el 2026-12-20 Lazar eligió el estilo 3 y el motor 3D quedó archivado. |
+| 2 | `/personaje-y-motor` | Sonnet dirige y Opus construye | Arma el motor del estilo 3 (marionetas 2D por capas): marioneta, elenco, escenarios, kit de gráficos y subtítulos, y un piloto de 15 segundos al lado de la referencia. | La marioneta, el elenco y si el piloto llega a la referencia. | Hecho el 2026-12-20: Lazar eligió la marioneta A y aprobó el elenco, el kit y los dos pilotos (Barbados y River-Boca). Ver `aprendizaje/000-motor-estilo3.md`. |
 | 3 | `/voz` | Sonnet | Arma una página para escuchar voces de ElevenLabs. | La voz. | Pendiente. Necesita tu clave de ElevenLabs. |
 
 ## Se hace en cada video
 
 | Paso | Comando | Modelo | Qué hace | Qué elegís vos |
 |---|---|---|---|---|
-| 4 | `/historia` | Sonnet | Te propone historias del banco, ordenadas por fuerza, o busca nuevas y las deja listas para contar (secuencia, detalles, el puente argentino). | Cuál se hace. |
+| 4 | `/historia` (o `/historia lote`) | Sonnet | Te propone historias del banco, ordenadas por fuerza, o busca nuevas y las deja listas para contar (secuencia, detalles, el puente argentino). Con `lote`, 6 investigadores traen 12 briefs (2 por pilar) y el juez te deja los 3 mejores. | Cuál se hace. |
 | 5 | `/guion` | El mejor que tengas | Primero te da 3 ganchos para elegir (de choque, sin preguntas, ya probados en frío). Después escribe el guion: la regla rara antes del clímax, una idea por oración, humor con cara de piedra (como mucho un golpe ácido) y cierre seco. | El gancho y el guion. |
 | 6 | `/verificar` | Sonnet, **sesión nueva** | Con la cabeza limpia intenta refutar cada dato y marca los chistes que no dan gracia. | Qué se corrige. |
 | 7 | `/video` | Opus | Graba la voz, anima, pone letras y sonidos, te muestra un borrador y exporta. | Mirás el borrador dos veces (una mirando, otra solo escuchando) y decís qué cambiar. |
@@ -51,6 +51,7 @@ Hace 10 reels juntos (o los que pidas), etapa por etapa: historias, ganchos, gui
 | `investigacion/` | Videos estudiados, mediciones y `hoja-de-reglas.md`. | `/investigar` |
 | `motor/` | Tu personaje, tus lugares, la cámara, la luz y las letras, en piezas. | `/personaje-y-motor` y `/video` |
 | `historias/banco.md` | Ideas verificadas con sus fuentes. | `/historia` |
+| `historias/lotes/` y `historias/historial_temas.json` | Los briefs JSON de cada lote y el índice de todo lo ya tocado (para no repetir). | `/historia lote` |
 | `videos/NNN-nombre/` | Guion, fuentes, voz y video de cada uno. | `/guion`, `/verificar`, `/video` |
 | `aprendizaje/` | Lo que gustó y lo que no. Es la bola de nieve: cada video deja mejor al siguiente. | `/aprender` |
 | `manual/` | Foco, storytelling, humor y narrador. | Se tocan solo cuando vos decidís cambiar una regla. |

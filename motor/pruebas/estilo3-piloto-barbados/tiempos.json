@@ -1,0 +1,218 @@
+{
+  "video": "piloto-barbados",
+  "fuente": "videos/001-barbados/tiempos.json",
+  "audio": "assets/voz.mp3",
+  "duracion": 13.15,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Minuto 87 y el equipo de Barbados estaba ganando 2 a 1, hasta que su defensor le rompe el arco a su propio arquero.",
+      "cta": false,
+      "desde": 0,
+      "hasta": 8.275,
+      "palabras": [
+        {
+          "texto": "Minuto",
+          "desde": 0,
+          "hasta": 0.482
+        },
+        {
+          "texto": "87",
+          "desde": 0.482,
+          "hasta": 1.447
+        },
+        {
+          "texto": "y",
+          "desde": 1.447,
+          "hasta": 1.608
+        },
+        {
+          "texto": "el",
+          "desde": 1.608,
+          "hasta": 1.769
+        },
+        {
+          "texto": "equipo",
+          "desde": 1.769,
+          "hasta": 2.252
+        },
+        {
+          "texto": "de",
+          "desde": 2.252,
+          "hasta": 2.412
+        },
+        {
+          "texto": "Barbados",
+          "desde": 2.412,
+          "hasta": 2.895
+        },
+        {
+          "texto": "estaba",
+          "desde": 2.895,
+          "hasta": 3.377
+        },
+        {
+          "texto": "ganando",
+          "desde": 3.377,
+          "hasta": 3.86
+        },
+        {
+          "texto": "2",
+          "desde": 3.86,
+          "hasta": 4.021
+        },
+        {
+          "texto": "a",
+          "desde": 4.021,
+          "hasta": 4.182
+        },
+        {
+          "texto": "1,",
+          "desde": 4.182,
+          "hasta": 4.503
+        },
+        {
+          "texto": "hasta",
+          "desde": 4.619,
+          "hasta": 4.985
+        },
+        {
+          "texto": "que",
+          "desde": 4.985,
+          "hasta": 5.167
+        },
+        {
+          "texto": "su",
+          "desde": 5.167,
+          "hasta": 5.35
+        },
+        {
+          "texto": "defensor",
+          "desde": 5.35,
+          "hasta": 5.898
+        },
+        {
+          "texto": "le",
+          "desde": 5.898,
+          "hasta": 6.081
+        },
+        {
+          "texto": "rompe",
+          "desde": 6.081,
+          "hasta": 6.447
+        },
+        {
+          "texto": "el",
+          "desde": 6.447,
+          "hasta": 6.63
+        },
+        {
+          "texto": "arco",
+          "desde": 6.63,
+          "hasta": 6.995
+        },
+        {
+          "texto": "a",
+          "desde": 6.995,
+          "hasta": 7.178
+        },
+        {
+          "texto": "su",
+          "desde": 7.178,
+          "hasta": 7.361
+        },
+        {
+          "texto": "propio",
+          "desde": 7.361,
+          "hasta": 7.726
+        },
+        {
+          "texto": "arquero.",
+          "desde": 7.726,
+          "hasta": 8.275
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "texto": "Sí, gol en contra.",
+      "cta": false,
+      "desde": 8.667,
+      "hasta": 10.333,
+      "palabras": [
+        {
+          "texto": "Sí,",
+          "desde": 8.667,
+          "hasta": 9.124
+        },
+        {
+          "texto": "gol",
+          "desde": 9.293,
+          "hasta": 9.553
+        },
+        {
+          "texto": "en",
+          "desde": 9.553,
+          "hasta": 9.813
+        },
+        {
+          "texto": "contra.",
+          "desde": 9.813,
+          "hasta": 10.333
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "texto": "Y el partido se va 2 a 2.",
+      "cta": false,
+      "desde": 10.443,
+      "hasta": 12.736,
+      "palabras": [
+        {
+          "texto": "Y",
+          "desde": 10.443,
+          "hasta": 10.672
+        },
+        {
+          "texto": "el",
+          "desde": 10.672,
+          "hasta": 10.901
+        },
+        {
+          "texto": "partido",
+          "desde": 10.901,
+          "hasta": 11.589
+        },
+        {
+          "texto": "se",
+          "desde": 11.589,
+          "hasta": 11.819
+        },
+        {
+          "texto": "va",
+          "desde": 11.819,
+          "hasta": 12.048
+        },
+        {
+          "texto": "2",
+          "desde": 12.048,
+          "hasta": 12.277
+        },
+        {
+          "texto": "a",
+          "desde": 12.277,
+          "hasta": 12.506
+        },
+        {
+          "texto": "2.",
+          "desde": 12.506,
+          "hasta": 12.736
+        }
+      ]
+    }
+  ],
+  "avisos": [
+    "Recorte de la voz real hasta 13.15 s (3 frases)."
+  ]
+}

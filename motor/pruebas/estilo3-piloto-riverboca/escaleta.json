@@ -1,0 +1,64 @@
+{
+  "video": "piloto estilo 3 · 002 River-Boca títulos (primeros 14,85 s)",
+  "voz": "videos/002-river-boca-titulos/tiempos.json (voz real de ElevenLabs, recortada al final de la frase 2)",
+  "nota": "Se corta en 14,85 s: la frase 2 termina en 14,65 y la 3 arranca en 14,87. Elenco: el dirigente (inventado: traje azul, corbata roja, canoso con anteojos; no se parece a nadie real), un hincha de River (blanca con banda roja, rapado) y uno de Boca (azul con franja oro, rulos). Copas genéricas sin logos, con placas inventadas. La tele es genérica, sin canal ni marca. Números dichos en estos 15 s: ninguno.",
+  "filas": [
+    {
+      "frase": 1, "texto": "El presidente de River puso el torneo local arriba de la", "desde": 0.0, "hasta": 3.4,
+      "escena": "estadio de día con un podio 2-1-3 en el pasto",
+      "camara": "plano abierto, quieta",
+      "accion": "desde el cuadro 0 el podio se arma escalón por escalón con rebote y la copa SUDAMERICANA cae al 1.°; el dirigente entra caminando con la copa TORNEO LOCAL en alto; en \"arriba\" la clava en el 1.° y la Sudamericana sale despedida al 2.°, rebota y se asienta",
+      "grafico": "el podio (ranking que se arma con rebote)",
+      "gag": "la copa de Boca desplazada de un empujón"
+    },
+    {
+      "frase": 1, "texto": "Sudamericana que ganó Boca.", "desde": 3.4, "hasta": 5.48,
+      "escena": "el podio",
+      "camara": "golpe de zoom en \"Sudamericana\" (1,6×, giro 4°) a la copa del 2.° y al hincha de Boca",
+      "accion": "el hincha de Boca entra corriendo, ve su copa en el 2.°: sorpresa → furia en \"Boca\"",
+      "grafico": "-",
+      "gag": "la reacción que sube"
+    },
+    {
+      "frase": 1, "texto": "Sí, justo el que ganó River por penales.", "desde": 5.48, "hasta": 7.98,
+      "escena": "el podio, del lado del dirigente",
+      "camara": "corte seco a plano medio del dirigente y el hincha de River",
+      "accion": "los dos canchero; en \"River\" el hincha se señala la banda; en \"penales\" levantan los brazos",
+      "grafico": "sello POR PENALES en la sílaba fuerte de \"penales\", con golpe y sacudón",
+      "gag": "el sello"
+    },
+    {
+      "frase": 1, "texto": "¿Tiene razón?", "desde": 7.98, "hasta": 8.86,
+      "escena": "el podio con los tres",
+      "camara": "corte seco a plano abierto y empuje lento (10 % por segundo)",
+      "accion": "los tres miran a cámara: River y el dirigente canchero, Boca furioso",
+      "grafico": "botones SÍ y NO con rebote",
+      "gag": "-"
+    },
+    {
+      "frase": 2, "texto": "Dijo en ESPN: \"Es el torneo", "desde": 8.86, "hasta": 11.11,
+      "escena": "una tele genérica (EN VIVO, sin canal ni marca) en un living; adentro, el dirigente en una mesa de conferencia",
+      "camara": "corte seco a la tele, quieta",
+      "accion": "el dirigente habla con las manos",
+      "grafico": "-",
+      "gag": "-"
+    },
+    {
+      "frase": 2, "texto": "más importante", "desde": 11.11, "hasta": 12.21,
+      "escena": "la conferencia",
+      "camara": "golpe de zoom que entra por la pantalla de la tele (\"más\")",
+      "accion": "en \"importante\" golpe con el puño en la mesa: los micrófonos saltan",
+      "grafico": "-",
+      "gag": "el puñetazo"
+    },
+    {
+      "frase": 2, "texto": "después de la Copa Libertadores\".", "desde": 12.21, "hasta": 14.85,
+      "escena": "el podio con los tres",
+      "camara": "corte seco al plano abierto del principio",
+      "accion": "la copa LIBERTADORES (dorada, más grande) baja del cielo y se planta en el 1.° al terminar \"Copa\": la del torneo local salta al 2.° y la Sudamericana al 3.°, en cascada; rayos y chispa; el dirigente aplaude, Boca furioso",
+      "grafico": "el ranking reordenado (podio)",
+      "gag": "la Sudamericana termina tercera"
+    }
+  ],
+  "sonido": "solo la voz. Los whoosh irían en los golpes de zoom (3,40 y 11,11 s), un golpe metálico en cada copa que se asienta (0,5, 2,9, 13,5 y la cascada), el sello (7,55) y el puñetazo (11,73). No hay efectos bajados para esto."
+}

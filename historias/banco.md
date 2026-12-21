@@ -305,7 +305,7 @@ Conteo: 9 de carril "trampas del fútbol" (1 a 9) y 5 de "fútbol argentino absu
 
 ## 10. La elección de la AFA que terminó 38 a 38 con 75 votantes (2015)
 
-> **Completada el 2026-12-21** (final, citas reales, contradicciones y "cuidado", con sus links): `videos/003-afa-38-38/ficha.md`. Donde difiera de lo de abajo, manda esa. Ojo: Tapia no fue elegido "por unanimidad" (40 votos de 43) y lo de la FIFA fue un comité de normalización, no una intervención.
+> **Completada el 2026-12-21** (final, citas reales, contradicciones y "cuidado", con sus links): `videos/004-afa-38-38/ficha.md`. Donde difiera de lo de abajo, manda esa. Ojo: Tapia no fue elegido "por unanimidad" (40 votos de 43) y lo de la FIFA fue un comité de normalización, no una intervención.
 - **Fuerza:** 5/5 (cara sí: Segura y Tinelli · pierde algo sí: la presidencia de la AFA · giro sí: no se pudo repetir porque dos ya se habían ido · asado sí · hincha argentino sí)
 - **El puente argentino:** es la AFA: no hace falta puente.
 - **Carril:** argentino absurdo

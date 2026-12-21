@@ -23,7 +23,7 @@ Vos dirigís (Sonnet). Lo que se construye lo hace el agente `constructor` (Opus
 
 - Sin narrador en pantalla: voz en off.
 - Estilo 3: marionetas 2D por capas, todo SVG/HTML + GSAP, sin Three.js.
-- Videos de 1 a 2 minutos, 1080×1920 a 30 cuadros por segundo.
+- Videos de 45 a 80 segundos (hasta 90 con 4 o más giros reales), 1080×1920 a 30 cuadros por segundo.
 
 ## Pasos
 
@@ -44,7 +44,7 @@ Vos dirigís (Sonnet). Lo que se construye lo hace el agente `constructor` (Opus
 
 - Paquetes solo con pnpm. Donde la skill de HyperFrames diga `npx hyperframes`, usá `pnpm exec hyperframes`.
 - Una dependencia nueva se le consulta a Lazar antes de instalarla, diciéndole para qué sirve.
-- Tipografía: Baloo 2 (ExtraBold para subtítulos, Bold para gráficos), ya en `motor/fuentes/baloo2/` con su licencia. Otra tipografía se baja solo con permiso de Lazar (regla 8 de `CLAUDE.md`) y se anota en `motor/fuentes/CREDITOS.md`.
+- Tipografía: Baloo 2 (ExtraBold para subtítulos, Bold para gráficos), ya en `motor/estilo3/fuentes/` con su licencia. Otra tipografía se baja solo con permiso de Lazar (regla 8 de `CLAUDE.md`) y se anota en `motor/estilo3/fuentes/CREDITOS.md`.
 - Todo determinista: el tiempo sale de HyperFrames y el azar de `motor/azar.js`.
 - Personajes y carteles propios: no se copian los dibujos de la referencia ni de nadie; ni escudos ni marcas reales.
 - Si Lazar pide un cambio, lo dice como habla ("quiero que tenga una gorra"). No le pidas términos técnicos.

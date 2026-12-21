@@ -29,10 +29,11 @@ Valen para todos los guiones. Si algo de más abajo las contradice, ganan estas.
 
 **Duración y ritmo** (Lazar, 2026-12-21, tercer mensaje):
 
-8. **Duración libre, la que pida la historia.** Lo habitual: de 45 a 80 segundos (unas 115 a 200 palabras). No se apuran ni se mutilan los detalles concretos que le dan color real a la escena (un avión que se pierde, un objeto insólito, una reacción absurda).
-9. **Escalada ("pero" / "por lo tanto").** El guion puede ser largo **solo** si cada bloque de 10 a 15 segundos trae un obstáculo, un giro o una escalada nueva. Prohibido enumerar hechos planos atados como lista ("y después…", "y además…").
+8. **Duración: de 45 a 80 segundos** (unas 115 a 200 palabras con la voz actual). Hasta 90 solo con 4 o más giros reales, declarados en la cabecera con `- Giros: N` (Lazar, en la sesión del investigador en lote). No se apuran ni se mutilan los detalles concretos que le dan color real a la escena (un avión que se pierde, un objeto insólito, una reacción absurda).
+9. **Escalada ("pero" / "por lo tanto").** El guion puede ir más allá de lo habitual **solo** si cada bloque de 10 a 15 segundos trae un obstáculo, un giro o una escalada nueva. Prohibido enumerar hechos planos atados como lista ("y después…", "y además…").
 10. **Cero spoiler anticipado.** Nunca se adelanta en la línea 2 un problema que se explica recién en la línea 9. Cada complicación se guarda para el momento exacto en que la historia choca contra ella.
 11. **Filtro de detalles.** Se conservan los detalles específicos que pintan una escena visual o absurda ("tenía que tomar un avión"). Se recortan solo las repeticiones y las frases que no escalan el conflicto.
+- **El protagonista es una persona con nombre o con rol** ("el arquero", "el presidente de la AFA"), nunca "un equipo" o "el fútbol".
 
 ## Los principios
 

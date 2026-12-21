@@ -35,7 +35,7 @@ Lo que está en la misma fila corre **en paralelo**: lanzá esos subagentes en u
 | # | Qué | Quién (agente) | Freno |
 |---|---|---|---|
 | 0 | Solo la primera vez: motor del estilo 3 (`/personaje-y-motor`) / casting de voz | `constructor` / sesión con la skill `voz` | Una vez: el motor y la voz |
-| 1 | Elegir la historia y crear la carpeta del video | `investigador` | Solo si Lazar no nombró una historia: elige él |
+| 1 | Elegir la historia y crear la carpeta del video | `investigador` (o el modo lote, ver abajo) | Solo si Lazar no nombró una historia: elige él |
 | 2 | Ganchos ‖ verificar los datos de la ficha | `guionista` ‖ `verificador` (modo A) | — |
 | 3 | Prueba en frío y juicio de los ganchos; de ahí salen los 3 finalistas | `juez` (recibe **solo** los ganchos, sin la ficha) | **Gancho:** Lazar elige entre 3 |
 | 4 | Guion entero, con el tono puesto (y el golpe ácido, si salió uno) | `guionista` | — |
@@ -45,6 +45,12 @@ Lo que está en la misma fila corre **en paralelo**: lanzá esos subagentes en u
 | 8 | Juzgar el borrador | `juez` | **Borrador:** Lazar lo mira |
 | 9 | Correcciones y export 1080×1920 | `constructor` | — |
 | 10 | Anotar todo y commit | vos | — |
+
+### Paso 1 cuando Lazar no nombró una historia (Dato)
+
+1. Ofrecele los briefs `aprobado` de `historias/historial_temas.json` y las historias del banco que no se hicieron.
+2. Si entre las dos cosas hay menos de 3, corré antes el **modo lote** de `.claude/skills/historia/SKILL.md` (sección "Si la pista es `lote`"). Lo corrés vos: un subagente no puede lanzar a otros.
+3. Si eligió un brief, la carpeta lleva `brief.json` y de ahí en adelante esa es la ficha (guionista, verificador y juez ya lo saben).
 
 ### El ciclo del juez (pasos 3, 5, 6 y 8)
 

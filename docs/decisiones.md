@@ -70,7 +70,7 @@ Lo que resolvió Claude:
 
 **`/tanda` (2026-12-21, pedido de Lazar):** varios reels a la vez, de a 10, por etapas, con un solo freno por etapa para toda la tanda. Los agentes en paralelo escriben solo en la carpeta de su video; los archivos compartidos y los números de carpeta los maneja el director. La voz y el video, de a uno. El gasto de ElevenLabs y los sonidos nuevos se aprueban en una sola hoja por tanda, con un tope de caracteres (si se pasa, se vuelve a preguntar). En la primera tanda, y cada vez que cambia el motor, el primer borrador va solo a Lazar antes de armar los demás (canario). Solo el director commitea, con rutas explícitas.
 
-Primera prueba de estas reglas con otra historia (la AFA, 38 a 38; `videos/003-afa-38-38/LEEME.md`; aprobada por Lazar: "está perfecto"): gancho elegido por el lector en frío, guion de 170 palabras (unos 65 s), sin ningún chiste armado, revisor en 0 rojos. El juez y el verificador le sacaron tres renglones de relleno, dos repeticiones y una frase que decía más que las fuentes. Falta que Lazar lo lea.
+Primera prueba de estas reglas con otra historia (la AFA, 38 a 38; `videos/004-afa-38-38/LEEME.md`; era el 003 y pasó a 004 porque el 003 es West Ham y Tevez; aprobada por Lazar: "está perfecto"): gancho elegido por el lector en frío, guion de 170 palabras (unos 65 s), sin ningún chiste armado, revisor en 0 rojos. El juez y el verificador le sacaron tres renglones de relleno, dos repeticiones y una frase que decía más que las fuentes. Falta que Lazar lo lea.
 
 ## Storytelling y ganchos (2026-12-18, en parte reemplazado por lo de arriba)
 
@@ -88,6 +88,17 @@ Primera prueba de estas reglas con otra historia (la AFA, 38 a 38; `videos/003-a
 
 ~~Pendiente antes de escribir el guion de Barbados: el minuto del gol en contra (87) y la fecha exacta (27/1/1994) tienen una sola fuente.~~ Resuelto en parte: el minuto 87 quedó con más de 2 fuentes (`videos/001-barbados/fuentes.md`, dato:1); la fecha exacta no está en el guion.
 
+## Investigador en lote (Lazar, 2026-12-21)
+
+- **El Investigador trabaja en lote:** 12 candidatos por corrida, 2 por pilar, como briefs JSON (`historias/brief_candidato.json`). El Juez los veta o los puntúa, Lazar elige entre los 3 mejores y el brief elegido le llega **intacto** al Guionista (`videos/NNN-*/brief.json`). Se corre con `/historia lote`, o solo desde `/reel` cuando el banco está corto.
+- **El esquema es el de Lazar, con un campo más:** `datos_verificados`, cada dato con sus 2 links. Así el Juez y el Guionista saben qué fuente respalda qué dato (regla dura 1).
+- **Los 6 pilares son ángulos, no carriles nuevos.** Toda historia pasa por el ADN del canal: trampa, vacío legal, avivada, mecanismo oculto o absurdo real. Si no lo tiene, el Juez la veta. Límites: `micro_tactica` solo para engaños, avivadas o trampas tácticas; `datos_contraintuitivos` solo para paradojas que exponen un sistema roto; `efecto_mariposa` solo si lo dispara un papelón, un error insólito o una avivada. Detalle en `manual/foco.md`.
+- **El absurdo se abre a todo el mundo**, con buena cuota argentina y sudamericana. La promesa del canal no cambia.
+- **Duración: de 45 a 80 segundos** para los dos formatos; reemplaza 1 a 2 minutos. Hasta 90 s solo en un Dato con 4 o más giros reales sin relleno. El motivo: retención y velocidad de producción en lote. Las reglas visuales y de animación del estilo 3 no cambian. *Que la Polémica también vaya a 45–80 s lo asumió Claude, porque Lazar pidió cambiar "el rango" de `revisar-guion`.*
+- **Historial de temas:** `historias/historial_temas.json` lista todo lo que ya se tocó (publicado, en producción, en banco, aprobado, descartado) para no repetir. `/aprender` le suma las métricas de cada pilar, y con eso los lotes siguientes reparten la cuota.
+- **Primer lote (2026-12-21):** 12 briefs, 6 aprobados por el juez. Lazar eligió **West Ham y Tevez** (CAND_001) para el video 003 (`videos/003-west-ham-tevez/brief.json`). Quedan aprobados en espera: pelota de playa (005), el Togo falso (004), el gol fantasma de Helmer (006), el príncipe de Kuwait (003) y el pase atrás (010).
+- **Validador:** `pnpm run revisar-lote <archivo>` chequea el esquema, los 6 pilares, los 3 giros, los 2 detalles, las 2 fuentes por dato y los repetidos.
+
 ## Look (elegido por Lazar, 2026-12-19)
 
 - **Sin avatar.** No hay narrador en pantalla: la voz narradora va de fondo, en off, sobre un mundo 3D con personajes planos con contorno negro. Se descartó la pelota narradora.
@@ -101,12 +112,25 @@ Primera prueba de estas reglas con otra historia (la AFA, 38 a 38; `videos/003-a
 - **Reemplaza al estilo 2.** Después de ver el borrador del reel #2, Lazar dijo que no era el estilo que quería. Eligió como vara un reel de @detrasdel_balon (Ronaldo limpiando los zapatos de Romario): "es el contenido con el que quiero salir con Dato y Gol… es fácil y rápido de hacer… no más vueltas".
 - **Qué es:** ilustración vectorial con sombreado suave, personajes de marioneta, escenarios por capas con paralaje (2.5D), subtítulos arriba letra por letra con karaoke, gráficos con rebote para cada número y la vuelta al principio al final. Todo 2D (SVG/HTML + GSAP en HyperFrames), **sin Three.js**. Reglas en `manual/animacion.md`; desarme medido en `investigacion/rea/detras-del-balon-ronaldo/desarme.md`.
 - **Muy parecido, pero nuestro:** voz rioplatense y humor ácido, personajes propios (cachetes, ojos con brillo, contorno fino), colores propios en los subtítulos y el sello "DATO". Como la referencia, la última toma es la primera y el reel vuelve a empezar solo.
-- **Duración: de 1 a 2 minutos** para los dos formatos. Reemplaza los 45–65 s (Dato) y 30–45 s (Polémica). *Reemplazada el 2026-12-21: la que pida la historia, lo habitual de 45 a 80 segundos (ver "Las reglas de Lazar").*
+- ~~**Duración: de 1 a 2 minutos** para los dos formatos.~~ Reemplazado el 2026-12-21 por 45 a 80 s, hasta 90 con 4 o más giros reales (ver "Investigador en lote" y "Las reglas de Lazar").
 - **Zonas seguras:** siguen los topes de Instagram. Los subtítulos pasan **arriba** (y 320–500), como en la referencia. Nada que haya que leer debajo de y = 1.380 ni sobre los botones de la derecha. *Lo decidió Claude; si Lazar los quiere abajo, se vuelve a la franja de abajo.*
 - **Se mantiene de los estilos anteriores:** sin narrador en pantalla, humor fuerte, reglas de actuación (nadie congelado, reacciones que escalan, sin poses en T), cámara con peso, un gag por remate, render en dos modos y todo determinista.
 - **Sonido medido** con una segunda grabación con audio (2026-12-20): mezcla a −14 LUFS, música 14 dB debajo de la voz y pareja, efectos pocos y con motivo. Reglas en `manual/animacion.md`, sección 11. La placa final de 4 s y la marca de agua de la descarga son de Instagram, no del video: el reel dura 63,3 s y vuelve a empezar solo.
-- **Tipografía de los subtítulos:** Baloo 2 ExtraBold, licencia OFL, bajada de Google Fonts con permiso de Lazar (2026-12-20). Origen en `motor/fuentes/CREDITOS.md`.
-- El motor 3D (`motor/`, estilo 2) queda archivado. Hay que armar el motor del estilo 3: es el paso 2 (`/personaje-y-motor`) otra vez.
+- El motor 3D (`motor/`, estilo 2) queda archivado.
+
+## Motor del estilo 3 (aprobado por Lazar, 2026-12-20)
+
+Paso 2 (`/personaje-y-motor`) corrido entero. Piezas en `motor/estilo3/`; qué hace cada una, en `motor/README.md`.
+
+- **La marioneta: la variante A, semi-realista** (cabeza de 1/5 del alto, la más parecida a la referencia). B (cabezona) y C (estilizada) quedan en el código como opciones, sin usarse.
+- **Ojos más reales, no de anime** (pedido de Lazar al ver el elenco): iris chico con blanco alrededor, pupila marcada y un solo brillo chico.
+- **Elenco y estadio aprobados:** "está muy bien todo: movimiento de cámara, animaciones, gestos, casi todo". El estadio va por capas, de día y de noche, y hay banca. El golpe de zoom es de 1,7× en 0,5 s y deja la cabeza en el 35 a 42 % del ancho.
+- **Kit aprobado:** subtítulos letra por letra con karaoke y los 12 gráficos con rebote ("me gustó").
+- **Letra: Baloo 2** (OFL, permiso de Lazar el 2026-12-20): ExtraBold para los subtítulos y Bold para los gráficos, los números de las camisetas y los carteles. Está en `motor/estilo3/fuentes/` con sus créditos. Se probó primero Fredoka en los pilotos; **Lazar eligió Baloo 2 mirando las dos lado a lado (2026-12-21)** y Fredoka se descartó.
+- **Los pilotos se hicieron con historias que ya teníamos** (pedido de Lazar): los primeros 13 a 15 s de Barbados y de River-Boca, con las voces reales. Están en `motor/pruebas/estilo3-piloto-*`. Lazar aprobó el motor con esos dos pilotos.
+- **El subtítulo resume la voz solo sacando muletillas** ("dale", "eh", "bueno"). Los artículos y los conectores no se sacan, y **una cita entre comillas no se toca nunca**: en el primer piloto salió "Es torneo más importante" y lo frenó Claude.
+- Render: un piloto de 15 s sale en ~40 s en borrador y ~1 min en final (1080×1920). Es entre 15 y 30 veces más rápido que el estilo 1, que tardaba ~2 s por cuadro.
+
 
 ## Formatos y actualidad (Lazar, 2026-12-19)
 
@@ -126,7 +150,7 @@ Primera prueba de estas reglas con otra historia (la AFA, 38 a 38; `videos/003-a
 
 - Rigor: nunca inventar datos, fechas, citas ni resultados. Lo no verificado se dice.
 - Las 3 puertas binarias (sección 4.1).
-- El arco de 7 etapas (sección 4.2) como chequeo. El molde principal sale de `investigacion/hoja-de-reglas.md`; la duración es de 1 a 2 minutos desde el estilo 3.
+- El arco de 7 etapas (sección 4.2) como chequeo. El molde principal sale de `investigacion/hoja-de-reglas.md`; la duración es de 45 a 80 segundos desde el 2026-12-21 (antes, 1 a 2 minutos con el estilo 3).
 - Lenguaje concreto y lista negra (sección 4.3).
 - La numeración de la serie va solo en pantalla.
 - No copiar el melodrama de Elefutbol.

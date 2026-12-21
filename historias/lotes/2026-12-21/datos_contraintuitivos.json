@@ -1,0 +1,187 @@
+[
+  {
+    "id": "CAND_007",
+    "pilar": "datos_contraintuitivos",
+    "titulo_interno": "Middlesbrough 1996/97: se bajó de un partido, le sacaron 3 puntos y descendió por 2",
+    "gancho_bruto": "En 1996 el Middlesbrough se negó a jugar un partido porque tenía 23 jugadores afuera, le sacaron 3 puntos y bajó a segunda por dos.",
+    "contexto_verificado": {
+      "anio": 1996,
+      "competencia_o_entidad": "Premier League 1996/97 (Inglaterra)",
+      "protagonistas": ["Middlesbrough", "Bryan Robson (técnico)", "Keith Lamb (gerente general)", "Blackburn Rovers", "Coventry City"]
+    },
+    "escalada_narrativa": [
+      "Giro 1: El 21 de diciembre de 1996 el Middlesbrough suspende a último momento su partido en Blackburn: dice que tiene 23 jugadores afuera por lesión o enfermedad.",
+      "Giro 2: Pero la Premier League no lo había autorizado y las reglas obligan a cumplir los partidos: un tribunal le saca 3 puntos y le cobra una multa de 50.000 libras.",
+      "Giro 3: Apelan y la apelación ante la FA se rechaza en marzo de 1997: los 3 puntos no vuelven.",
+      "Giro 4: En la última fecha empatan 1 a 1 en Leeds y terminan descendidos a solo 2 puntos de la salvación, con 3 puntos descontados: el castigo por no jugar un partido fue lo que los mandó a segunda.",
+      "Giro 5: Para colmo, esa misma temporada pierden las dos finales de copa: la Copa de la Liga con Leicester (en el desempate) y la FA Cup con Chelsea."
+    ],
+    "detalles_cinematograficos": [
+      "El gerente general anunciando en la conferencia del viernes que el partido está suspendido",
+      "Un marcador con 23 casilleros tachados (los jugadores que no estaban)",
+      "La tabla de posiciones con el descuento de 3 puntos pegado como una multa de tránsito",
+      "El 1 a 1 de la última fecha en Leeds que los deja a 2 puntos de salvarse"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "La Premier League y su castigo desproporcionado: el reglamento que descuenta tres puntos por faltar a un partido a un equipo que no podía armar once. También el club, que decidió suspender sin que nadie lo autorizara. Nunca la salud de los jugadores.",
+    "viabilidad_animacion": "Estilo 3: marionetas en la sala de prensa, número 23 que rebota y se llena de siluetas con termómetro, tabla de posiciones 2D con un sello de -3 que cae y rebota, gráfico de 39 contra 41 puntos con la brecha de 2 marcada, dos copas que se caen de la vitrina.",
+    "fuentes": [
+      "https://www.irishtimes.com/sport/blackburn-looking-for-the-points-1.118310",
+      "https://www.irishtimes.com/sport/middlesbrough-have-three-points-docked-1.22219",
+      "https://www.fourfourtwo.com/features/middlesbrough-199697-rucks-relegation-cup-finals-and-training-a-prison",
+      "https://en.wikipedia.org/wiki/1996%E2%80%9397_Middlesbrough_F.C._season"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "El Middlesbrough suspendió su partido de Premier League en Blackburn del 21 de diciembre de 1996",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/blackburn-looking-for-the-points-1.118310",
+          "https://en.wikipedia.org/wiki/1996%E2%80%9397_FA_Premier_League"
+        ]
+      },
+      {
+        "dato": "Dijo que tenía 23 jugadores no disponibles por lesión o enfermedad",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/blackburn-looking-for-the-points-1.118310",
+          "https://www.fourfourtwo.com/features/middlesbrough-199697-rucks-relegation-cup-finals-and-training-a-prison"
+        ]
+      },
+      {
+        "dato": "El anuncio lo hizo el gerente general Keith Lamb en la conferencia previa del viernes",
+        "fuentes": [
+          "https://www.fourfourtwo.com/features/middlesbrough-199697-rucks-relegation-cup-finals-and-training-a-prison",
+          "https://www.irishtimes.com/sport/blackburn-looking-for-the-points-1.118310"
+        ]
+      },
+      {
+        "dato": "Un tribunal de la Premier League le descontó 3 puntos y le cobró una multa de 50.000 libras (enero de 1997)",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/middlesbrough-have-three-points-docked-1.22219",
+          "https://www.fourfourtwo.com/features/middlesbrough-199697-rucks-relegation-cup-finals-and-training-a-prison"
+        ]
+      },
+      {
+        "dato": "La apelación ante la FA fue rechazada en marzo de 1997 y los puntos no se devolvieron",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/fa-stick-to-their-decision-1.56463",
+          "https://www.fourfourtwo.com/features/middlesbrough-199697-rucks-relegation-cup-finals-and-training-a-prison"
+        ]
+      },
+      {
+        "dato": "En la última fecha empató 1 a 1 en Leeds y descendió a solo 2 puntos de la salvación",
+        "fuentes": [
+          "https://www.fourfourtwo.com/features/middlesbrough-199697-rucks-relegation-cup-finals-and-training-a-prison",
+          "https://en.wikipedia.org/wiki/1996%E2%80%9397_Middlesbrough_F.C._season"
+        ]
+      },
+      {
+        "dato": "El descuento fue de 3 puntos, es decir más que los 2 que le faltaron para salvarse",
+        "fuentes": [
+          "https://www.irishtimes.com/sport/middlesbrough-s-fate-unsure-1.70573",
+          "https://en.wikipedia.org/wiki/1996%E2%80%9397_Middlesbrough_F.C._season"
+        ]
+      },
+      {
+        "dato": "Esa temporada perdió la final de la Copa de la Liga con Leicester (1-1 y desempate 1-0) y la FA Cup 2-0 con Chelsea",
+        "fuentes": [
+          "https://www.fourfourtwo.com/features/middlesbrough-199697-rucks-relegation-cup-finals-and-training-a-prison",
+          "https://en.wikipedia.org/wiki/1996%E2%80%9397_Middlesbrough_F.C._season"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "medio. Las fuentes discrepan en si el club consultó o no a la Premier League antes de suspender (Irish Times: no la consultó; Wikipedia: la liga dejó la decisión al club; rsssf: la consultó), por eso el brief no afirma nada sobre eso. Las fuentes discrepan también en la cantidad de jugadores aptos (17 o 14); solo se usa el 23 de no disponibles. El partido pendiente se jugó el 8 de mayo de 1997 (0-0 según Wikipedia y Statmuse); no está en el brief porque otra búsqueda lo describió como la revancha regular. Comprobar contra la tabla final antes de afirmar cuántos puntos exactos sumaban Coventry (41) y Boro (39 ya descontados)."
+  },
+  {
+    "id": "CAND_008",
+    "pilar": "datos_contraintuitivos",
+    "titulo_interno": "Mundial 2018: Japón pasó perdiendo y Senegal quedó afuera por las amarillas",
+    "gancho_bruto": "En el Mundial 2018, Japón perdió 1 a 0 y pasó de ronda; Senegal también perdió 1 a 0 y quedó eliminado por dos tarjetas amarillas.",
+    "contexto_verificado": {
+      "anio": 2018,
+      "competencia_o_entidad": "Mundial de Rusia 2018, Grupo H",
+      "protagonistas": ["Japón", "Senegal", "Polonia", "Colombia"]
+    },
+    "escalada_narrativa": [
+      "Giro 1: Japón y Senegal terminan el Grupo H igualados en todo: puntos, diferencia de gol, goles a favor y resultado entre ellos.",
+      "Giro 2: Queda un último criterio de desempate: el fair play, que cuenta las tarjetas amarillas. Japón tuvo 4 y Senegal 6.",
+      "Giro 3: Con 10 minutos por jugar, Japón pierde 1 a 0 con Polonia y Senegal pierde 1 a 0 con Colombia: si nadie convierte, pasa Japón.",
+      "Giro 4: Japón deja de atacar y se pasa la pelota sin querer el empate, mientras Senegal necesita un gol que no llega.",
+      "Giro 5: Resultado: Senegal es el primer equipo de la historia de los Mundiales eliminado por fair play y Japón avanza a octavos perdiendo."
+    ],
+    "detalles_cinematograficos": [
+      "Dos tablas idénticas con una fila de amarillas: 4 contra 6",
+      "Dos partidos en pantalla dividida, los dos 1 a 0, con relojes que bajan a la vez",
+      "Jugadores japoneses pasándose la pelota sin avanzar mientras corre el reloj",
+      "Un casillero de desempate tras otro que se tacha, hasta el último: las tarjetas"
+    ],
+    "cita_textual_verificada": {
+      "autor": null,
+      "texto": null,
+      "fuente_url": null
+    },
+    "blanco_acido_sugerido": "El reglamento de desempate de la FIFA, que premia al que se porta bien aunque pierda y castiga al que quiso ganar. También el truco de Japón de no atacar para cuidar el resultado. Nunca un chiste sobre el físico o el origen de nadie.",
+    "viabilidad_animacion": "Estilo 3: pizarra 2D con la lista de criterios de desempate que se tachan uno por uno con rebote, dos tablas con 4 y 6 amarillas, pantalla dividida con los dos 1 a 0 y los relojes, marionetas japonesas pasándose la pelota en cámara lenta y un sello 'FAIR PLAY' que cae sobre Senegal.",
+    "fuentes": [
+      "https://fourfourtwo.com/news/japan-pip-senegal-fair-play-make-world-cup-history",
+      "https://www.dawn.com/news/1416659",
+      "https://sports.yahoo.com/group-h-drama-sees-colombia-senegal-eliminated-obscure-tiebreaker-155503731.html",
+      "https://www.si.com/soccer/2018/06/28/japan-senegal-eliminated-fair-play-tiebreaker-rule-world-cup"
+    ],
+    "datos_verificados": [
+      {
+        "dato": "Japón y Senegal terminaron igualados en puntos, diferencia de gol, goles a favor y resultado entre ellos",
+        "fuentes": [
+          "https://www.dawn.com/news/1416659",
+          "https://sports.yahoo.com/group-h-drama-sees-colombia-senegal-eliminated-obscure-tiebreaker-155503731.html"
+        ]
+      },
+      {
+        "dato": "Japón tuvo 4 amarillas en la fase de grupos y Senegal 6",
+        "fuentes": [
+          "https://fourfourtwo.com/news/japan-pip-senegal-fair-play-make-world-cup-history",
+          "https://www.dawn.com/news/1416659"
+        ]
+      },
+      {
+        "dato": "Japón perdió 1 a 0 con Polonia y Senegal perdió 1 a 0 con Colombia, el 28 de junio de 2018",
+        "fuentes": [
+          "https://fourfourtwo.com/news/japan-pip-senegal-fair-play-make-world-cup-history",
+          "https://www.si.com/soccer/2018/06/28/japan-senegal-eliminated-fair-play-tiebreaker-rule-world-cup"
+        ]
+      },
+      {
+        "dato": "El fair play (tarjetas) es el sexto criterio de desempate; después solo queda el sorteo",
+        "fuentes": [
+          "https://sports.yahoo.com/group-h-drama-sees-colombia-senegal-eliminated-obscure-tiebreaker-155503731.html",
+          "https://www.si.com/soccer/2018/06/28/japan-senegal-eliminated-fair-play-tiebreaker-rule-world-cup"
+        ]
+      },
+      {
+        "dato": "Con unos 10 minutos por jugar Japón perdía 1-0 con Polonia y Senegal 0-1 con Colombia, así que Japón pasaba si nada cambiaba",
+        "fuentes": [
+          "https://www.dawn.com/news/1416659",
+          "https://fourfourtwo.com/news/japan-pip-senegal-fair-play-make-world-cup-history"
+        ]
+      },
+      {
+        "dato": "Japón dejó de atacar y se pasó la pelota sin intentar convertir hasta el final",
+        "fuentes": [
+          "https://fourfourtwo.com/news/japan-pip-senegal-fair-play-make-world-cup-history",
+          "https://sports.yahoo.com/group-h-drama-sees-colombia-senegal-eliminated-obscure-tiebreaker-155503731.html"
+        ]
+      },
+      {
+        "dato": "Senegal fue el primer equipo eliminado de un Mundial por el criterio de fair play",
+        "fuentes": [
+          "https://www.dawn.com/news/1416659",
+          "https://www.si.com/soccer/2018/06/28/japan-senegal-eliminated-fair-play-tiebreaker-rule-world-cup"
+        ]
+      }
+    ],
+    "nivel_riesgo_factual": "bajo. Un reporte (Business Insider) da 5 y 3 amarillas en lugar de 6 y 4, pero FourFourTwo, Dawn y Yahoo coinciden en 4 y 6. Los minutos exactos de los goles no están en el brief. Los abucheos del público figuran solo en Dawn, por eso no se usan. La fecha en que la FIFA introdujo el criterio (octubre de 2016) no se verificó con 2 fuentes, no se usa. Historia conocida entre hinchas, pero no en el historial."
+  }
+]

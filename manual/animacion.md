@@ -14,7 +14,7 @@ Ilustración vectorial plana con sombreado suave. Personajes de marioneta (cada 
 
 ## 1. Formato y zonas seguras
 
-- **1080×1920, 30 cuadros por segundo, de 45 a 80 segundos lo habitual** (Lazar, 2026-12-21; antes de 1 a 2 minutos). La referencia dura 63 s de historia; arriba de 90 s, cada tramo tiene que ganarse su lugar.
+- **1080×1920, 30 cuadros por segundo, de 45 a 80 segundos** (Lazar, 2026-12-21; hasta 90 s solo con 4 o más giros reales). La referencia dura 63 s de historia.
 - **La voz y la acción arrancan en el cuadro 0.** No hay intro ni logo.
 - **Zonas** (en 1080×1920; los topes de Instagram que ya usábamos siguen):
 
@@ -103,8 +103,8 @@ Tres movimientos y el corte. Nada más.
 ## 7. Subtítulos
 
 - **Lugar:** arriba, primera línea centrada en y ≈ 370 y segunda en ≈ 440. Ancho máximo 900 px, centrado. Hasta 2 líneas, de 3 a 6 palabras cada una.
-- **Letra:** **Baloo 2 ExtraBold** (`motor/fuentes/baloo2/`), cuerpo de ~62 px y espaciado entre letras de +3 %. Crema `#F8F4E6` con sombra suave hacia abajo (4 px, desenfoque de 6 px, negro al 45 %). **Sin borde duro.** Detrás va un **velo** azul oscuro que baja desde arriba (opaco al 35 % arriba, transparente hacia y ≈ 600) para que se lea sobre la hinchada.
-  - Es la más parecida a la de la referencia (licencia libre OFL, permiso de Lazar el 2026-12-20; origen en `motor/fuentes/CREDITOS.md`). Los textos chicos de los gráficos van en Baloo 2 Bold.
+- **Letra:** sans redondeada muy gruesa, con cuerpo de ~62 px y espaciado +3 %. Crema `#F8F4E6` con sombra suave hacia abajo (4 px, desenfoque de 6 px, negro al 45 %). **Sin borde duro.** Detrás va un **velo** azul oscuro que baja desde arriba (opaco al 35 % arriba, transparente hacia y ≈ 600) para que se lea sobre la hinchada.
+  - **Tipografía:** **Baloo 2 ExtraBold** (redondeada, licencia OFL; permiso de Lazar el 2026-12-20; `motor/estilo3/fuentes/`), cuerpo de 62 px y espaciado +3 %. Los textos chicos de los gráficos, los números de las camisetas y los carteles van en Baloo 2 Bold. Lazar la eligió contra Fredoka el 2026-12-21.
 - **Entrada letra por letra, con la voz:** cada palabra entra cuando se dice (sale de `tiempos.json`). Cada letra sube ~25 px desde abajo, entra girada ±12°, al 60 % de su tamaño y transparente, y se acomoda en 4 cuadros con un rebote chico (`back.out`). Entre letra y letra, 1 cuadro: se ve una ola.
 - **Karaoke:** la palabra que se está diciendo va **amarilla** `#FFD21A` y un 8 % más grande. Cuando arranca la siguiente, vuelve a crema y a su tamaño en 3 cuadros. **La última palabra de la frase queda amarilla durante la pausa.** Por eso, en el guion, la palabra clave va al final de la frase.
 - **Maquetado fijo:** cada palabra aparece en su lugar final. La línea nunca se re-centra mientras se escribe.
@@ -159,7 +159,7 @@ Esto es lo que Lazar ama de la referencia. Un borrador sin la mayoría de esto n
 ## 10. Ritmo y guion visual
 
 - **Una idea por frase, una imagen por frase.** Antes de animar se arma la **escaleta**: una fila por frase con escena, cámara, acción, gráfico y gag. El constructor arma el video desde la escaleta y el kit, no desde cero.
-- **Voz:** la referencia va a **2,8 palabras por segundo** (3,1 sin contar pausas). De 1 a 2 minutos son unas 170 a 330 palabras. Nuestra voz (`motor/voz.json`) ya va a 2,86: el mismo ritmo.
+- **Voz:** la referencia va a **2,8 palabras por segundo** (3,1 sin contar pausas). De 45 a 80 segundos son unas 130 a 230 palabras. Nuestra voz (`motor/voz.json`) ya va a 2,86: el mismo ritmo.
 - **Pausas:** cortas y entre frases (0,3–0,5 s), nunca adentro de una frase. Una sola pausa larga (~1 s) en el momento de mirar algo: en la referencia, después de "Era 1994." con la foto en pantalla.
 - **Un gráfico o un golpe visual cada 3 a 5 s.** En cada remate, un gag o un golpe (corte seco, cara nueva, objeto que cae, sello).
 

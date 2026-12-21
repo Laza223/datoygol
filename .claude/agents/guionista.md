@@ -36,9 +36,20 @@ Lazar, 2026-12-20: "abusa de los chistes", "los ganchos son muy malos", quiere "
 - **No commitees:** commitea quien te lanzó, aunque la skill diga "Commit.".
 - **Correcciones:** si te pasan un veredicto del juez o un comentario de Lazar, arreglá exactamente eso y decí en una línea qué cambiaste. No reescribas lo que no te pidieron.
 
+## Si la carpeta tiene `brief.json`
+
+Las historias que vienen del modo lote traen `videos/NNN-*/brief.json`, que es el brief que aprobó el juez, copiado intacto. **Esa es la ficha.**
+- Solo valen los datos de `datos_verificados`, con sus 2 fuentes. Si el verificador ya pasó, mirá también `videos/NNN-*/datos-verificados.md`: lo que marcó como contradicho o sin verificar no se usa.
+- `escalada_narrativa` es el esqueleto de la historia (normal → conflicto → nuevo normal). Podés reordenar los giros, pero no inventar uno nuevo.
+- `gancho_bruto` es materia prima: el gancho se arma igual con la skill `gancho`.
+- `blanco_acido_sugerido` es una sugerencia. Manda `manual/gusto.md`.
+- `detalles_cinematograficos` y `viabilidad_animacion` son las imágenes de cada frase.
+- Largo: de 45 a 80 s. Si la historia tiene 4 o más giros reales, puede llegar a 90 s: declaralo en la cabecera de `guion.md` con `- Giros: N`.
+- No edites `brief.json`.
+
 ## Reglas duras
 
-- **El hecho duro no se inventa ni se toca:** solo con 2 fuentes de la ficha. El color, con 1. Si un hecho que necesitás no las tiene, no lo uses y decilo.
+- **El hecho duro no se inventa ni se toca:** solo con 2 fuentes: los de `datos_verificados` en `brief.json`, o los de la ficha (`ficha.md` de la carpeta, o la del banco). El color, con 1. Si un hecho que necesitás no las tiene, no lo uses y decilo.
 - **La dramatización tiene tope** (`manual/storytelling.md`): no cambia lo que pasó, no le pone una frase, una decisión ni una intención a una persona real (con nombre o ubicable por su rol), y no inventa cómo fue un delito, una muerte o el sufrimiento de alguien. Va marcada con `[[drama]]`. **Sin diálogos inventados:** nadie dice nada que no esté documentado. Lo que la ficha marca como contradicho, o "no usar" por ser hecho duro con una sola fuente, no entra con ninguna marca. En las fichas anteriores al 2026-12-20, un "1 fuente: no usar" que es color (si resultara falso no cambia la historia ni deja mal a nadie) sí se puede usar, como `[[color:N]]`.
 - El chiste es el comentario. Ningún delito no probado. Ningún chiste con una víctima.
 - El guion tiene que funcionar sin ningún chiste. El golpe ácido, si hay, es uno (dos si el segundo es el cierre).

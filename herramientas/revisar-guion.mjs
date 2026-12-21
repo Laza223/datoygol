@@ -18,9 +18,10 @@ const LISTA_NEGRA = [
 ];
 const PPS_PROVISORIO = 2.8; // palabras por segundo si todavía no hay voz elegida
 // Largo según el formato (manual/formatos.md). El guion lo declara en su cabecera: "- Formato: Polémica".
-const LARGOS = { dato: [40, 120], polemica: [40, 120] }; // fuera de esto, rojo. Lo habitual: de 45 a 80 s (Lazar, 2026-12-21)
-
-const LARGO_QUE_AVISA = 80; // segundos; más que esto vale solo si cada bloque de 10 a 15 s escala (manual/storytelling.md, regla 9)
+const LARGOS = { dato: [45, 80], polemica: [45, 80] }; // 45 a 80 s (Lazar, 2026-12-21)
+// Un Dato con 4 o más giros reales puede llegar a 90 s: lo declara en la cabecera con "- Giros: N".
+const TOPE_GIROS = 90;
+const GIROS_MIN_TOPE = 4;
 
 const args = process.argv.slice(2);
 const limpio = args.includes("--limpio");
@@ -286,7 +287,10 @@ if (existsSync(rutaVoz)) {
   }
 }
 const esPolemica = /^\s*-?\s*Formato:\s*Pol[eé]mica/im.test(texto);
-const [MIN_SEG, MAX_SEG] = esPolemica ? LARGOS.polemica : LARGOS.dato;
+const [MIN_SEG, MAX_BASE] = esPolemica ? LARGOS.polemica : LARGOS.dato;
+const giros = Number((cabecera.match(/^\s*-?\s*Giros:\s*(\d+)/im) || [])[1] || 0);
+const conTopeGiros = !esPolemica && giros >= GIROS_MIN_TOPE;
+const MAX_SEG = conTopeGiros ? TOPE_GIROS : MAX_BASE;
 const total = lineas.reduce((a, l) => a + palabras(l), 0);
 const dichas = lineas.reduce((a, l) => a + palabrasDichas(l), 0);
 const seg = dichas / pps;
@@ -296,13 +300,9 @@ if (seg < MIN_SEG || seg > maxSeg) {
   (provisorio ? avisos : errores).push(
     `Largo: ${total} palabras (${dichas} dichas, con los números como se pronuncian), unos ${seg.toFixed(0)} segundos${nota}. Tiene que quedar entre ${MIN_SEG} y ${maxSeg}.`,
   );
-} else {
-  ok.push(`Largo: ${total} palabras (${dichas} dichas, con los números como se pronuncian), unos ${seg.toFixed(0)} segundos${nota}.`);
-  if (seg > LARGO_QUE_AVISA)
-    avisos.push(
-      `Pasa de ${LARGO_QUE_AVISA} segundos: vale solo si cada bloque de 10 a 15 segundos trae un obstáculo, un giro o una escalada. ¿Cuál no escala?`,
-    );
-}
+} else ok.push(`Largo: ${total} palabras (${dichas} dichas, con los números como se pronuncian), unos ${seg.toFixed(0)} segundos${nota}.`);
+if (conTopeGiros && seg > MAX_BASE)
+  avisos.push(`Pasa de ${MAX_BASE} s porque declara ${giros} giros (tope ${TOPE_GIROS} s): vale solo si cada bloque de 10 a 15 segundos trae un obstáculo, un giro o una escalada.`);
 
 // Hechos en lista: muchas oraciones que arrancan con "y después", "y además", "además", "después" o "también"
 const enLista = lineas.filter((l) => /^(y\s+)?(despu[eé]s|adem[aá]s|tambi[eé]n)\b/i.test(sinMarcas(l)));

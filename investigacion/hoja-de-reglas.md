@@ -44,7 +44,7 @@ Sale de medir el canal Ricks Clips: vistas y duración de sus últimos 45 videos
 - La historia arranca con **alguien haciendo algo que parece una locura en una cancha**, no con el dato.
 - **Lo que dice alguien de la historia** (el hincha de atrás, el dirigente, el relator) sirve para que el que mira se sienta adentro. *Cambió el 2026-12-20: ya no es obligación ni el lugar fijo de un dardo; ver `manual/humor.md`.*
 - **El mecanismo de la trampa se muestra al final**, metiéndose adentro: el reglamento abierto, la tabla, lo que veía el árbitro.
-- Apuntar a **45–65 segundos**, no a 35–45 como decía el contexto maestro. *Desde el estilo 3 (2026-12-20) la duración es de 1 a 2 minutos: ver `manual/formatos.md`.*
+- Apuntar a **45–65 segundos**, no a 35–45 como decía el contexto maestro. *Desde el 2026-12-21 la duración es de 45 a 80 segundos (antes, 1 a 2 minutos con el estilo 3): ver `manual/formatos.md`.*
 
 ## De qué estoy menos seguro
 

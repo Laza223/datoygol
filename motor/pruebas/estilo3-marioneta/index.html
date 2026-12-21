@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>estilo3-marioneta</title>
+<!-- Prueba de la marioneta del estilo 3 (manual/animacion.md, sección 4). La escena va en escena.js;
+     el motor es una copia: node motor/herramientas/copiar-motor.mjs motor/pruebas/estilo3-marioneta --estilo3 -->
+<style>
+  html, body { margin: 0; background: #000; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Montserrat", sans-serif; }
+  .capa { position: absolute; inset: 0; }
+  .capa svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #fondo { z-index: 1; }
+  .toma { z-index: 2; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="estilo3-marioneta" data-start="0" data-duration="18" data-width="1080" data-height="1920" data-fps="30">
+  <div id="fondo" class="clip capa" data-start="0" data-duration="18" data-track-index="1" data-track-kind="graphics" data-layout-allow-overflow>
+    <svg id="svg-fondo" viewBox="0 0 1080 1920" width="1080" height="1920"></svg>
+  </div>
+  <div id="a-cerca" class="clip capa toma" data-start="0" data-duration="4" data-track-index="2" data-track-kind="graphics" data-layout-allow-overflow>
+    <svg id="svg-a-cerca" viewBox="0 0 1080 1920" width="1080" height="1920"></svg>
+  </div>
+  <div id="a-entero" class="clip capa toma" data-start="4" data-duration="2" data-track-index="2" data-track-kind="graphics" data-layout-allow-overflow>
+    <svg id="svg-a-entero" viewBox="0 0 1080 1920" width="1080" height="1920"></svg>
+  </div>
+  <div id="b-cerca" class="clip capa toma" data-start="6" data-duration="4" data-track-index="2" data-track-kind="graphics" data-layout-allow-overflow>
+    <svg id="svg-b-cerca" viewBox="0 0 1080 1920" width="1080" height="1920"></svg>
+  </div>
+  <div id="b-entero" class="clip capa toma" data-start="10" data-duration="2" data-track-index="2" data-track-kind="graphics" data-layout-allow-overflow>
+    <svg id="svg-b-entero" viewBox="0 0 1080 1920" width="1080" height="1920"></svg>
+  </div>
+  <div id="c-cerca" class="clip capa toma" data-start="12" data-duration="4" data-track-index="2" data-track-kind="graphics" data-layout-allow-overflow>
+    <svg id="svg-c-cerca" viewBox="0 0 1080 1920" width="1080" height="1920"></svg>
+  </div>
+  <div id="c-entero" class="clip capa toma" data-start="16" data-duration="2" data-track-index="2" data-track-kind="graphics" data-layout-allow-overflow>
+    <svg id="svg-c-entero" viewBox="0 0 1080 1920" width="1080" height="1920"></svg>
+  </div>
+</div>
+<script src="motor/lib/gsap.min.js"></script>
+<script type="module">
+  import { iniciar } from "./escena.js";
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  iniciar(tl);
+  window.__timelines["estilo3-marioneta"] = tl;
+</script>
+</body>
+</html>

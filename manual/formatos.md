@@ -6,7 +6,7 @@ Lo decidió Lazar el 2026-12-19: dos formatos. Lo que busca es "llenar de polém
 
 - **Qué es:** una historia loca y verdadera, contada con humor ácido y seco (`manual/humor.md`).
 - **Molde:** gancho de choque → qué se jugaba → segundo gancho → la regla rara → el caos → cómo terminó → cierre seco. Cómo se escribe está en `manual/storytelling.md`; la vara es `manual/guion-vara.md`.
-- **Duración:** la que pida la historia; lo habitual, de 45 a 80 segundos (Lazar, 2026-12-21; antes de 1 a 2 minutos). Más de 80 solo si cada bloque de 10 a 15 segundos escala.
+- **Duración:** de 45 a 80 segundos (Lazar, 2026-12-21: retención y velocidad de producción en lote). Hasta 90 s solo si la historia tiene 4 o más giros reales y cada bloque escala (el guion lo declara con `- Giros: N`). Antes: 1 a 2 minutos (estilo 3, 2026-12-20) y 45 a 65 s.
 - **Cierre:** una sentencia seca, sin pedido; en pantalla, que nos sigan (`manual/cta.md`).
 
 ## 2. Polémica
@@ -19,7 +19,7 @@ Lo decidió Lazar el 2026-12-19: dos formatos. Lo que busca es "llenar de polém
   4. **Opinión venenosa del narrador**, que toma partido sin guardarse nada.
   5. **Cierre con pólvora:** la postura picante es la última frase. Sin pregunta de encuesta ni pedido.
 - **Humor:** igual que en el Dato: cara de piedra, como mucho un golpe ácido (dos si el segundo es el cierre) y sin comparaciones traídas de otro mundo (`manual/humor.md`). La cargada a una hinchada vale.
-- **Duración:** la que pida la historia; lo habitual, de 45 a 80 segundos (Lazar, 2026-12-21; antes de 1 a 2 minutos). Con más tiempo entran más datos de cada lado, siempre con 2 fuentes.
+- **Duración:** de 45 a 80 segundos (2026-12-21; antes 1 a 2 minutos y 30 a 45 s). El tope de 90 s por giros es solo del Dato. Cada dato de cada lado, siempre con 2 fuentes.
 - **Imagen:** escenas simples y reutilizables (tribuna, dos hinchas discutiendo, marcador, comparación lado a lado), para producir rápido.
 - **Cierre:** en voz, la postura del narrador; en pantalla, que nos sigan; la pregunta va escrita en el comentario fijado.
 

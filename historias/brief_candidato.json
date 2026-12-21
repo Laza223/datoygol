@@ -1,0 +1,40 @@
+{
+  "id": "CAND_001",
+  "pilar": "reglas_raras | futbol_bizarro | polemicas_reglamentarias | datos_contraintuitivos | efecto_mariposa | micro_tactica",
+  "titulo_interno": "AFA 2015: 75 votantes, 76 votos y el empate 38 a 38",
+  "gancho_bruto": "En 2015 votaron 75 dirigentes para elegir presidente de la AFA y empataron 38 a 38.",
+  "contexto_verificado": {
+    "anio": 2015,
+    "competencia_o_entidad": "Asamblea Extraordinaria de la AFA",
+    "protagonistas": ["Luis Segura", "Marcelo Tinelli", "Claudio Tapia"]
+  },
+  "escalada_narrativa": [
+    "Giro 1: Al abrir la urna con 75 asambleístas, aparecen 76 votos y el resultado queda 38 a 38.",
+    "Giro 2: Descubren un sobre con dos boletas pegadas que se contaron por separado.",
+    "Giro 3: Quieren votar de nuevo en el acto, pero dos dirigentes ya se fueron (uno a tomar un avión).",
+    "Giro 4: Intentan votar a mano alzada, el estatuto lo bloquea, entra un comité de la FIFA y recién en 2017 asume un tercer candidato único."
+  ],
+  "detalles_cinematograficos": [
+    "Un sobre con dos boletas pegadas",
+    "El dirigente de Crucero del Norte yéndose al aeropuerto",
+    "La votación final de 2017 con 43 votantes y 43 votos exactos"
+  ],
+  "cita_textual_verificada": {
+    "autor": "Nombre y cargo exacto (o null si no hay cita confirmada en fuente)",
+    "texto": "Cita exacta o null",
+    "fuente_url": "URL verificada o null"
+  },
+  "blanco_acido_sugerido": "El contraste seco entre el papelón del 38 a 38 con 75 votantes y que dos años después hayan logrado contar 43 de 43.",
+  "viabilidad_animacion": "Urna con sobres, marcador imposible 38-38 sobre 75, zoom al sobre doble, silueta con valija rumbo al avión.",
+  "fuentes": [
+    "https://fuente-verificable-1...",
+    "https://fuente-verificable-2..."
+  ],
+  "datos_verificados": [
+    {
+      "dato": "Un dato concreto del gancho, de un giro o de un detalle (fecha, cifra, nombre, resultado)",
+      "fuentes": ["https://fuente-independiente-1...", "https://fuente-independiente-2..."]
+    }
+  ],
+  "nivel_riesgo_factual": "bajo | medio (si algún detalle es dudoso, especificar acá)"
+}

@@ -1,6 +1,35 @@
 # El motor de Dato y Gol
 
-> **Desde el 2026-12-20 manda el estilo 3** (marionetas 2D por capas, sin Three.js): `manual/animacion.md`. Sus piezas van en `motor/estilo3/` y todavía no están armadas (paso 2, `/personaje-y-motor`). Todo lo de abajo es el motor 3D de los estilos 1 y 2: queda **archivado** como referencia. Ya está la tipografía de los subtítulos: `fuentes/baloo2/` (ver `fuentes/CREDITOS.md`). Del estilo 3 se reusan `azar.js`, las herramientas de voz (`voz:tiempos`), de armado (`video:armar`) y de render (`video:borrador`, `video:final`).
+> **Desde el 2026-12-20 manda el estilo 3** (marionetas 2D por capas, sin Three.js): `manual/animacion.md`. Sus piezas están en `motor/estilo3/` (abajo). Lazar aprobó el motor el 2026-12-20 (paso 2, `/personaje-y-motor`). Todo lo que viene después de la sección del estilo 3 es el motor 3D de los estilos 1 y 2: queda **archivado** como referencia. Del estilo 3 se reusan `azar.js`, las herramientas de voz (`voz:tiempos`), de armado (`video:armar`) y de render (`video:borrador`, `video:final`).
+
+## Estilo 3 (marionetas 2D por capas), desde 2026-12-20
+
+Todo es SVG y HTML con GSAP adentro de HyperFrames. Cada pieza dibuja desde el segundo `t` (con `reloj.js`) y saca el azar de `azar.js`, así el mismo cuadro sale siempre igual. Cada archivo explica cómo se usa en su encabezado.
+
+| Archivo | Qué hace | Cómo se usa |
+|---|---|---|
+| `estilo3/marioneta.js` | El jugador por partes con bisagras: cabeza, torso, brazo y antebrazo con la mano, muslo y pierna con el botín. Tiene sombreado suave, contorno fino del color de cada pieza y nuestra cara (cachetes, ojos con un solo brillo). **Variante A de serie**; B y C quedan como opciones. Caras: `normal`, `sonrisa`, `risa`, `canchero`, `sorpresa`, `furia`, `sudor`, `llanto`. Vistas: frente, espaldas y perfil, con dos cuadros a tres cuartos al darse vuelta. Poses: de pie, sentado y caminar. Ropa: camiseta (también con `diseno` "banda" o "franja") o traje. Pelos: corto, rulos, rapado, jopo, largo y pelado. Opcionales: barba y anteojos. Parpadea, respira y mueve la cabeza solo. | `crearMarioneta({ variante: "A", piel, pelo, camiseta, numero, barba, anteojos, semilla })`, luego `m.pose.*`, `m.caras([[t, estado]])` y `m.mano(lado)` |
+| `estilo3/escenario.js` | El estadio en 7 capas con su profundidad: cielo 0, hinchada 0,025, cartel 0,3, cercana 0,6, pasto 0,85, personajes 1 y frente 1,3. Hay versión de día y de noche (reflectores con halo). La hinchada es una textura de multitud apagada, con banderas que flamean; las nubes derivan. El cartel dice lugar y año. La capa cercana puede ser el arco o la banca. Equipos inventados en `EQUIPOS`. | `crearEstadio(svg, { hora, cartel, cercana })` → `capas`, `lista`, `actualizar(t)`; `crearBanca(capa, ...)` |
+| `estilo3/camara.js` | Corte seco, cámara quieta, empuje lento y golpe de zoom (0,3–0,6 s, `power3.inOut`, con un giro que se acomoda), con paralaje por capa. Avisa su zoom a cada capa para que los contornos no engorden. | `crearCamara(estadio.lista)` → `encuadre`, `corte`, `golpe`, `empuje`, `aplicar` |
+| `estilo3/subtitulos.js` | Subtítulos arriba, letra por letra con karaoke, desde `tiempos.json`. El maquetado es fijo y los bloques se cortan por puntuación. Si un bloque no entra, saca solo "dale", "eh" y "bueno", y **nunca toca una cita entre comillas**. | `crearSubtitulos(contenedor, tiempos.frases)` → `actualizar(t)` |
+| `estilo3/graficos.js` | El kit de la sección 8. Piezas: panel, insignia (también gris), tablero de casilleros, contador, marcador (con `cambios`), botones SÍ y NO, burbujas, corazón del like, flechas con luz, cartel de LED, sello DATO y objeto que cae (ladrillo, lata o botín, con `tam`). Cada pieza entra con rebote en la sílaba fuerte de su palabra. Si dos coinciden en el mismo cuadro, corre la segunda y lo anota en `kit.avisos`. | `crearKit(svg, { palabras, particulas })`, luego `kit.panel({ palabra, ... })` y `kit.actualizar(t)` |
+| `estilo3/particulas.js` | Barro, papelitos, confeti, corazoncitos, chispas de 4 puntas, rayos que giran y flash, con gravedad, giro y semilla. | `crearParticulas(g, { semilla })`, luego `fx.emitir(tipo, { t, x, y })` y `fx.actualizar(t)` |
+| `estilo3/utileria.js` | Objetos que se repiten entre videos: copa genérica, podio, arco con red que se infla y se rompe, pelota con estela, tele sin marca, mesa de conferencia con micrófonos y telón. Sin escudos ni logos. | `crearCopa`, `crearPodio`, `crearArco`, `crearTiro`, `crearTele`, `crearMesa`, `crearTelon`, `saltito` |
+| `estilo3/reloj.js` | Engancha el dibujo al tiempo de HyperFrames. `pista` y `animar` animan poses desde `t`. | `alCuadro(tl, (t) => ..., duracion)` |
+| `estilo3/color.js` | Aclara, oscurece y mezcla colores, para el sombreado y el contorno. | `oscurecer(hex, k)`, `aclarar`, `mezclar` |
+| `estilo3/fuentes/` | Baloo 2 ExtraBold (800) y Bold (700), en `.woff2` (OFL, permiso de Lazar), con `OFL.txt` y `CREDITOS.md`. Cada `index.html` las carga con `@font-face` desde su copia del motor. | — |
+
+**Falta:** `transiciones.js` (flash con foto, atravesar la foto, paso del tiempo, revelación desde el cielo y vuelta al principio). Se arma con el primer video que lo necesite.
+
+**Pruebas** (en `motor/pruebas/`; cada una lleva su copia congelada del motor, hecha con `pnpm run motor:copiar <carpeta> --estilo3`):
+- `estilo3-marioneta/`: las variantes A, B y C.
+- `estilo3-elenco/`: los 3 personajes en el estadio de día, de noche y en la banca, con golpe de zoom.
+- `estilo3-kit/`: todos los gráficos y los subtítulos, con tiempos inventados.
+- `estilo3-piloto-barbados/` y `estilo3-piloto-riverboca/`: los pilotos de 15 s con voz real, cada uno con su `escaleta.json`.
+
+Para rehacer las hojas de cada prueba: `node motor/pruebas/<prueba>/hojas.mjs`. Las voces (`.mp3`), los renders, los cuadros y las hojas `comparacion-*.png` (llevan cuadros de otro canal) no se commitean.
+
+**Render** (PC de Lazar, placa por software): un piloto de 15 s sale en ~40 s en borrador (540×960) y en ~1 min en final (1080×1920).
 
 Piezas de código que arman cada video: el lugar, los personajes, la cámara, la luz y las letras.
 Cada video usa las mismas piezas; solo cambian la historia, el lugar y el elenco.

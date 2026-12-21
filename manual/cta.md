@@ -28,7 +28,7 @@ Todo video lleva CTA. Lo pidió Lazar el 2026-12-19: la interacción que más le
 
 - La voz no pide ninguna acción. Lo que se pide, se escribe.
 - El cierre es parte de la historia, no un anuncio: mismo tono, cara de piedra.
-- El cierre cuenta en el largo como cualquier otra frase.
+- El cierre cuenta en el largo como cualquier otra frase (de 45 a 80 segundos).
 
 ## Por formato (`manual/formatos.md`)
 
