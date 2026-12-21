@@ -22,7 +22,7 @@ Es el método del video de Cimientos IA ("Cómo hago videos 3D como los de Ricks
 | Paso | Comando | Modelo | Qué hace | Qué elegís vos | Estado |
 |---|---|---|---|---|---|
 | 1 | `/investigar` | Sonnet | Estudia videos que ya funcionan y escribe la hoja de reglas de una página. | Leés la hoja y decís si algo no te cierra. | Hecho el 18/12/2026. Repetir cada 1 o 2 semanas. |
-| 2 | `/personaje-y-motor` | Sonnet dirige y Opus construye | Arma el motor del estilo 3 (marionetas 2D por capas): marioneta, elenco, escenarios, kit de gráficos y subtítulos, y un piloto de 15 segundos al lado de la referencia. | La marioneta, el elenco y si el piloto llega a la referencia. | Hay que hacerlo de nuevo: el 2026-12-20 Lazar eligió el estilo 3 y el motor 3D quedó archivado. |
+| 2 | `/personaje-y-motor` | Sonnet dirige y Opus construye | Arma el motor del estilo 3 (marionetas 2D por capas): marioneta, elenco, escenarios, kit de gráficos y subtítulos, y un piloto de 15 segundos al lado de la referencia. | La marioneta, el elenco y si el piloto llega a la referencia. | Hecho el 2026-12-20: Lazar eligió la marioneta A y aprobó el elenco, el kit y los dos pilotos (Barbados y River-Boca). Ver `aprendizaje/000-motor-estilo3.md`. |
 | 3 | `/voz` | Sonnet | Arma una página para escuchar voces de ElevenLabs. | La voz. | Pendiente. Necesita tu clave de ElevenLabs. |
 
 ## Se hace en cada video

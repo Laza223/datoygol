@@ -50,7 +50,21 @@ Pendiente antes de escribir el guion de Barbados: el minuto del gol en contra (8
 - **Zonas seguras:** siguen los topes de Instagram. Los subtítulos pasan **arriba** (y 320–500), como en la referencia. Nada que haya que leer debajo de y = 1.380 ni sobre los botones de la derecha. *Lo decidió Claude; si Lazar los quiere abajo, se vuelve a la franja de abajo.*
 - **Se mantiene de los estilos anteriores:** sin narrador en pantalla, humor fuerte, reglas de actuación (nadie congelado, reacciones que escalan, sin poses en T), cámara con peso, un gag por remate, render en dos modos y todo determinista.
 - **Sonido medido** con una segunda grabación con audio (2026-12-20): mezcla a −14 LUFS, música 14 dB debajo de la voz y pareja, efectos pocos y con motivo. Reglas en `manual/animacion.md`, sección 11. La placa final de 4 s y la marca de agua de la descarga son de Instagram, no del video: el reel dura 63,3 s y vuelve a empezar solo.
-- El motor 3D (`motor/`, estilo 2) queda archivado. Hay que armar el motor del estilo 3: es el paso 2 (`/personaje-y-motor`) otra vez.
+- El motor 3D (`motor/`, estilo 2) queda archivado.
+
+## Motor del estilo 3 (aprobado por Lazar, 2026-12-20)
+
+Paso 2 (`/personaje-y-motor`) corrido entero. Piezas en `motor/estilo3/`; qué hace cada una, en `motor/README.md`.
+
+- **La marioneta: la variante A, semi-realista** (cabeza de 1/5 del alto, la más parecida a la referencia). B (cabezona) y C (estilizada) quedan en el código como opciones, sin usarse.
+- **Ojos más reales, no de anime** (pedido de Lazar al ver el elenco): iris chico con blanco alrededor, pupila marcada y un solo brillo chico.
+- **Elenco y estadio aprobados:** "está muy bien todo: movimiento de cámara, animaciones, gestos, casi todo". El estadio va por capas, de día y de noche, y hay banca. El golpe de zoom es de 1,7× en 0,5 s y deja la cabeza en el 35 a 42 % del ancho.
+- **Kit aprobado:** subtítulos letra por letra con karaoke y los 12 gráficos con rebote ("me gustó").
+- **Letra: Fredoka 700** (OFL, permiso de Lazar). Va en subtítulos, gráficos, números y carteles; está en `motor/estilo3/fuentes/` con sus créditos.
+- **Los pilotos se hicieron con historias que ya teníamos** (pedido de Lazar): los primeros 13 a 15 s de Barbados y de River-Boca, con las voces reales. Están en `motor/pruebas/estilo3-piloto-*`. Lazar aprobó el motor con esos dos pilotos.
+- **El subtítulo resume la voz solo sacando muletillas** ("dale", "eh", "bueno"). Los artículos y los conectores no se sacan, y **una cita entre comillas no se toca nunca**: en el primer piloto salió "Es torneo más importante" y lo frenó Claude.
+- Render: un piloto de 15 s sale en ~40 s en borrador y ~1 min en final (1080×1920). Es entre 15 y 30 veces más rápido que el estilo 1, que tardaba ~2 s por cuadro.
+
 
 ## Formatos y actualidad (Lazar, 2026-12-19)
 
